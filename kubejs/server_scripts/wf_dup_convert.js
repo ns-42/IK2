@@ -109,7 +109,11 @@ var WF_DUP_TO = {
   'create_more_additions:electrum_block': 'createaddition:electrum_block',
   'createdeco:netherite_nugget': 'tconstruct:netherite_nugget',
   'mca:rose_gold_ingot': 'tconstruct:rose_gold_ingot',
-  'mca:rose_gold_block': 'tconstruct:rose_gold_block'
+  'mca:rose_gold_block': 'tconstruct:rose_gold_block',
+  // the Ender Dragon's scale (12-26): Tinkers' is kept, its modifiers and material need that very item; see wf_dragon_scale.js
+  'quark:dragon_scale': 'tconstruct:dragon_scale',
+  'mysticalagradditions:dragon_scale': 'tconstruct:dragon_scale',
+  'butchery:dragon_scale': 'tconstruct:dragon_scale'
 };
 // copies hidden in recipe viewers here (the food copies are hidden through Item Obliterator)
 var WF_DUP_HIDDEN = ['iceandfire:copper_nugget', 'iceandfire:silver_nugget', 'iceandfire:silver_ingot',
@@ -130,6 +134,7 @@ var WF_DUP_HIDDEN = ['iceandfire:copper_nugget', 'iceandfire:silver_nugget', 'ic
   'dndesires:chocolate_milkshake_bucket', 'dndesires:glowberry_milkshake_bucket', 'create_things_and_misc:slime_bucket', 'kaleidoscope_tavern:sweet_berries_bucket',
   'kaleidoscope_tavern:glow_berries_bucket', 'kaleidoscope_fruit_brew:apple_bucket', 'vkbc:apple_juice_bucket', 'farmersdelight:pumpkin_pie_slice',
   'butchery:salt',
+  'quark:dragon_scale', 'mysticalagradditions:dragon_scale',
   'delightfulcreators:apple_cider_bucket', 'delightfulcreators:melon_juice_bucket', 'delightfulcreators:hot_cocoa_bucket'];
 // (Ice and Fire's silver ore no longer generates: kubejs/data/iceandfire/neoforge/biome_modifier/silver_ore.json)
 
