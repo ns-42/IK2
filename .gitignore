@@ -10,3 +10,7 @@ screenshots/
 __pycache__/
 *.sparkprofile
 resourceful-config-web.json
+
+# edited copies of Starcatcher data (its licence does not clearly allow passing them on)
+kubejs/data/starcatcher/
+kubejs/data/warfactions/loot_table/gameplay/old_puzzle_box.json
