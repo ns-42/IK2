@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.bmc",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "McaOneSwingMixin",
+    "KnightOneSwingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -310,7 +310,7 @@ EntityEvents.beforeHurt(function (event) {
     var depth = Math.max(0, Math.min(1, (64 - entity.y) / 32));
     pts += 1.25 * lv.copper * depth;
   }
-  if (lv.silver && attacker && attacker.getType().is(WFT_J.undead)) pts += 1.25 * lv.silver;
+  if (lv.silver && attacker && attacker.isLiving() && attacker.isUndead()) pts += 1.25 * lv.silver;
   if (lv.gilded_steel && src.is(WFT_J.magic)) pts += 3 * lv.gilded_steel;
   if (lv.darkened_steel && src.is(WFT_J.projectile)) pts += 2 * lv.darkened_steel;
   if (lv.iron && src.is(WFT_J.projectile)) pts += 2 * lv.iron;
