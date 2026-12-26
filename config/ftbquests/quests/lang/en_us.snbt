@@ -3268,7 +3268,7 @@
 		"Each essence tier has an &eingot&r: essence fused with a metal. In this pack they are full &eTinkers materials&r and &earmour metals&r:"
 		""
 		"&7-&r Melt them in the smeltery and cast tool heads, handles and plate armour from them."
-		"&7-&r They scale with tier. Inferium is a little better than iron, and supremium sits among the best metals in the game."
+		"&7-&r They scale with tier. Inferium is easy to get but weak, about on par with iron. Supremium sits among the best metals in the game."
 	]
 	quest.5192C00CBA0CE8C3.quest_subtitle: "Mystical metals"
 	quest.5192C00CBA0CE8C3.title: "Essence Ingots"
