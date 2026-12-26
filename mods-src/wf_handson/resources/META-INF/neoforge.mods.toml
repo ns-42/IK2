@@ -4,7 +4,7 @@ license="All rights reserved"
 
 [[mods]]
 modId="wf_handson"
-version="1.0.4"
+version="1.0.5"
 displayName="WF Hands-On"
 authors="WarFactions"
 description='''

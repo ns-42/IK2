@@ -7,6 +7,8 @@
 //    people without a trade, so they used to say the townsfolk's lines. Its tag mcamobcompat_hostile tells them apart:
 //    they have their own lines only (outlaw / witch, and yield once they have surrendered), from further away, and also
 //    in a fight; the better your rank, the more they panic. They never cheer a promotion. MCA's own outlaws use the same.
+//  - In a fight (2026-12-26) outlaws, witches and the knights shout from WFGR_FIGHT. Guards, archers and adventurers use MCA's own
+//    battle cries: villager.attack/1-36 in kubejs/assets/mca_dialogue/lang/en_us.json.
 //  - When you go up a rank, up to three people nearby congratulate you.
 //  - The Quartermaster asks for fewer monster parts from D-Rank up (wfgrPrices, called by wf_guild.js).
 // One line per player every 40 s at most, each villager speaks once per half day. Everything runs on the server and
@@ -80,7 +82,8 @@ var WFGR_LINES = {
     ['An S-Rank at my stall. Word will travel, and so will my prices.', 'Say you shop here, %P. I\'ll have it painted on the sign.']
   ],
   outlaw: [
-    ['Purse on the ground and nobody bleeds.', 'Lost, are you? Good.', 'That road had a toll. You missed it.', 'Nobody out here will hear you shout.', 'Nice boots. I\'ll wait until you\'re done with them.'],
+    ['Purse on the ground and nobody bleeds.', 'Lost, are you? Good.', 'You\'ve got something I want.', 'Nobody out here will hear you shout.', 'Nice boots. I\'ll wait until you\'re done with them.',
+     'You should have kept walking.', 'Oh, this is my lucky day.', 'Empty your pockets. Slowly.', 'Don\'t make this harder than it has to be.', 'What have we here?', 'Look at that, a volunteer.', 'You don\'t look so tough.'],
     ['Ha! The guild sends us children now?', 'An %R-Rank! Somebody hold my drink.', 'Fresh charter. That\'ll fetch a coin or two.', 'Go home, recruit. Last chance.', 'They wrote your name in a book, did they? We\'ll cross it out.'],
     ['Guild badge! Spread out, spread out!', 'This one\'s %R-Rank. Don\'t go in alone.', 'You\'re the one who broke up the camp by the ford.', 'Careful, lads. That blade\'s been used.', 'There\'s a price on you, adventurer. Not a big one. Yet.'],
     ['%R-Rank! Who let %P get this close?', 'That\'s %P. Oh, that is really %P.', 'Nobody said the guild would send %P!', 'Shields up! Do we have shields? Why don\'t we have shields?', 'I\'m not paid enough for %R-Rank trouble.', 'Hold the line! ...Why am I the only one in the line?'],
@@ -92,7 +95,7 @@ var WFGR_LINES = {
     ['Come closer, dear. I\'m short one ingredient.', 'Do hold still. It only stings until it doesn\'t.', 'You smell like supper.'],
     ['A little guild charm? How sweet. It won\'t help.', 'An %R-Rank. Barely enough for the broth.', 'Drink this, recruit. Go on.'],
     ['An adventurer! The bones are always stronger.', 'I\'ve boiled better than you, %R-Rank.', 'Keep your sword away from my kettle!'],
-    ['%P? In my swamp? Oh, that\'s not in the cards at all.', 'I drew the Tower three times this morning. I should have listened.', 'Back, %R-Rank! I have bottles and I am very upset!'],
+    ['%P? Here? Oh, that\'s not in the cards at all.', 'I drew the Tower three times this morning. I should have listened.', 'Back, %R-Rank! I have bottles and I am very upset!'],
     ['S-Rank! Where\'s the invisibility? WHERE\'S THE INVISIBILITY?!', 'I sell cough syrup! It\'s cough syrup, I swear!', 'I foresaw this. I foresaw it and I STILL came to work.', 'Not the cat! Take the hut, take the kettle, not the cat!',
      'I drank the wrong one. Oh, I drank the wrong one!', 'A dragon couldn\'t manage you and I\'ve got a STICK.']
   ],
@@ -107,6 +110,14 @@ var WFGR_LINES = {
     ['Is that a real %R-Rank? Can I hold the sword?', 'I\'m going to join the guild too. When I\'m eight.'],
     ['It\'s %P! It\'s really %P!', 'Did the dragon breathe on you? Did it hurt?']
   ]
+};
+// said in the middle of a fight, whatever the player's rank and wherever it is (2026-12-26): [0] anyone, the rest by role.
+// Keep them true anywhere: nothing about roads, walls or whose land it is.
+var WFGR_FIGHT = {
+  any: ['Bring it on!', 'Is that all you\'ve got?', 'Come on, then!', 'You\'ll have to do better than that!', 'You picked the wrong fight!', 'I\'ve had worse!', 'This ends here!', 'Try that again!', 'Stand still, will you!', 'Now you\'ve done it!'],
+  outlaw: ['I\'m going to enjoy this!', 'Don\'t bleed on it, I want to sell that!', 'You call that a swing?', 'Drop it and we\'ll make it quick!', 'You\'re only making this worse!', 'You\'ll wish you\'d just paid!', 'Aim for the legs!', 'Don\'t let this one get away!', 'I saw it first! The purse is mine!', 'Keep at it, they\'re tiring!', 'Go down already!', 'That was my good arm!'],
+  witch: ['Catch!', 'Hold your breath, dear!', 'Hold still, this one\'s expensive!', 'Oh, that one wasn\'t even labelled!', 'You\'ll be soup by supper!', 'I\'ve a bottle for every bone in you!', 'Hee! That\'ll itch for a week!', 'Shoo! Shoo!'],
+  knight: ['Behind me!', 'Hold fast!', 'By my oath, you\'ll fall!', 'Steel to steel, then!', 'Shield up, feet planted!', 'Yield, or fall!', 'You\'ll go no further!', 'I\'ll hold this one!', 'Not one step back!', 'Have at you!']
 };
 var WFGR_SEAT = ['A seat in the Merchants\' Guild suits you. Deliveries are up on the Merchants\' Board.', 'Guild seal, good. The next village is short of metal, as ever.', 'Colleague! Ingots, sheets, bread: whatever you can carry, somebody is waiting for it.'];
 // traders also notice your Merchants' Guild rank (2026-12-22): [0] Rookie, Apprentice; [1] Reliable, Express, Veteran;
@@ -163,6 +174,12 @@ function wfgrIsKnight(v) {
     return a.isPresent() && String(a.get().type).indexOf('guardvillagers') >= 0;
   } catch (e) { return false; }
 }
+// who this person is fighting (Mob Compatibility: the real pillager or knight behind the MCA person), or null
+function wfgrFoe(v) {
+  try { if ($WfgrMob) { var a = $WfgrMob.characterActor(v); if (a.isPresent() && a.get().getTarget) return a.get().getTarget(); } } catch (e) { }
+  try { return v.getTarget(); } catch (e2) { return null; }
+}
+function wfgrFightLines(role) { return WFGR_FIGHT[role] && role !== 'any' ? WFGR_FIGHT.any.concat(WFGR_FIGHT[role]) : null; }
 function wfgrRole(v) {
   var bad = wfgrBadRole(v);
   if (bad) return bad;
@@ -198,7 +215,7 @@ function wfgrNear(player, radius) {
   var l = player.level.getEntitiesOfClass($WfgrMCA, player.boundingBox.inflate(radius));
   for (var i = 0; i < l.size(); i++) {
     var v = l.get(i);
-    try { if (!v.isAlive() || v.isSleeping()) continue; if (v.getTarget() && !WFGR_BAD[wfgrRole(v)]) continue; } catch (e) { }
+    try { if (!v.isAlive() || v.isSleeping()) continue; if (wfgrFoe(v)) { var role = wfgrRole(v); if (!WFGR_BAD[role] && role !== 'knight') continue; } } catch (e) { }
     out.push(v);
   }
   return out;
@@ -206,20 +223,24 @@ function wfgrNear(player, radius) {
 // speaks one line if anybody suitable is near; force skips the waiting times (test command)
 function wfgrSpeak(player, force, outlawsOnly) {
   var now = wfGameTime(player.level), pk = wfUuid(player), near = wfgrNear(player, WFGR_OUT_RADIUS), bucket = wfgrBucket(player);
-  var best = null, bestRole = '', bestD = 1e9;
+  var best = null, bestRole = '', bestD = 1e9, bestFoe = null;
   for (var i = 0; i < near.length; i++) {
     var role = wfgrRole(near[i]);
     if (!role || !WFGR_LINES[role][bucket]) continue;
-    if (outlawsOnly && !WFGR_BAD[role]) continue;
-    if (!WFGR_BAD[role] && Math.max(Math.abs(near[i].getX() - player.getX()), Math.abs(near[i].getZ() - player.getZ())) > WFGR_RADIUS + 0.5) continue;
+    var foe = role === 'yield' ? null : wfgrFoe(near[i]), loud = WFGR_BAD[role] || (role === 'knight' && foe);     // heard from further off
+    if (outlawsOnly && !loud) continue;
+    if (!loud && Math.max(Math.abs(near[i].getX() - player.getX()), Math.abs(near[i].getZ() - player.getZ())) > WFGR_RADIUS + 0.5) continue;
     if (!force && WFGR_SPOKE[pk + wfUuid(near[i])] > now) continue;
     var d = near[i].distanceToSqr(player);
     if (role === 'registrar' || role === 'quartermaster') d -= 9;             // staff speak up first
-    if (d < bestD) { bestD = d; best = near[i]; bestRole = role; }
+    if (d < bestD) { bestD = d; best = near[i]; bestRole = role; bestFoe = foe; }
   }
   if (!best) return false;
   var list = WFGR_LINES[bestRole][bucket];
   if (bestRole === 'trader') { try { if (typeof wffIsMerchant === 'function' && wffIsMerchant(player) && Math.random() < 0.6) { var wfgrMl = Math.random() < 0.6 ? wfgrMerchantLines(player) : null; list = wfgrMl || WFGR_SEAT; } } catch (e) { } }
+  // in a fight: battle cries; outlaws and witches still remark on who it is they are fighting now and then
+  var cries = bestFoe ? wfgrFightLines(bestRole) : null;
+  if (cries && (bestRole === 'knight' || Math.random() < (bucket >= 3 ? 0.4 : 0.65))) { list = cries; bestRole += '!'; }
   WFGR_LAST[pk] = now;
   WFGR_SPOKE[pk + wfUuid(best)] = now + WFGR_VILLAGER_GAP;
   wfgrSay(best, player, wfgrChoose(list, pk + bestRole));

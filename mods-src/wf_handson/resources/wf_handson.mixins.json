@@ -12,7 +12,9 @@
     "ApothPayloadMixin",
     "SideInvoker",
     "PlainFurnaceMixin",
-    "CauldronRowsMixin"
+    "CauldronRowsMixin",
+    "ChopAxeMixin",
+    "ChopRowMixin"
   ],
   "injectors": {
     "defaultRequire": 0
