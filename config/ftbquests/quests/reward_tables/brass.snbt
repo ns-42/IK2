@@ -1,0 +1,113 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_brass.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "08AE94D0BFDFC805"
+	loot_size: 2
+	order_index: 2
+	rewards: [
+		{
+			count: 4
+			id: "3DF227C7F7989992"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "14163173DC66D1E7"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "07F4A46197E9960F"
+			item: {
+				count: 1
+				id: "create:electron_tube"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "1613A5541D32DCD5"
+			item: {
+				count: 1
+				id: "create:golden_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "5849D10607DAEBED"
+			item: {
+				count: 1
+				id: "create:polished_rose_quartz"
+			}
+			weight: 2.0f
+		}
+		{ id: "75A7292C1F914C50", item: { count: 1, id: "create:precision_mechanism" } }
+		{
+			count: 8
+			id: "03A9DDDC06965A89"
+			item: {
+				count: 1
+				id: "create:cardboard"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "7D40EADB7FF3AD55"
+			item: {
+				count: 1
+				id: "create:brass_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "23C13774A0A407AB"
+			item: {
+				count: 1
+				id: "create:experience_nugget"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "5AB1B554D34EA9A5"
+			item: {
+				count: 1
+				id: "create:brass_hand"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "200D3FC193239B90"
+			item: {
+				count: 1
+				id: "create:sturdy_sheet"
+			}
+		}
+		{ id: "1FC82747ED612518", item: { count: 1, id: "create:goggles" } }
+		{ id: "4B6F7D9F680C0EE7", item: { count: 1, id: "create:wrench" } }
+		{
+			id: "1A7AC7C407E3F640"
+			item: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			weight: 0.7f
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "wf_steel_storage:block/steel_backpack",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "wf_steel_storage:block/steel_backpack"
+    },
+    "facing=south": {
+      "model": "wf_steel_storage:block/steel_backpack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "wf_steel_storage:block/steel_backpack",
+      "y": 270
+    }
+  }
+}

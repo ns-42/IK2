@@ -1,0 +1,15 @@
+{
+  "loader": "sophisticatedstorage:limited_barrel",
+  "parent": "sophisticatedstorage:block/limited_barrel_2",
+  "flat_top_model": "wf_steel_storage:block/flat/limited_steel_barrel_2",
+  "model_parts": {
+    "tier": {
+      "textures": {
+        "top": "sophisticatedstorage:block/gold_barrel_top_steel",
+        "side": "sophisticatedstorage:block/gold_barrel_side_steel",
+        "bottom": "sophisticatedstorage:block/gold_barrel_bottom_steel",
+        "top_trim": "sophisticatedstorage:block/gold_barrel_top_steel"
+      }
+    }
+  }
+}

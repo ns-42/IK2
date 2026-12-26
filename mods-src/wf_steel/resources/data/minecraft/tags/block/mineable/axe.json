@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "wf_steel:large_steel_cogwheel",
+  "wf_steel:steel_cogwheel",
+  "wf_steel:steel_encased_piston_extension_pole"
+ ]
+}

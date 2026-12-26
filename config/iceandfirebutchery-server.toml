@@ -1,0 +1,30 @@
+[companions]
+	#!!! READ THIS BEFORE CHANGING IT !!!
+	#Dragons, hippogryphs, amphithere, hippocampi, cockatrices and death worms can be tamed. With this OFF (the
+	#default) a TAMED creature never drops a carcass, whoever kills it and with whatever weapon, so a stray cleaver
+	#swing can never turn your companion into meat: it dies exactly as Ice and Fire intends (a tamed dragon still
+	#leaves its harvestable body). Wild ones of the same kinds are butchered normally.
+	#Turn it ON only if you really want tamed companions to drop carcasses too.
+	butcher_tamed = false
+
+[creatures]
+	#Creatures that never drop a carcass, by table name ("troll", "fire_dragon", "dread_lich") or entity id
+	#("iceandfire:troll"). Datapacks can do the same by adding entities to the entity type tag
+	##iceandfirebutchery:no_carcass.
+	#Ghosts and pixies (#iceandfirebutchery:fleshless), the hydra (#iceandfirebutchery:bosses, reserved for a bespoke
+	#trophy in a later version) have no carcass at all.
+	disabled_creatures = []
+	#Scale yields by the creature's size at the kill: dragon growth stage 1-5, sea serpent size (ancient serpents
+	#are the largest), death worm size (giants are the largest). Off: every carcass yields like a size-3 one
+	#(a stage-3 dragon, a mid-sized serpent or wild worm). Bleeding time and dragon blood bottles scale too.
+	size_scaling = true
+	#The largest size class (1-5) that still hangs from a hook. Bigger ones are too heavy: they fall where they die
+	#and are bled and cut on the ground, like trolls and cyclopes. 3 (default): stage 4 and 5 dragons, the largest
+	#and ancient sea serpents, and giant death worms are floor carcasses. 5: everything hangs.
+	# Default: 3
+	# Range: 1 ~ 5
+	hang_max_size = 3
+	#A carcass kill removes the parts the carcass yields later from the death drops (scales, chitin, feathers,
+	#hides, fangs; #iceandfirebutchery:replaced_by_carcass/<creature>). Rare trophies (skulls, eyes, talons,
+	#fins, tears, tongues) and other loot are always kept.
+	replace_mob_drops = true

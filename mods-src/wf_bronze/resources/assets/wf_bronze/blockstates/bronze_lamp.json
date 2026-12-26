@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "lit=false,powered=false": {
+   "model": "wf_bronze:block/bronze_lamp"
+  },
+  "lit=false,powered=true": {
+   "model": "wf_bronze:block/bronze_lamp"
+  },
+  "lit=true,powered=false": {
+   "model": "wf_bronze:block/bronze_lamp_lit"
+  },
+  "lit=true,powered=true": {
+   "model": "wf_bronze:block/bronze_lamp_lit"
+  }
+ }
+}

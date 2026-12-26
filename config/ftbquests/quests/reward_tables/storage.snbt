@@ -1,0 +1,129 @@
+{
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "5A332F5CB24383D6"
+	loot_crate: {
+		color: 10511680
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Quartermaster's Crate"
+		string_id: "storage"
+	}
+	loot_size: 2
+	order_index: 14
+	rewards: [
+		{
+			count: 4
+			id: "6D4E9CDF06F55688"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:upgrade_base"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "3DD087B16D1F4E68"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "70E7C32C9D07E2F5"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "412694CB34459D60"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 6
+			id: "6EE08265E77FB166"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "3573916460F5BBF1"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "23253D0DA2BD3578"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:crafting_upgrade"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "2BC1AE787DEEA8EE"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:crafting_upgrade"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "48C7183E1FCD7D37"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:stack_upgrade_tier_1"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "2FCE990E5AB1669F"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "2C59524DFC96C240"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:smithing_upgrade"
+			}
+			weight: 0.4f
+		}
+		{
+			id: "0C4B8B6A7EE3A894"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:tank_upgrade"
+			}
+			weight: 0.4f
+		}
+		{
+			id: "08FF2CAD7351E5AA"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			weight: 0.3f
+		}
+	]
+}

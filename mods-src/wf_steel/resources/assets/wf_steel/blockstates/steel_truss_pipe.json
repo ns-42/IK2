@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "wf_steel:block/steel_truss_pipe",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "wf_steel:block/steel_truss_pipe"
+  },
+  "axis=z": {
+   "model": "wf_steel:block/steel_truss_pipe",
+   "x": 90
+  }
+ }
+}

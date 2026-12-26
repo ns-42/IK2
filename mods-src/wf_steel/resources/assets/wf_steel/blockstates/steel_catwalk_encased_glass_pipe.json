@@ -1,0 +1,36 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "alloyed:block/steel_catwalk"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "axis": "x"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window"
+   },
+   "when": {
+    "axis": "y"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window",
+    "x": 90
+   },
+   "when": {
+    "axis": "z"
+   }
+  }
+ ]
+}

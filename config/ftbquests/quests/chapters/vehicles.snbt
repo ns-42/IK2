@@ -1,0 +1,1239 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vehicles"
+	group: "53A79C6317ADAF67"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_vehicles.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4ECF45246D7795AC"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2ED4854F890CAA98"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9074d
+			x: -3.5d
+			y: -6.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "6BA1A2BB468E1FB3"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.5741d
+			x: -3.5d
+			y: -6.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "310A4AE3B4E37E0B"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.7963d
+			x: 0.0d
+			y: 5.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5FF3FE0332B5E7A0"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.463d
+			x: 0.0d
+			y: 5.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "359265A228777678"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.463d
+			x: -7.5d
+			y: -1.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4E484D353BA253D0"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.1296d
+			x: -7.5d
+			y: -1.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "5BD02FB8060536E8"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9444d
+			x: 3.25d
+			y: -5.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4C25976DE67DDDA3"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.6111d
+			x: 3.25d
+			y: -5.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "24C76D6870CEF061"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0926d
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "2E69AC879486C5D5"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7593d
+			x: 10.0d
+			y: 2.0d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0CFA32E0BBB8606F"
+				"76CE51D58A58D79E"
+				"2DCB87B07FFABDB8"
+			]
+			icon: {
+				id: "aeroworks:wheel_module"
+			}
+			id: "23247082E4FFCE55"
+			rewards: [{
+				id: "64069DC0E92302C4"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "7EC064026147B6A2"
+				item: { count: 1, id: "aeroworks:wheel_module" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D39E1483EF5C20D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "offroad:tire"
+			}
+			id: "73FC1C50CA5C67E2"
+			rewards: [
+				{
+					id: "79D556474E1CBEA7"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "573782CFCB699664"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "67E5F85AB68F9719"
+				item: { count: 1, id: "offroad:tire" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["73FC1C50CA5C67E2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "offroad:large_tire"
+			}
+			id: "1DD89869F3F0B1E8"
+			rewards: [
+				{
+					id: "198DDF61472E6387"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "6AE47BE8472AF97F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "383BF06D7FE33094"
+				item: { count: 1, id: "offroad:large_tire" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23247082E4FFCE55"]
+			hide_dependency_lines: false
+			icon: {
+				id: "offroad:wheel_mount"
+			}
+			id: "5D39E1483EF5C20D"
+			rewards: [
+				{
+					id: "3796FB9B55A718E2"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "6A89D655F45659BB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "647E16364A77342F"
+				item: { count: 1, id: "offroad:wheel_mount" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1DD89869F3F0B1E8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "bigtires:truck_tire"
+			}
+			id: "60180CFD53986F4C"
+			optional: true
+			rewards: [
+				{
+					id: "5F006D9D0702D2BB"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "3C87A2F7D7748225"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "484287A524B57C1B"
+				item: { count: 1, id: "bigtires:truck_tire" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"60180CFD53986F4C"
+				"2B3F92F87C55B622"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "bigtires:monster_jam_tire"
+			}
+			id: "4E53265C497238A1"
+			optional: true
+			rewards: [
+				{
+					id: "7EF81BC4F8F3C444"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "66A114807089B821"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3A6F7A05CF59EF15"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "67FE12FD12C1E1F7"
+					item: { count: 1, id: "bigtires:small_truck_tire" }
+					type: "item"
+				}
+				{
+					id: "201300A9069D50CA"
+					item: { count: 1, id: "bigtires:narrow_truck_tire" }
+					type: "item"
+				}
+				{
+					id: "1BA41E35C355A312"
+					item: { count: 1, id: "bigtires:truck_tire" }
+					type: "item"
+				}
+				{
+					id: "3047813D1E274DD7"
+					item: { count: 1, id: "bigtires:tractor_tire" }
+					type: "item"
+				}
+				{
+					id: "14BDC29A5FC8BB4B"
+					item: { count: 1, id: "bigtires:big_tractor_tire" }
+					type: "item"
+				}
+				{
+					id: "33F2FBCC2F0040C7"
+					item: { count: 1, id: "bigtires:vintage_tire" }
+					type: "item"
+				}
+				{
+					id: "1E2C4C13F038653E"
+					item: { count: 1, id: "bigtires:drift_tire" }
+					type: "item"
+				}
+				{
+					id: "20B529C3950E56DC"
+					item: { count: 1, id: "bigtires:wooden_wheel" }
+					type: "item"
+				}
+				{
+					id: "798E2E08C84744D4"
+					item: { count: 1, id: "bigtires:iron_wheel" }
+					type: "item"
+				}
+				{
+					id: "2534A776A76F369B"
+					item: { count: 1, id: "bigtires:bamboo_wheel" }
+					type: "item"
+				}
+				{
+					id: "33FFD29703E79BB5"
+					item: { count: 1, id: "bigtires:small_traction_engine_wheel" }
+					type: "item"
+				}
+				{
+					id: "4431A9561C7C4C4D"
+					item: { count: 1, id: "bigtires:traction_engine_wheel" }
+					type: "item"
+				}
+				{
+					id: "4128B114F5E45144"
+					item: { count: 1, id: "bigtires:small_steel_traction_engine_wheel" }
+					type: "item"
+				}
+				{
+					id: "420B97C33F20F9FA"
+					item: { count: 1, id: "bigtires:steel_traction_engine_wheel" }
+					type: "item"
+				}
+				{
+					id: "74F3B18D77AFC2E0"
+					item: { count: 1, id: "bigtires:huge_tire" }
+					type: "item"
+				}
+				{
+					id: "3CCC34840C8C83E5"
+					item: { count: 1, id: "bigtires:huge_wide_tire" }
+					type: "item"
+				}
+				{
+					id: "2C78D78CDC8FC5B7"
+					item: { count: 1, id: "bigtires:huge_rowing_tire" }
+					type: "item"
+				}
+				{
+					id: "277996E4834ADB14"
+					item: { count: 1, id: "bigtires:huge_rowing_wide_tire" }
+					type: "item"
+				}
+				{
+					id: "3CBB5928C68F1A16"
+					item: { count: 1, id: "bigtires:monster_jam_tire" }
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"60180CFD53986F4C"
+				"2B3F92F87C55B622"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "bigtires:traction_engine_wheel"
+			}
+			id: "513C5879FD9003A3"
+			optional: true
+			rewards: [
+				{
+					id: "2DFFD9DBAA97A72A"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "0D706F9179BDBDA7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "69B6FA0BB5A56C67"
+				item: { count: 1, id: "bigtires:traction_engine_wheel" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D39E1483EF5C20D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "bigtires:wheel_wrench"
+			}
+			id: "6B70437D9C66486F"
+			optional: true
+			rewards: [
+				{
+					id: "7FF78A12681700DB"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "3D3F246DD545DC5B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6176EC3FFE6F2BDC"
+				item: { count: 1, id: "bigtires:wheel_wrench" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["23247082E4FFCE55"]
+			icon: {
+				id: "aeroworks:control_stand"
+			}
+			id: "2E32913A679A3D08"
+			rewards: [{
+				id: "7DF9F1782CFE2707"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5BA5C0922199D102"
+				item: { count: 1, id: "aeroworks:control_stand" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E32913A679A3D08"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:yoke_module"
+			}
+			id: "103C199EEC76A22D"
+			rewards: [
+				{
+					id: "2C274DC25792A99E"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "2D0E0F5DFD65DAE2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "648A829CBE906BB2"
+				item: { count: 1, id: "aeroworks:yoke_module" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["2E32913A679A3D08"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:joystick_module"
+			}
+			id: "4FACDB55307D4FA5"
+			rewards: [
+				{
+					id: "78AA7E9F0840FF3B"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "0F600C3D76B110DF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "088A0DCACCD8B05C"
+				item: { count: 1, id: "aeroworks:joystick_module" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["2E32913A679A3D08"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:pedal_module"
+			}
+			id: "0457D24D696370A8"
+			rewards: [
+				{
+					id: "4908097071C8AE58"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5AB95CE09F793C50"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5044D3AF89B11AFF"
+				item: { count: 1, id: "aeroworks:pedal_module" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["103C199EEC76A22D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:throttle_quadrant_module"
+			}
+			id: "176914FF409BB812"
+			rewards: [
+				{
+					id: "249A6C094AFDD2D0"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7F065160BB50F977"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5D1A522D0455052B"
+				item: { count: 1, id: "aeroworks:throttle_quadrant_module" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["4FACDB55307D4FA5"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:button_panel_module"
+			}
+			id: "4B2AA810ABB23285"
+			optional: true
+			rewards: [
+				{
+					id: "23346BEAF1131B60"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "57642C9BA81F1352"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7859776A35C2C1DD"
+				item: { count: 1, id: "aeroworks:button_panel_module" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["52637BB07A37AF1E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:control_desk"
+			}
+			id: "16A07349488A9C95"
+			optional: true
+			rewards: [
+				{
+					id: "0530E03A5BF8D963"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "139171AD38C76641"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "15ED3C6E9CD00801"
+				item: { count: 1, id: "aeroworks:control_desk" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["2E32913A679A3D08"]
+			icon: {
+				id: "aeroworks:mechanical_servo"
+			}
+			id: "575CD4D089DA850C"
+			rewards: [{
+				id: "2D97BA2F94237001"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5EBE32F8CB9277A9"
+				item: { count: 1, id: "aeroworks:mechanical_servo" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["575CD4D089DA850C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "aeroworks:stepper_servo"
+			}
+			id: "2C0C879BB5ACEE46"
+			rewards: [
+				{
+					id: "321985BA35BA9861"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "3CE27B5773B1B797"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "361649E803EFCE18"
+				item: { count: 1, id: "aeroworks:stepper_servo" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["575CD4D089DA850C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "drivebywire:wire"
+			}
+			id: "12E30B587D0E27B9"
+			rewards: [
+				{
+					id: "76C8F69558F39FF0"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "348729EDDA4901ED"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "18DA402043B25099"
+				item: { count: 1, id: "drivebywire:wire" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12E30B587D0E27B9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "drivebywire:controller_hub"
+			}
+			id: "069DEA1F2F3B9947"
+			rewards: [
+				{
+					id: "124760F63445C9F3"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5D780105E6F2F9BE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4F2B230B2166FAD8"
+				item: { count: 1, id: "drivebywire:controller_hub" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.85d
+		}
+		{
+			dependencies: ["12E30B587D0E27B9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "drivebywire:backup_block"
+			}
+			id: "1019004B572C5F01"
+			optional: true
+			rewards: [
+				{
+					id: "1FB2156609A527C6"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "4149783E731D001D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6D7CCCAC1610CADB"
+				item: { count: 1, id: "drivebywire:backup_block" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -0.85d
+		}
+		{
+			dependencies: ["575CD4D089DA850C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "offroad:borehead_bearing"
+			}
+			id: "0E0C8B862C13F890"
+			optional: true
+			rewards: [
+				{
+					id: "4BDAD3D068C87DB3"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "325FB1722574A11D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "52EDCCF758E2E2BC"
+				item: { count: 1, id: "offroad:borehead_bearing" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["56A2043BD3420EFD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "let_it_walk:walker_core"
+			}
+			id: "3DAC23EAF27C418D"
+			rewards: [
+				{
+					id: "321A7F2CADA6A37C"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "2E13447253D78240"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				id: "233B1006BCC7116B"
+				item: { count: 1, id: "let_it_walk:walker_core" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.75d
+		}
+		{
+			dependencies: ["23247082E4FFCE55"]
+			hide_dependency_lines: false
+			icon: {
+				id: "let_it_walk:klaxium_ingot"
+			}
+			id: "56A2043BD3420EFD"
+			rewards: [
+				{
+					id: "0DDB15EC888B5769"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "08E6E2E6A0769B64"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "58A6AC83292F2773"
+				item: { count: 1, id: "let_it_walk:klaxium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3DAC23EAF27C418D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "let_it_walk:leg_hinge"
+			}
+			id: "709769E2296CC4CD"
+			rewards: [
+				{
+					id: "50FFBB34444B594A"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5AAF814BBCD698A6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "4CF759A1C5DF8542"
+				item: { count: 1, id: "let_it_walk:leg_hinge" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.75d
+		}
+		{
+			dependencies: ["3DAC23EAF27C418D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "let_it_walk:pilot_controls"
+			}
+			id: "4D1A786EC68D34BB"
+			rewards: [
+				{
+					id: "663728C87D049ADC"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "24D18B48D58B0DF7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0E86C85BEADE18AA"
+				item: { count: 1, id: "let_it_walk:pilot_controls" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["709769E2296CC4CD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "let_it_walk:jet_foot"
+			}
+			id: "3D199CF2F2571DF9"
+			optional: true
+			rewards: [
+				{
+					id: "03046E7157F98387"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5768279EE30CB31A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "1ED598B81357CC04"
+				item: { count: 1, id: "let_it_walk:jet_foot" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["709769E2296CC4CD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "let_it_walk:climbing_foot"
+			}
+			id: "6CD4C03F361D2E02"
+			optional: true
+			rewards: [
+				{
+					id: "624058F6AFDE13A5"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "787AF8F815B82E63"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "47934DE839C5CCA2"
+				item: { count: 1, id: "let_it_walk:climbing_foot" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: -4.0d
+		}
+		{
+			dependencies: ["23247082E4FFCE55"]
+			hide_dependency_lines: false
+			icon: {
+				id: "tracks:track_mount"
+			}
+			id: "1187043117F0DCC8"
+			rewards: [
+				{
+					id: "6B81AF11441C95E8"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "57C4D440E0AB26E5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "5EDD438165216840"
+				item: { count: 1, id: "tracks:track_mount" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1187043117F0DCC8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "tracks:small_track_drive_wheel"
+			}
+			id: "11DDDDA38B6946B7"
+			rewards: [
+				{
+					id: "243C1FB43059D996"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "07E45075543912D5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "28BD4C8CAF662B1B"
+				item: { count: 1, id: "tracks:small_track_drive_wheel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2E32913A679A3D08"]
+			hide_dependency_lines: false
+			icon: {
+				id: "dashpanels:control_panel"
+			}
+			id: "52637BB07A37AF1E"
+			rewards: [
+				{
+					id: "169F7221B88EFACC"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1148CE284F9ADB33"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "34B2840B944E7CBD"
+				item: { count: 1, id: "dashpanels:control_panel" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["5D39E1483EF5C20D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "offroadstepup:compact_wheel_mount"
+			}
+			id: "79761BE9C852742E"
+			optional: true
+			rewards: [
+				{
+					id: "0ACF3889FF29FC62"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "30564FB307A035A1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "2BF0FEE11A24E769"
+				item: { count: 1, id: "offroadstepup:compact_wheel_mount" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["73FC1C50CA5C67E2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "westernpump:fuel_pump"
+			}
+			id: "1F97F65A1E7FC02A"
+			rewards: [
+				{
+					id: "622EB3491ACD93B5"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7BE6D372F2209988"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "507BEF51006EEC8D"
+				item: { count: 1, id: "westernpump:fuel_pump" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["4D1A786EC68D34BB"]
+			icon: {
+				id: "let_it_walk:walker_core"
+			}
+			id: "3BA026BAFA18322E"
+			rewards: [
+				{
+					count: 6
+					id: "16481F5DF25E0FF7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "44365039749DA105"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3D623B91391065A1"
+					item: {
+						count: 1
+						id: "alloyed:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "17ED4CB9D6D07864"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "1A32A769992316BA"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_industrial"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "let_it_walk:colossus"
+				criterion: ""
+				id: "152DEB3D8B39BEE1"
+				type: "advancement"
+			}]
+			x: 2.75d
+			y: -7.0d
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "sophisticatedstorage:shulker_box_from_chest",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "wf_steel_storage:steel_chest"
+    },
+    "S": {
+      "item": "minecraft:shulker_shell"
+    }
+  },
+  "pattern": [
+    "S",
+    "C",
+    "S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "wf_steel_storage:steel_shulker_box"
+  }
+}

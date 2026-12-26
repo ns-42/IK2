@@ -1,0 +1,8 @@
+{
+ "replace": false,
+ "values": [
+  "wf_bronze:large_bronze_cogwheel",
+  "wf_bronze:bronze_cogwheel",
+  "wf_bronze:bronze_encased_piston_extension_pole"
+ ]
+}

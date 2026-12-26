@@ -1,0 +1,134 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_mage.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "5D359E0ABBC37899"
+	loot_size: 2
+	order_index: 7
+	rewards: [
+		{
+			count: 4
+			id: "1B03CAFAA3AB651E"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_essence"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 16
+			id: "221CC4ACDB777421"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "4BA4D850021D78A2"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "172E12FF4F937EF5"
+			item: {
+				count: 1
+				id: "irons_spellbooks:common_ink"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "7048639076295026"
+			item: {
+				count: 1
+				id: "irons_spellbooks:uncommon_ink"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "328320464415CC96"
+			item: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "784C0DEAABEDC00F"
+			item: {
+				count: 1
+				id: "minecraft:book"
+			}
+			weight: 2.0f
+		}
+		{ id: "7893DCA0970BDE2E", item: { count: 1, id: "irons_spellbooks:blank_rune" } }
+		{
+			count: 2
+			id: "4AB043C34B4A8AA7"
+			item: {
+				count: 1
+				id: "irons_spellbooks:blank_rune"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "79F12EBB3BE8F2DE"
+			item: {
+				count: 1
+				id: "irons_spellbooks:arcane_ingot"
+			}
+		}
+		{ id: "10B791A44DEDF241", item: { count: 1, id: "irons_spellbooks:rare_ink" } }
+		{
+			count: 2
+			id: "034FD04129088822"
+			item: {
+				count: 1
+				id: "apotheosis:luminous_crystal_shard"
+			}
+		}
+		{
+			id: "4C0B60D2A7E568E9"
+			item: {
+				count: 1
+				id: "irons_spellbooks:upgrade_orb"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "0CA218050B67E9C2"
+			item: {
+				count: 1
+				id: "irons_spellbooks:epic_ink"
+			}
+			weight: 0.4f
+		}
+		{
+			id: "7ABEA78728C79598"
+			item: {
+				count: 1
+				id: "irons_spellbooks:cooldown_ring"
+			}
+			weight: 0.3f
+		}
+		{
+			id: "54DDBFE22D89C9A5"
+			item: {
+				count: 1
+				id: "irons_spellbooks:legendary_ink"
+			}
+			weight: 0.15f
+		}
+	]
+}

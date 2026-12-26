@@ -1,0 +1,136 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_adventurer.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "18F4AB376779A517"
+	loot_size: 2
+	order_index: 0
+	rewards: [
+		{
+			count: 8
+			id: "4CCB91E472ABDAB1"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "24924A1636452171"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 32
+			id: "74DB2DF7C78806C7"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 32
+			id: "5BC40DCED8CCF4CC"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 3.0f
+		}
+		{ id: "26384BD61477234A", item: { count: 1, id: "minecraft:golden_apple" } }
+		{
+			count: 4
+			id: "4E3E9A6B95BFF503"
+			item: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "22222F72DCC68C1C"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "446D95F65A4D49E5"
+			item: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "73B9A1BA5A7A7E7B"
+			item: {
+				count: 1
+				id: "farmersdelight:rope"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "0D83AF8A77C186BD"
+			item: {
+				count: 1
+				id: "minecraft:name_tag"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "54940F17BE08ADB8"
+			item: {
+				count: 1
+				id: "apotheosis:luminous_crystal_shard"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "1393D65F151F727C"
+			type: "xp_levels"
+			weight: 1.5f
+			xp_levels: 5
+		}
+		{ id: "293911722A5CF44F", item: { count: 1, id: "apotheosis:sigil_of_socketing" } }
+		{
+			command: "/loot give {p} loot minecraft:chests/simple_dungeon"
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "19A27D6715CBF8B0"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			id: "77767E982438D336"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "775DA75180D1B9EF"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 0.5f
+		}
+	]
+}

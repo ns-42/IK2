@@ -1,0 +1,31 @@
+{
+ "replace": false,
+ "values": [
+  "wf_bronze:bronze_boiler",
+  "wf_bronze:bronze_catwalk_encased_glass_pipe",
+  "wf_bronze:bronze_catwalk_encased_pipe",
+  "wf_bronze:bronze_catwalk_encased_shaft",
+  "wf_bronze:bronze_cogwheel",
+  "wf_bronze:bronze_cross_bolt",
+  "wf_bronze:bronze_dash_bolt",
+  "wf_bronze:bronze_dot_bolt",
+  "wf_bronze:bronze_encased_flanged_cogwheel",
+  "wf_bronze:bronze_encased_large_flanged_cogwheel",
+  "wf_bronze:bronze_encased_piston_extension_pole",
+  "wf_bronze:bronze_flat_bolt",
+  "wf_bronze:bronze_floor",
+  "wf_bronze:bronze_frontlight",
+  "wf_bronze:bronze_grating",
+  "wf_bronze:bronze_grating_panel",
+  "wf_bronze:bronze_lamp",
+  "wf_bronze:bronze_siding",
+  "wf_bronze:bronze_support_encased_pipe",
+  "wf_bronze:bronze_support_encased_shaft",
+  "wf_bronze:bronze_truss",
+  "wf_bronze:bronze_truss_pipe",
+  "wf_bronze:bronze_truss_shaft",
+  "wf_bronze:bronze_walkway",
+  "wf_bronze:large_bronze_chain",
+  "wf_bronze:large_bronze_cogwheel"
+ ]
+}

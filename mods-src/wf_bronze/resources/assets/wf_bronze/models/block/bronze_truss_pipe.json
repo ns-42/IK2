@@ -1,0 +1,5 @@
+{
+ "parent": "bits_n_bobs:block/industrial_truss/industrial_truss_pipe",
+ "textures": {},
+ "render_type": "minecraft:cutout"
+}

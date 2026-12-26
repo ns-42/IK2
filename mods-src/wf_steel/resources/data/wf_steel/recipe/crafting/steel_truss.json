@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "P": {
+   "tag": "c:plates/steel"
+  },
+  "N": {
+   "tag": "c:nuggets/steel"
+  }
+ },
+ "pattern": [
+  "PPP",
+  "NNN",
+  "PPP"
+ ],
+ "result": {
+  "count": 8,
+  "id": "wf_steel:steel_truss"
+ }
+}

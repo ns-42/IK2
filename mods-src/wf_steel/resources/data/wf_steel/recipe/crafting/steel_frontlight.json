@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "G": [
+   {
+    "item": "minecraft:glowstone_dust"
+   },
+   {
+    "item": "minecraft:prismarine_crystals"
+   },
+   {
+    "item": "minecraft:blaze_rod"
+   }
+  ],
+  "M": {
+   "item": "alloyed:steel_casing"
+  },
+  "B": {
+   "tag": "c:stones"
+  }
+ },
+ "pattern": [
+  "GM",
+  "MB"
+ ],
+ "result": {
+  "count": 4,
+  "id": "wf_steel:steel_frontlight"
+ }
+}

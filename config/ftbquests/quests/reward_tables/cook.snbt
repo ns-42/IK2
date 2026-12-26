@@ -1,0 +1,132 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_cook.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "3678F8866F7A8164"
+	loot_size: 2
+	order_index: 4
+	rewards: [
+		{
+			count: 2
+			id: "652814D76AEEBF02"
+			item: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "61AE82F5CB76B4A1"
+			item: {
+				count: 1
+				id: "farmersdelight:chicken_soup"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "025352435D7F5C97"
+			item: {
+				count: 1
+				id: "farmersdelight:fried_rice"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "1EBF4ACAE98DDF95"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "33D50450D7559F9B"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "60C51DA37B47D610"
+			item: {
+				count: 1
+				id: "farmersdelight:onion"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1241DB1684C3BE58"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "12C46BC4F443BE37"
+			item: {
+				count: 1
+				id: "minecraft:sugar"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "32C08D23B6AF9169"
+			item: {
+				count: 1
+				id: "minecraft:glass_bottle"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "547CF3BAA2C0D829"
+			item: {
+				count: 1
+				id: "farmersdelight:milk_bottle"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "237DC3D08FD0262E"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 1.5f
+		}
+		{ id: "46621C0F8A23A1B2", item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" } }
+		{ id: "38CF331CDB8DF12C", item: { count: 1, id: "farmersdelight:roast_chicken_block" } }
+		{ id: "49616A4D91938D6F", item: { count: 1, id: "farmersdelight:shepherds_pie_block" } }
+		{ id: "7F0FB835ACEFF1A7", item: { count: 1, id: "farmersdelight:stuffed_pumpkin_block" } }
+		{
+			id: "71B3A884A7357BF3"
+			item: {
+				count: 1
+				id: "farmersdelight:skillet"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "16189BEC10888558"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			weight: 0.7f
+		}
+	]
+}

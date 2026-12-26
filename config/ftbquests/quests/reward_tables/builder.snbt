@@ -1,0 +1,113 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_builder.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "3AE39F7F7235B7BF"
+	loot_size: 2
+	order_index: 3
+	rewards: [
+		{
+			count: 32
+			id: "718F50A0532812C7"
+			item: {
+				count: 1
+				id: "minecraft:bricks"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 32
+			id: "37B0057A89469685"
+			item: {
+				count: 1
+				id: "minecraft:stone_bricks"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 16
+			id: "131F164EE6B96E0F"
+			item: {
+				count: 1
+				id: "minecraft:glass"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 32
+			id: "7EC1E02F9C13ACC6"
+			item: {
+				count: 1
+				id: "minecraft:oak_planks"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "3ACD44B29410DCB7"
+			item: {
+				count: 1
+				id: "minecraft:lantern"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "7104F5C6A367C27A"
+			item: {
+				count: 1
+				id: "minecraft:white_wool"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "7724814C203AFBB7"
+			item: {
+				count: 1
+				id: "minecraft:scaffolding"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "31D32356697E6D4B"
+			item: {
+				count: 1
+				id: "supplementaries:rope"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "67950C1F7C04794B"
+			item: {
+				count: 1
+				id: "minecraft:sea_lantern"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 8
+			id: "1AC4E3AC7576A721"
+			item: {
+				count: 1
+				id: "minecraft:shroomlight"
+			}
+		}
+		{
+			count: 8
+			id: "29737436E899C3C2"
+			item: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+		}
+		{ id: "3AE69BFA9CCBAEAF", item: { count: 1, id: "chipped:mason_table" } }
+		{ id: "78A37798707E0242", item: { count: 1, id: "chipped:carpenters_table" } }
+		{ id: "0C4A86ABB8026B65", item: { count: 1, id: "chipped:glassblower" } }
+	]
+}

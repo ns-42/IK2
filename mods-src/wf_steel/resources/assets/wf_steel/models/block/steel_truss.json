@@ -1,0 +1,8 @@
+{
+ "parent": "bits_n_bobs:block/industrial_truss/industrial_truss",
+ "textures": {
+  "1": "bits_n_bobs:block/industrial_truss_steel",
+  "particle": "bits_n_bobs:block/industrial_truss_steel"
+ },
+ "render_type": "minecraft:cutout"
+}

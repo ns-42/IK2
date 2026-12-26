@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "wf_steel:block/steel_sheet_metal_horizontal",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "wf_steel:block/steel_sheet_metal"
+  },
+  "axis=z": {
+   "model": "wf_steel:block/steel_sheet_metal_horizontal",
+   "x": 90
+  }
+ }
+}

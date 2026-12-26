@@ -1,0 +1,17 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "wf_core:block/bronze_catwalk"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_core:block/bronze_catwalk_support"
+   },
+   "when": {
+    "bottom": "true"
+   }
+  }
+ ]
+}

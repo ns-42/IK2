@@ -1,0 +1,9 @@
+{
+  "parent": "create_connected:block/inverted_gearshift/block_powered",
+  "textures": {
+    "0": "create_connected_encased:block/inverted_gearshift_on/bronze",
+    "1": "createcasing:block/gearbox/bronze",
+    "2": "createcasing:block/funnel_frame/bronze",
+    "particle": "create_connected_encased:block/inverted_gearshift_on/bronze"
+  }
+}

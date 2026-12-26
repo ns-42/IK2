@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "wf_steel:steel_encased_flanged_cogwheel",
+  "wf_steel:steel_encased_large_flanged_cogwheel",
+  "wf_steel:steel_grating",
+  "wf_steel:steel_truss"
+ ]
+}

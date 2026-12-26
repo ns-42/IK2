@@ -1,0 +1,4087 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "brewing"
+	group: "372D8EE76C35DB8C"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_brewing.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "518BF91D643404D3"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "0A2A16A6A6E3FB8B"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9815d
+			x: 2.0d
+			y: -0.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4C59EDC94A6DBE0E"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.6481d
+			x: 2.0d
+			y: -0.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "10821100F4617534"
+			image: "wf_core:textures/quests/look/sign_4.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.6481d
+			x: 3.3d
+			y: 6.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4EC5A8097DCA5A9D"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.3148d
+			x: 3.3d
+			y: 6.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1AE024BA7951E40B"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.8333d
+			x: 1.3d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5655850E01C4A736"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.5d
+			x: 1.3d
+			y: -9.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "5F64D0778C81D6A5"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.4259d
+			x: -1.7d
+			y: -16.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "52C1331BADFC1BD6"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.0926d
+			x: -1.7d
+			y: -16.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "38D37FE503693BD9"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0926d
+			x: 2.7d
+			y: -17.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "7204A1AF82AEBA4C"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7593d
+			x: 2.7d
+			y: -17.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "35D97D48FB5639C1"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.6852d
+			x: 12.2d
+			y: -7.7d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "2CCCAC95DD1697F6"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.3519d
+			x: 12.2d
+			y: -7.7d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "7511E7A95396250C"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0926d
+			x: -4.95d
+			y: -3.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5395A9DFE778501F"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7593d
+			x: -4.95d
+			y: -3.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "73F00E509B19D765"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.6481d
+			x: 9.9d
+			y: -1.7d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "01A55E89B2862A8C"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.3148d
+			x: 9.9d
+			y: -1.7d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1BD48AAA92B30E30"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.8333d
+			x: 5.6d
+			y: 5.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "7D70899EE77F0D29"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.5d
+			x: 5.6d
+			y: 5.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "16D5FB5F737FD9E6"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.2778d
+			x: 13.4d
+			y: 6.75d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "77E9AE6E536D5793"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.9444d
+			x: 13.4d
+			y: 6.75d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "79FDD25F248F9EEF"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.3519d
+			x: -3.0d
+			y: -11.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "52C62C2656C27DA2"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.0185d
+			x: -3.0d
+			y: -11.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1EDA5019A521017E"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.6852d
+			x: 7.03d
+			y: -10.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "11AB8CF0275CFC20"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.3519d
+			x: 7.03d
+			y: -10.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "29E3076B98BC9BE2"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0185d
+			x: -9.1d
+			y: -4.95d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "510089F017B433DD"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.6852d
+			x: -9.1d
+			y: -4.95d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "34AE246163B298B5"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.1667d
+			x: -7.6d
+			y: -12.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "60C0BFE440133A21"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8333d
+			x: -7.6d
+			y: -12.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "43B5B5AC91760150"
+			image: "wf_core:textures/quests/look/sign_4.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.8333d
+			x: -10.0d
+			y: -3.95d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "780DEA5783F57EC5"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.5d
+			x: -10.0d
+			y: -3.95d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "600AAC40C4C0D73A"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.6481d
+			x: -6.75d
+			y: 5.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "7FFB75C5E4866373"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.3148d
+			x: -6.75d
+			y: 5.6d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3224D0D3704B54B5"]
+			icon: {
+				id: "kaleidoscope_tavern:barrel"
+			}
+			id: "4CFD736170801B11"
+			rewards: [{
+				count: 16
+				id: "156BAA7C9DFE0F4B"
+				item: {
+					count: 1
+					id: "minecraft:glass_bottle"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "52ED6456465B13DA"
+				item: { count: 1, id: "kaleidoscope_tavern:barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4CFD736170801B11"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:bar_counter"
+			}
+			id: "64E7047F2B443611"
+			rewards: [
+				{
+					id: "251D1648339D3982"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3FAEB9B5FEAA6A08"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "47D8CC7C1D21ABEE"
+				item: { count: 1, id: "kaleidoscope_tavern:bar_counter" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4CFD736170801B11"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:shaker"
+			}
+			id: "5179D8ACC8CBF55A"
+			rewards: [
+				{
+					id: "123903CF78383D8F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7C3A994BE4C44E4C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "26203E1DB869FD91"
+				item: { count: 1, id: "kaleidoscope_tavern:shaker" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			dependencies: ["5179D8ACC8CBF55A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:empty_glassware"
+			}
+			id: "1B063C570D687654"
+			rewards: [
+				{
+					id: "63F11748D2F1357C"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "459A32A8072DF5D3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "142431D2B259D5AE"
+				item: { count: 1, id: "kaleidoscope_tavern:empty_glassware" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4CFD736170801B11"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:empty_bottle"
+			}
+			id: "444293427DF50520"
+			rewards: [
+				{
+					id: "74164E3B85F89122"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "77F0DBEF09272F66"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "40C2F1F3B817FFB9"
+				item: { count: 1, id: "kaleidoscope_tavern:empty_bottle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4CFD736170801B11"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:tap"
+			}
+			id: "4E021EC1B3711DD7"
+			optional: true
+			rewards: [
+				{
+					id: "2B475CB1539544D1"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "738F706DB523A389"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "263649F9D8983A49"
+				item: { count: 1, id: "kaleidoscope_tavern:tap" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["13FB14D9B29BB35E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:chalkboard"
+			}
+			id: "044CC83B2ACDA29C"
+			optional: true
+			rewards: [
+				{
+					id: "14FC8E06ABC6EFAD"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1A739289D6AE89FC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6B387ADA9A6D5DFD"
+				item: { count: 1, id: "kaleidoscope_tavern:chalkboard" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4CFD736170801B11"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:brown_bar_stool"
+			}
+			id: "13FB14D9B29BB35E"
+			optional: true
+			rewards: [
+				{
+					id: "1B2055045B95C3D5"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "760AAF03325DC2BE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "22120BC7A18FAA2B"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_tavern:black_bar_stool)item(kaleidoscope_tavern:blue_bar_stool)item(kaleidoscope_tavern:brown_bar_stool)item(kaleidoscope_tavern:cyan_bar_stool)item(kaleidoscope_tavern:gray_bar_stool)item(kaleidoscope_tavern:green_bar_stool)item(kaleidoscope_tavern:light_blue_bar_stool)item(kaleidoscope_tavern:light_gray_bar_stool)item(kaleidoscope_tavern:lime_bar_stool)item(kaleidoscope_tavern:magenta_bar_stool)item(kaleidoscope_tavern:orange_bar_stool)item(kaleidoscope_tavern:pink_bar_stool)item(kaleidoscope_tavern:purple_bar_stool)item(kaleidoscope_tavern:red_bar_stool)item(kaleidoscope_tavern:white_bar_stool)item(kaleidoscope_tavern:yellow_bar_stool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["13FB14D9B29BB35E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:red_sofa"
+			}
+			id: "7AA0FCE0B40BAC66"
+			optional: true
+			rewards: [
+				{
+					id: "5E6785B715D68B4E"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3232CF115D0678FA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "156AB534043EE094"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_tavern:black_sofa)item(kaleidoscope_tavern:blue_sofa)item(kaleidoscope_tavern:brown_sofa)item(kaleidoscope_tavern:cyan_sofa)item(kaleidoscope_tavern:gray_sofa)item(kaleidoscope_tavern:green_sofa)item(kaleidoscope_tavern:light_blue_sofa)item(kaleidoscope_tavern:light_gray_sofa)item(kaleidoscope_tavern:lime_sofa)item(kaleidoscope_tavern:magenta_sofa)item(kaleidoscope_tavern:orange_sofa)item(kaleidoscope_tavern:pink_sofa)item(kaleidoscope_tavern:purple_sofa)item(kaleidoscope_tavern:red_sofa)item(kaleidoscope_tavern:white_sofa)item(kaleidoscope_tavern:yellow_sofa))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["13FB14D9B29BB35E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:bar_cabinet"
+			}
+			id: "2FBB557CEB3422E2"
+			optional: true
+			rewards: [
+				{
+					id: "08DE569BDC23B37E"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7A876C9A5C15B9E9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6CED49E9E9CA3691"
+				item: { count: 1, id: "kaleidoscope_tavern:bar_cabinet" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["13FB14D9B29BB35E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:string_lights_colorless"
+			}
+			id: "6191CB26FBC16BED"
+			optional: true
+			rewards: [
+				{
+					id: "60723FE7FAE41DBF"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "33266824002B2BA7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2236770CB5EB2F51"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_tavern:string_lights_black)item(kaleidoscope_tavern:string_lights_blue)item(kaleidoscope_tavern:string_lights_brown)item(kaleidoscope_tavern:string_lights_colorless)item(kaleidoscope_tavern:string_lights_cyan)item(kaleidoscope_tavern:string_lights_gray)item(kaleidoscope_tavern:string_lights_green)item(kaleidoscope_tavern:string_lights_light_blue)item(kaleidoscope_tavern:string_lights_light_gray)item(kaleidoscope_tavern:string_lights_lime)item(kaleidoscope_tavern:string_lights_magenta)item(kaleidoscope_tavern:string_lights_orange)item(kaleidoscope_tavern:string_lights_pink)item(kaleidoscope_tavern:string_lights_purple)item(kaleidoscope_tavern:string_lights_red)item(kaleidoscope_tavern:string_lights_white)item(kaleidoscope_tavern:string_lights_yellow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6191CB26FBC16BED"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:bell_pendant_lamp"
+			}
+			id: "22576D7B67081DD7"
+			optional: true
+			rewards: [
+				{
+					id: "35841600A49D0EFE"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "71F5B3E71867BC99"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1436BB1DBE8B2591"
+				item: { count: 1, id: "kaleidoscope_tavern:bell_pendant_lamp" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["044CC83B2ACDA29C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:base_sandwich_board"
+			}
+			id: "1DEA2F5E62D9A1EB"
+			optional: true
+			rewards: [
+				{
+					id: "7CAA400178A92B98"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6ACFDDF54515761D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "545C48ED98951160"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_tavern:allium_sandwich_board)item(kaleidoscope_tavern:azure_bluet_sandwich_board)item(kaleidoscope_tavern:base_sandwich_board)item(kaleidoscope_tavern:cornflower_sandwich_board)item(kaleidoscope_tavern:grass_sandwich_board)item(kaleidoscope_tavern:orchid_sandwich_board)item(kaleidoscope_tavern:peony_sandwich_board)item(kaleidoscope_tavern:pink_petals_sandwich_board)item(kaleidoscope_tavern:pitcher_plant_sandwich_board)item(kaleidoscope_tavern:poppy_sandwich_board)item(kaleidoscope_tavern:sunflower_sandwich_board)item(kaleidoscope_tavern:torchflower_sandwich_board)item(kaleidoscope_tavern:tulip_sandwich_board)item(kaleidoscope_tavern:wither_rose_sandwich_board))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["444293427DF50520"]
+			icon: {
+				id: "kaleidoscope_tavern:pressing_tub"
+			}
+			id: "2FF54D8143635ABF"
+			rewards: [{
+				count: 4
+				id: "65655B34C2F5273F"
+				item: {
+					count: 1
+					id: "kaleidoscope_tavern:grapevine"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "188BD2EDB38080D2"
+					item: { count: 1, id: "kaleidoscope_tavern:trellis" }
+					type: "item"
+				}
+				{
+					id: "4FCA007F159399FD"
+					item: { count: 1, id: "kaleidoscope_tavern:pressing_tub" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2FF54D8143635ABF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:grape"
+			}
+			id: "12DC309BAB49315D"
+			rewards: [
+				{
+					id: "75231818A9716064"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6A3C931F608985E6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "789E31A02633D64F"
+				item: { count: 1, id: "kaleidoscope_tavern:grape" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2FF54D8143635ABF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:green_grape"
+			}
+			id: "244C907B2404B219"
+			rewards: [
+				{
+					id: "3C021663131CBB92"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "58BB715E472F27DB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "0A3E6B4242A0E9C4"
+				item: { count: 1, id: "kaleidoscope_tavern:green_grape" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2FF54D8143635ABF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:gold_grape"
+			}
+			id: "048A73E4C4AF6750"
+			optional: true
+			rewards: [
+				{
+					id: "3AAD9487A232EF95"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "155D348265B25606"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "3592E2AE09BEAE8C"
+				item: { count: 1, id: "kaleidoscope_tavern:gold_grape" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -9.0d
+		}
+		{
+			dependencies: ["048A73E4C4AF6750"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:ice_grape"
+			}
+			id: "27BBD4A8F03CFA75"
+			optional: true
+			rewards: [
+				{
+					id: "5963FDCCBAD9A264"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "102CFBB2140A8E9B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "78D67FF8DA87791C"
+				item: { count: 1, id: "kaleidoscope_tavern:ice_grape" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["12DC309BAB49315D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:grape_bucket"
+			}
+			id: "53D25A3B800AEE61"
+			rewards: [
+				{
+					id: "698D94C98029D3F3"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "5B54DA50D01F8957"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "409883F047A8097C"
+				item: { count: 1, id: "kaleidoscope_tavern:grape_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["53D25A3B800AEE61"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:wine"
+			}
+			id: "44EABDB67768322B"
+			rewards: [
+				{
+					id: "75802F8AE0FF9EE9"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1A13848B9B043CC6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5D5699AE0A1F9267"
+				item: { count: 1, id: "kaleidoscope_tavern:wine" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["44EABDB67768322B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:carignan"
+			}
+			id: "25652B8BEC3E8077"
+			rewards: [
+				{
+					id: "6A2EBE76C2F9061C"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "180595069F033268"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "203261F681F2C55F"
+				item: { count: 1, id: "kaleidoscope_tavern:carignan" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -14.75d
+		}
+		{
+			dependencies: ["33701890C0635A26"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+			}
+			id: "18F148F5E78274B6"
+			optional: true
+			rewards: [
+				{
+					id: "633412EF867DA85C"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1F95C1589229BFDC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "52B518F937010415"
+				item: { count: 1, id: "kaleidoscope_tavern:sauvignon_blanc_dry_white" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["18F148F5E78274B6"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:riesling_dry_white"
+			}
+			id: "2D147BC2F614A0DE"
+			optional: true
+			rewards: [
+				{
+					id: "2F76AB5B058333A7"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "2799E5F704517DD8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "12D7D0EE665E55CE"
+				item: { count: 1, id: "kaleidoscope_tavern:riesling_dry_white" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["27BBD4A8F03CFA75"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:ice_wine"
+			}
+			id: "30C2310ACF355881"
+			optional: true
+			rewards: [
+				{
+					id: "1F88057FDB364E06"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "26844986FCA363CC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3C3783A2B2D84198"
+				item: { count: 1, id: "kaleidoscope_tavern:ice_wine" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["44EABDB67768322B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:champagne"
+			}
+			id: "62593A4F8B89B395"
+			optional: true
+			rewards: [
+				{
+					id: "77F15ADA9388F82C"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "52BD0951DE116633"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0F80AECEE92E3A74"
+				item: { count: 1, id: "kaleidoscope_tavern:champagne" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -14.75d
+		}
+		{
+			dependencies: ["44EABDB67768322B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:tilted_rack"
+			}
+			id: "12D3067D3D3803D2"
+			optional: true
+			rewards: [
+				{
+					id: "7431F068E7EE3BE6"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1FA7A5B43CDE1308"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6AB258DE10B8536E"
+				item: { count: 1, id: "kaleidoscope_tavern:tilted_rack" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -14.75d
+		}
+		{
+			dependencies: ["53D25A3B800AEE61"]
+			icon: {
+				id: "vinery:noir_wine"
+			}
+			id: "7910639B4A640764"
+			rewards: [{
+				id: "26E835F043CB430C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "60848E6EA07A4B38"
+				item: { count: 1, id: "vinery:noir_wine" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: -13.1d
+		}
+		{
+			dependencies: ["7910639B4A640764"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:mead"
+			}
+			id: "503A812B73D220B3"
+			rewards: [
+				{
+					id: "70DF03213B8EABD0"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "656ED12061F2A3DC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "43F37DBCCEB1357A"
+				item: { count: 1, id: "vinery:mead" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: -16.0d
+		}
+		{
+			dependencies: ["7910639B4A640764"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:apple_cider"
+			}
+			id: "3EB6167F0221A428"
+			rewards: [
+				{
+					id: "62AAF61FBB9F5452"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6E407F67410ED83A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "46FFFBABECD00A3C"
+				item: { count: 1, id: "vinery:apple_cider" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: -16.0d
+		}
+		{
+			dependencies: ["7C704FA0E422FA7A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:eiswein"
+			}
+			id: "6627A6C749F80403"
+			optional: true
+			rewards: [
+				{
+					id: "4ECC8AFB08D1C445"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "64E8420094B8B997"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2E1012C0056094B9"
+				item: { count: 1, id: "vinery:eiswein" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["7910639B4A640764"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:cherry_wine"
+			}
+			id: "5F10B900837D430E"
+			optional: true
+			rewards: [
+				{
+					id: "7AD12B3AECFF3884"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "63F51A532FA092E8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "193AF0BB1D2B31D4"
+				item: { count: 1, id: "vinery:cherry_wine" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3EB6167F0221A428"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:apple_wine"
+			}
+			id: "09B508ABC39F27C4"
+			optional: true
+			rewards: [
+				{
+					id: "48A55DEDCE0618F3"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "4448DC21CC44BADB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7E4371FD2426FB8E"
+				item: { count: 1, id: "vinery:apple_wine" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: -18.0d
+		}
+		{
+			dependencies: ["1C9D3AC9E942B555"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:kelp_cider"
+			}
+			id: "176E123C0916C584"
+			optional: true
+			rewards: [
+				{
+					id: "6528A18D2256E8A4"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "14AD6FF4C54C2F69"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7B8538B4DA1D8F51"
+				item: { count: 1, id: "vinery:kelp_cider" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0E3D823DA26E546A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:glowing_wine"
+			}
+			id: "769DD537DD5106B7"
+			optional: true
+			rewards: [
+				{
+					id: "12E2F400912406BC"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "36C7007014338359"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6184A1D36336D3DB"
+				item: { count: 1, id: "vinery:glowing_wine" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -13.5d
+		}
+		{
+			dependencies: [
+				"7C704FA0E422FA7A"
+				"4943F999EAD55C9A"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:chorus_wine"
+			}
+			id: "1A6AC4D5977CA13D"
+			optional: true
+			rewards: [
+				{
+					id: "78A2D9E9447DAC3F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6CFF9FEE200396E9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "63C0BAC3AFD9C94A"
+				item: { count: 1, id: "vinery:chorus_wine" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -17.25d
+		}
+		{
+			dependencies: ["1C9D3AC9E942B555"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:creepers_crush"
+			}
+			id: "1702C944786127F7"
+			optional: true
+			rewards: [
+				{
+					id: "3CE95232BD61420E"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "0652E6307B15244C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3F2AB1283DA016A6"
+				item: { count: 1, id: "vinery:creepers_crush" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2AA9A356D1A9B39A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:magnetic_wine"
+			}
+			id: "224390008D682267"
+			optional: true
+			rewards: [
+				{
+					id: "1A3A29146CF4EBF8"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "57E0BD18890A1CE2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "16412037DDECF909"
+				item: { count: 1, id: "vinery:magnetic_wine" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["444293427DF50520"]
+			icon: {
+				id: "kaleidoscope_tavern:rum"
+			}
+			id: "14356FB72F2D558F"
+			rewards: [{
+				id: "6255140C25B9AFBB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1A15F9FF0967BA19"
+				item: { count: 1, id: "kaleidoscope_tavern:rum" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["14356FB72F2D558F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:vodka"
+			}
+			id: "2E74E704ECEFB7FD"
+			rewards: [
+				{
+					id: "7CF851C42361577B"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "308CCBED151B7100"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "69B4632929487FB9"
+				item: { count: 1, id: "kaleidoscope_tavern:vodka" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["14356FB72F2D558F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:whiskey"
+			}
+			id: "3AB9B81A2815DB4C"
+			rewards: [
+				{
+					id: "447FF97206486CFC"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6B5BDADC53A900E3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1C7288475692875E"
+				item: { count: 1, id: "kaleidoscope_tavern:whiskey" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["44EABDB67768322B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:brandy"
+			}
+			id: "15392DAA5F428232"
+			rewards: [
+				{
+					id: "4B0E09F90B3B73A3"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "360A1E019B2EEEDC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "71649CFAC261E780"
+				item: { count: 1, id: "kaleidoscope_tavern:brandy" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: -14.75d
+		}
+		{
+			dependencies: ["30C2310ACF355881"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:sherry"
+			}
+			id: "236180B23FB333AE"
+			optional: true
+			rewards: [
+				{
+					id: "29BBE9224B35B4F1"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "16865240DB5AE730"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "16C4FC929D819F62"
+				item: { count: 1, id: "kaleidoscope_tavern:sherry" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["048A73E4C4AF6750"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:honey_wine"
+			}
+			id: "7170DE03B29E4B56"
+			optional: true
+			rewards: [
+				{
+					id: "3C260EC0741E3704"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "2699CA63B1F9DDA9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "39DA99EB0CA55E31"
+				item: { count: 1, id: "kaleidoscope_tavern:honey_wine" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["00AEFC5D2C0780DE"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:plum_wine"
+			}
+			id: "670B31E885901210"
+			optional: true
+			rewards: [
+				{
+					id: "189AF569D9F7DB5D"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7FD003E1D8A9C4B6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4ADED2A7B1E0B0EC"
+				item: { count: 1, id: "kaleidoscope_tavern:plum_wine" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["387FD91C162A28B1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_fruit_brew:apple_cider"
+			}
+			id: "15ACC6EF4E71540B"
+			optional: true
+			rewards: [
+				{
+					id: "32EC2B8F3934584D"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "2298B6EA25812574"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6D1C27EBB2DBB7DF"
+				item: { count: 1, id: "kaleidoscope_fruit_brew:apple_cider" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["15ACC6EF4E71540B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_fruit_brew:blueberry_wine"
+			}
+			id: "147484BB3A3E09F6"
+			optional: true
+			rewards: [
+				{
+					id: "0C1143A575A75B6C"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "10313FA845D3DE29"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "11A77A43E5BEC150"
+				item: { count: 1, id: "kaleidoscope_fruit_brew:blueberry_wine" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["15ACC6EF4E71540B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_fruit_brew:glowberry_wine"
+			}
+			id: "7869F79AFC5426CE"
+			optional: true
+			rewards: [
+				{
+					id: "5A8C3592C5C56631"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "34BA2CD90EE083E2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7A20B15D0E1AC683"
+				item: { count: 1, id: "kaleidoscope_fruit_brew:glowberry_wine" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["15ACC6EF4E71540B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_fruit_brew:tequila"
+			}
+			id: "74525E3F4965BAC2"
+			optional: true
+			rewards: [
+				{
+					id: "5727732C1DDD4F8B"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "327FD36AF47638DE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "11A8987EC08AFD96"
+				item: { count: 1, id: "kaleidoscope_fruit_brew:tequila" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B063C570D687654"]
+			icon: {
+				id: "kaleidoscope_tavern:mojito"
+			}
+			id: "45563D4C9058BA65"
+			rewards: [{
+				id: "73F457143DA043EB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "63F3F8C240288C35"
+				item: { count: 1, id: "kaleidoscope_tavern:mojito" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["45563D4C9058BA65"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:screwdriver"
+			}
+			id: "45BA55F55C277E47"
+			rewards: [
+				{
+					id: "0A1DDEF0991F2F37"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6A93420BBC1C26BD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3EFD006EE2846F48"
+				item: { count: 1, id: "kaleidoscope_tavern:screwdriver" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["45563D4C9058BA65"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:bloody_mary"
+			}
+			id: "533991FE991D2C77"
+			rewards: [
+				{
+					id: "1A28F6CE70DD65F8"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "36C4D81C7406A179"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "75F01D1F24F599ED"
+				item: { count: 1, id: "kaleidoscope_tavern:bloody_mary" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7F452737C3260F32"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:white_lady"
+			}
+			id: "4A355705CE9B00E7"
+			optional: true
+			rewards: [
+				{
+					id: "7B2EF8274D0669A2"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1C8660D8353C1C4D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "375EFDF160F2C989"
+				item: { count: 1, id: "kaleidoscope_tavern:white_lady" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["533991FE991D2C77"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:godfather"
+			}
+			id: "0DDEFF6AABB6B009"
+			optional: true
+			rewards: [
+				{
+					id: "6CC10C36EA56A277"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "5940CCE41926D289"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1080C71C95F836CD"
+				item: { count: 1, id: "kaleidoscope_tavern:godfather" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["45563D4C9058BA65"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:grasshopper"
+			}
+			id: "7F452737C3260F32"
+			optional: true
+			rewards: [
+				{
+					id: "2690C41FF9BAD74B"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "4DCB3CE1326CAEE4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1A7E93DE9F89AA10"
+				item: { count: 1, id: "kaleidoscope_tavern:grasshopper" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"048A73E4C4AF6750"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:sunset_glow"
+			}
+			id: "5FE012C79A8403CC"
+			optional: true
+			rewards: [
+				{
+					id: "37C812821223F08F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "22DBA77E080B3F4B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "360A71E74D22E1FB"
+				item: { count: 1, id: "kaleidoscope_tavern:sunset_glow" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["048A73E4C4AF6750"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:miners_star"
+			}
+			id: "1028F6C91975F415"
+			optional: true
+			rewards: [
+				{
+					id: "6E852F6A5231A97F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3AF64673E80374B0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4184E6A1C4A6AE2D"
+				item: { count: 1, id: "kaleidoscope_tavern:miners_star" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["45563D4C9058BA65"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:depth_charge"
+			}
+			id: "716EC909F8EB19BC"
+			optional: true
+			rewards: [
+				{
+					id: "5DB41B20DC0193D4"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "079154EFE73DC3E0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "118555E026391AAF"
+				item: { count: 1, id: "kaleidoscope_tavern:depth_charge" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.4d
+		}
+		{
+			dependencies: ["716EC909F8EB19BC"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:nether_special"
+			}
+			id: "1B15CBA05C0931A9"
+			optional: true
+			rewards: [
+				{
+					id: "6E98D65C873AF822"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3614D844AA57F369"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "47E9F1F232AD33AB"
+				item: { count: 1, id: "kaleidoscope_tavern:nether_special" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["716EC909F8EB19BC"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:sculk_special"
+			}
+			id: "13291F2872D5647B"
+			optional: true
+			rewards: [
+				{
+					id: "505A7400CBEA72D1"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "2449FEB49FDAE262"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1F4A360A0F332EF4"
+				item: { count: 1, id: "kaleidoscope_tavern:sculk_special" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["45BA55F55C277E47"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:signature_cocktail"
+			}
+			id: "67F0654AFE86CC53"
+			optional: true
+			rewards: [
+				{
+					id: "5E4A0E57C481C699"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3CA9C20C5916BBE8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "58B55AF9ED3F01F2"
+				item: { count: 1, id: "kaleidoscope_tavern:signature_cocktail" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"53D25A3B800AEE61"
+				"06D632A29F7AA847"
+			]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "2E87BA7F62714F53"
+			rewards: [
+				{
+					id: "55955139B38265DC"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "58462A1D217103D9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "367014B4F6D8BBE7"
+					item: { count: 1, id: "create:mechanical_press" }
+					type: "item"
+				}
+				{
+					id: "02DBAE57764CA26B"
+					item: { count: 1, id: "create:basin" }
+					type: "item"
+				}
+			]
+			x: -2.9d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2E87BA7F62714F53"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:spout"
+			}
+			id: "7330E3574BF91677"
+			rewards: [
+				{
+					id: "2FE1819F882AD784"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7CCDD2FE5745975C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "37104D1CCC4C0759"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: -4.55d
+			y: -7.75d
+		}
+		{
+			dependencies: ["2E87BA7F62714F53"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:fluid_tank"
+			}
+			id: "364B46ED851F6F50"
+			rewards: [
+				{
+					id: "1C76BE1DC8DA4E37"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "321E944159CA7BA8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6F9D9A187981366D"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: -3.05d
+			y: -7.75d
+		}
+		{
+			dependencies: ["2E87BA7F62714F53"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "1EB47010D6068E62"
+			rewards: [
+				{
+					id: "0C990CCE1A8386B3"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "053ECB66A84C25D6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "07CA604985AD935E"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: -1.55d
+			y: -7.75d
+		}
+		{
+			dependencies: ["244C907B2404B219"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:green_grape_bucket"
+			}
+			id: "33701890C0635A26"
+			rewards: [
+				{
+					id: "2BF27FC972DD46DF"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "35EB0C1BAEFC43E5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "09E4C96CE1E0D78B"
+				item: { count: 1, id: "kaleidoscope_tavern:green_grape_bucket" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2FF54D8143635ABF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createfood:apple_juice_bucket"
+			}
+			id: "387FD91C162A28B1"
+			rewards: [
+				{
+					id: "141B41F1B585B7C7"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "71EB61025E4EFD20"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "06A350806F0FFDFE"
+				item: { count: 1, id: "createfood:apple_juice_bucket" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -3.75d
+		}
+		{
+			dependencies: ["387FD91C162A28B1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createfood:berry_juice_bucket"
+			}
+			id: "00AEFC5D2C0780DE"
+			rewards: [
+				{
+					id: "003621A29FA248D1"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "259F2945423D40FF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "301CE49E7B9B1DC9"
+				item: { count: 1, id: "createfood:berry_juice_bucket" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["298BE811A138D86D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:red_grape"
+			}
+			id: "6A6BEA15BDD9D758"
+			rewards: [
+				{
+					id: "173517FCBFD747AD"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "103CE4C4FB74878F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7F34FA30A28F6EB3"
+				item: { count: 1, id: "vinery:red_grape" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -15.0d
+		}
+		{
+			dependencies: ["298BE811A138D86D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:white_grape"
+			}
+			id: "0E3D823DA26E546A"
+			rewards: [
+				{
+					id: "393C9CB0F4802E8F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1233F5EC432FB063"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "66F40F97D6FBD69D"
+				item: { count: 1, id: "vinery:white_grape" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -13.5d
+		}
+		{
+			dependencies: ["298BE811A138D86D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:jungle_grapes_red"
+			}
+			id: "2AA9A356D1A9B39A"
+			rewards: [
+				{
+					id: "50A3CE3323EA2CEE"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "075B87A35E21E169"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "24BC6BCD478F7F8A"
+				item: { count: 1, id: "vinery:jungle_grapes_red" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -12.0d
+		}
+		{
+			dependencies: ["298BE811A138D86D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:savanna_grapes_white"
+			}
+			id: "1C9D3AC9E942B555"
+			rewards: [
+				{
+					id: "0EF2ADEFA33E8467"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "2FD536DCB9E4EEEE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2339EDF753BA4589"
+				item: { count: 1, id: "vinery:savanna_grapes_white" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -9.75d
+		}
+		{
+			dependencies: ["298BE811A138D86D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:taiga_grapes_red"
+			}
+			id: "7C704FA0E422FA7A"
+			rewards: [
+				{
+					id: "3576241ADFA0E424"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6A62873B86ACD96A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "38873FED6A4A3B08"
+				item: { count: 1, id: "vinery:taiga_grapes_red" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: -16.5d
+		}
+		{
+			dependencies: ["7910639B4A640764"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:oak_lattice"
+			}
+			id: "298BE811A138D86D"
+			rewards: [
+				{
+					id: "2BA51C61BC9B15A4"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7A004CD8800EAFB6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "50B9652EC9C5ECFF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(vinery:acacia_lattice)item(vinery:bamboo_lattice)item(vinery:birch_lattice)item(vinery:cherry_lattice)item(vinery:dark_cherry_lattice)item(vinery:dark_oak_lattice)item(vinery:jungle_lattice)item(vinery:mangrove_lattice)item(vinery:oak_lattice)item(vinery:spruce_lattice))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -13.1d
+		}
+		{
+			dependencies: [
+				"2FF54D8143635ABF"
+				"4C8F0421E3228D75"
+			]
+			icon: {
+				id: "kaleidoscope_dim_wine:crimson_grape"
+			}
+			id: "7396076D87025C1E"
+			rewards: [
+				{
+					id: "4798CC28F437213D"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7D1E865C072AB52A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4EC62D6D4743B072"
+				item: { count: 1, id: "kaleidoscope_dim_wine:crimson_grape" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7396076D87025C1E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:warped_grape"
+			}
+			id: "758A36D83F205E5B"
+			rewards: [
+				{
+					id: "24BB3461926A79A1"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "11D7C2E725657677"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2F10F77A2361B49B"
+				item: { count: 1, id: "kaleidoscope_dim_wine:warped_grape" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"7396076D87025C1E"
+				"4943F999EAD55C9A"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:dreamfruit"
+			}
+			id: "43B5341EDD587BD8"
+			rewards: [
+				{
+					id: "7E2500508B14174A"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1EF80D4F9141CDD5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3A5EA54682D67632"
+				item: { count: 1, id: "kaleidoscope_dim_wine:dreamfruit" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7396076D87025C1E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:hop"
+			}
+			id: "009DC425172314EC"
+			rewards: [
+				{
+					id: "748062AC1CD04F18"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1093CB3F2BF33E6D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "369A8359EDAB96BC"
+				item: { count: 1, id: "kaleidoscope_dim_wine:hop" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2C07F1FEAC56EE5C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:crimson_fungal_sap"
+			}
+			id: "7EDEE218692ED2DD"
+			rewards: [
+				{
+					id: "13F5DE2D552F3332"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "1FAC17572F9FEBBD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "680191111D828107"
+				item: { count: 1, id: "kaleidoscope_dim_wine:crimson_fungal_sap" }
+				type: "item"
+			}]
+			x: -8.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["758A36D83F205E5B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:warped_fungal_sap"
+			}
+			id: "7F85E7B6FDF0F819"
+			rewards: [
+				{
+					id: "34A910C6BA106F26"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "595B6808BA5BA838"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "573AEA73F25B139B"
+				item: { count: 1, id: "kaleidoscope_dim_wine:warped_fungal_sap" }
+				type: "item"
+			}]
+			x: -8.75d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7396076D87025C1E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:crimson_grape_juice_bucket"
+			}
+			id: "2C07F1FEAC56EE5C"
+			rewards: [
+				{
+					id: "136B35FD5DB91DBB"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "465E4A072BCD0A14"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "50416C6F0685F944"
+				item: { count: 1, id: "kaleidoscope_dim_wine:crimson_grape_juice_bucket" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7EDEE218692ED2DD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:crimson_crescendo"
+			}
+			id: "3C86975BAC03AF93"
+			rewards: [
+				{
+					id: "4C9F9162A40AC0D0"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "38E11D5CBE797C51"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7B0B8279BAF27D46"
+				item: { count: 1, id: "kaleidoscope_dim_wine:crimson_crescendo" }
+				type: "item"
+			}]
+			x: -10.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["43B5341EDD587BD8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:abyssal_porter"
+			}
+			id: "08F78E94F0BAA23E"
+			rewards: [
+				{
+					id: "32E5FB47B7F5AE27"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "42E0F840A631D0A7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "11E5BC9CD998B594"
+				item: { count: 1, id: "kaleidoscope_dim_wine:abyssal_porter" }
+				type: "item"
+			}]
+			x: -9.25d
+			y: -11.75d
+		}
+		{
+			dependencies: ["43B5341EDD587BD8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:silent_sherry"
+			}
+			id: "50919A58707AFF8D"
+			rewards: [
+				{
+					id: "653155CC1EE56950"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "41B4AB070AC06D81"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2DAD232C80B08B57"
+				item: { count: 1, id: "kaleidoscope_dim_wine:silent_sherry" }
+				type: "item"
+			}]
+			x: -7.75d
+			y: -11.75d
+		}
+		{
+			dependencies: ["7F85E7B6FDF0F819"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:ethereal_noble"
+			}
+			id: "56395673A2DA749E"
+			rewards: [
+				{
+					id: "0171F166E058B449"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3D20CC42810742D8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "13C1E9C9C0F51AAC"
+				item: { count: 1, id: "kaleidoscope_dim_wine:ethereal_noble" }
+				type: "item"
+			}]
+			x: -10.75d
+			y: -7.5d
+		}
+		{
+			dependencies: ["43B5341EDD587BD8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:end_starlight"
+			}
+			id: "6F10F4F71E3891BB"
+			rewards: [
+				{
+					id: "3650D580351D78C2"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6CB0FAF852BEE63E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7077AC3F2555B934"
+				item: { count: 1, id: "kaleidoscope_dim_wine:end_starlight" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: -11.75d
+		}
+		{
+			dependencies: ["43B5341EDD587BD8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_dim_wine:phantom_dream_bubble"
+			}
+			id: "3AA15659A9CEB136"
+			rewards: [
+				{
+					id: "51DB82DFB4D64AC8"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "571E47B12A45B6B9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "667BA6A7B7425970"
+				item: { count: 1, id: "kaleidoscope_dim_wine:phantom_dream_bubble" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: -11.75d
+		}
+		{
+			dependencies: ["14356FB72F2D558F"]
+			icon: {
+				id: "kaleidoscope_world_liquor:freezer"
+			}
+			id: "53803A8D78C3AB50"
+			rewards: [
+				{
+					id: "3902658177C09330"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "2D02ED193EB2AE4A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "043481D3A823C91E"
+				item: { count: 1, id: "kaleidoscope_world_liquor:freezer" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["53803A8D78C3AB50"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:tonic_water"
+			}
+			id: "6C0E30001D222AF4"
+			rewards: [
+				{
+					id: "648A0C2843C2083E"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "0032C50AC0F07364"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1AFDF479DD08FA23"
+				item: { count: 1, id: "kaleidoscope_world_liquor:tonic_water" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["53803A8D78C3AB50"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:cola"
+			}
+			id: "0CC9A3BDC288245C"
+			rewards: [
+				{
+					id: "3301FC499B1C5777"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "5C4CBFFB6BB9B404"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7E1956A58B237DAD"
+				item: { count: 1, id: "kaleidoscope_world_liquor:cola" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6C0E30001D222AF4"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:gin_tonic"
+			}
+			id: "43208007C203FD29"
+			rewards: [
+				{
+					id: "19D0D3174D5FB23A"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "7921F0A11B53AF4E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6E0C7C0F9CC3769F"
+				item: { count: 1, id: "kaleidoscope_world_liquor:gin_tonic" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0CC9A3BDC288245C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:long_island_iced_tea"
+			}
+			id: "0DCD7BF308D7D9C6"
+			rewards: [
+				{
+					id: "09E13B4C8ACCDC18"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "4299FF1E360F6780"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3C2EF8748ADA096D"
+				item: { count: 1, id: "kaleidoscope_world_liquor:long_island_iced_tea" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["53803A8D78C3AB50"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:pine_colada"
+			}
+			id: "23F00A5563EE7F5E"
+			rewards: [
+				{
+					id: "159A21F00775932F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "13F22E9703494AAC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6FC3763F9B1563DC"
+				item: { count: 1, id: "kaleidoscope_world_liquor:pine_colada" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"53803A8D78C3AB50"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:around_the_world"
+			}
+			id: "037B7955F4049C59"
+			rewards: [
+				{
+					id: "0E4A13D50A57B7C7"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "50648CF69088920C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "10A5981DD091BD40"
+				item: { count: 1, id: "kaleidoscope_world_liquor:around_the_world" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["53803A8D78C3AB50"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:oak_bar_cabinet"
+			}
+			id: "0398188269A6EEA2"
+			rewards: [
+				{
+					id: "6EF08BACCA98C1B7"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "6B06D52875A471FC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "37A527EB815755C6"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_world_liquor:birch_bar_cabinet)item(kaleidoscope_world_liquor:cherry_bar_cabinet)item(kaleidoscope_world_liquor:dark_oak_bar_cabinet)item(kaleidoscope_world_liquor:oak_bar_cabinet)item(kaleidoscope_world_liquor:spruce_bar_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0398188269A6EEA2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:oak_cellar_cabinet"
+			}
+			id: "0EE7AA1AFC6E7756"
+			rewards: [
+				{
+					id: "7ABC681FEC805331"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "53891F5C448BAB68"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5BF205BA49658F08"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_world_liquor:birch_cellar_cabinet)item(kaleidoscope_world_liquor:cherry_cellar_cabinet)item(kaleidoscope_world_liquor:dark_oak_cellar_cabinet)item(kaleidoscope_world_liquor:oak_cellar_cabinet)item(kaleidoscope_world_liquor:spruce_cellar_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["0398188269A6EEA2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:oak_glass_bar_cabinet"
+			}
+			id: "09A9F010744489C7"
+			rewards: [
+				{
+					id: "1B953420A8CFD541"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "5951C1C2CDC25E2D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "634515A32C2A71BB"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_world_liquor:birch_glass_bar_cabinet)item(kaleidoscope_world_liquor:cherry_glass_bar_cabinet)item(kaleidoscope_world_liquor:dark_oak_glass_bar_cabinet)item(kaleidoscope_world_liquor:oak_glass_bar_cabinet)item(kaleidoscope_world_liquor:spruce_glass_bar_cabinet))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["0398188269A6EEA2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:bar_stool_red"
+			}
+			id: "10267DED1B8478DD"
+			rewards: [
+				{
+					id: "6E975CD95E5153FA"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "3D1995855A72D2B7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2D758A1CEBB16F51"
+				item: { components: { "ftbfiltersystem:filter": "or(item(kaleidoscope_world_liquor:bar_stool_black)item(kaleidoscope_world_liquor:bar_stool_blue)item(kaleidoscope_world_liquor:bar_stool_brown)item(kaleidoscope_world_liquor:bar_stool_cyan)item(kaleidoscope_world_liquor:bar_stool_gray)item(kaleidoscope_world_liquor:bar_stool_green)item(kaleidoscope_world_liquor:bar_stool_light_blue)item(kaleidoscope_world_liquor:bar_stool_light_gray)item(kaleidoscope_world_liquor:bar_stool_lime)item(kaleidoscope_world_liquor:bar_stool_magenta)item(kaleidoscope_world_liquor:bar_stool_orange)item(kaleidoscope_world_liquor:bar_stool_pink)item(kaleidoscope_world_liquor:bar_stool_purple)item(kaleidoscope_world_liquor:bar_stool_red)item(kaleidoscope_world_liquor:bar_stool_white)item(kaleidoscope_world_liquor:bar_stool_yellow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["0398188269A6EEA2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:green_pendant_lamp"
+			}
+			id: "23C205C8963226A6"
+			rewards: [
+				{
+					id: "6D7513A44701F44F"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "13A11F91F421A6E2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6B06EF013FDBC1C5"
+				item: { count: 1, id: "kaleidoscope_world_liquor:green_pendant_lamp" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["23C205C8963226A6"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:pink_pendant_lamp"
+			}
+			id: "0BBE1D56839EF0A4"
+			rewards: [
+				{
+					id: "063475EB46A400B8"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "5FA0162472E11321"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "40D979D2A070E922"
+				item: { count: 1, id: "kaleidoscope_world_liquor:pink_pendant_lamp" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"43B5341EDD587BD8"
+				"74E8A16D25AA35DD"
+			]
+			icon: {
+				id: "kaleidoscope_dim_wine:draconic_blood_wine"
+			}
+			id: "751F24BFE682D4CD"
+			rewards: [
+				{
+					id: "764FA8D23915C0FB"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "346E9C946D677AF2"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3D0CB09619B7703D"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+				{
+					id: "16FDD7A8FE7DAEE2"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3D847085B7652420"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_crown"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "kaleidoscope_dim_wine:nether_wine"
+					criterion: ""
+					id: "42E381C32F75AD32"
+					type: "advancement"
+				}
+				{
+					advancement: "kaleidoscope_dim_wine:the_end_wine"
+					criterion: ""
+					id: "671092626CB6A6BD"
+					type: "advancement"
+				}
+			]
+			x: -10.25d
+			y: -9.5d
+		}
+		{
+			dependencies: [
+				"44EABDB67768322B"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:champagne"
+			}
+			id: "1A38FF1E63D523D6"
+			optional: true
+			rewards: [
+				{
+					id: "31AC1328795F6E71"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "5C70ED2B6312A636"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "15A97808DCD8DD20"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "374A47141F17D792"
+					item: { count: 1, id: "kaleidoscope_tavern:wine" }
+					type: "item"
+				}
+				{
+					id: "1535B5D6FCBD5FE3"
+					item: { count: 1, id: "kaleidoscope_tavern:carignan" }
+					type: "item"
+				}
+				{
+					id: "17F90B53E03D2172"
+					item: { count: 1, id: "kaleidoscope_tavern:champagne" }
+					type: "item"
+				}
+				{
+					id: "5CBD3DEA886AE28D"
+					item: { count: 1, id: "kaleidoscope_tavern:brandy" }
+					type: "item"
+				}
+				{
+					id: "35DE685761F328A1"
+					item: { count: 1, id: "kaleidoscope_tavern:sakura_wine" }
+					type: "item"
+				}
+				{
+					id: "224C526D37577F13"
+					item: { count: 1, id: "kaleidoscope_tavern:sauvignon_blanc_dry_white" }
+					type: "item"
+				}
+				{
+					id: "22AF77F31B50B963"
+					item: { count: 1, id: "kaleidoscope_tavern:riesling_dry_white" }
+					type: "item"
+				}
+				{
+					id: "4C8A6C77B493B1B7"
+					item: { count: 1, id: "kaleidoscope_tavern:ice_wine" }
+					type: "item"
+				}
+				{
+					id: "5C43B4989729EF3B"
+					item: { count: 1, id: "kaleidoscope_tavern:mother_snow" }
+					type: "item"
+				}
+				{
+					id: "1B466019C7CC048D"
+					item: { count: 1, id: "kaleidoscope_tavern:polaris_sweet_white" }
+					type: "item"
+				}
+				{
+					id: "41F445DE264C1CDC"
+					item: { count: 1, id: "kaleidoscope_tavern:sherry" }
+					type: "item"
+				}
+				{
+					id: "45ECDBDDE75262E7"
+					item: { count: 1, id: "kaleidoscope_tavern:honey_wine" }
+					type: "item"
+				}
+				{
+					id: "3FBAE39D819B63A5"
+					item: { count: 1, id: "kaleidoscope_tavern:madame_shexiang" }
+					type: "item"
+				}
+				{
+					id: "2E1656561EA7A1D6"
+					item: { count: 1, id: "kaleidoscope_tavern:miners_star" }
+					type: "item"
+				}
+				{
+					id: "0897A8CDD52B071E"
+					item: { count: 1, id: "kaleidoscope_tavern:sunset_glow" }
+					type: "item"
+				}
+			]
+			x: -4.95d
+			y: -14.4d
+		}
+		{
+			dependencies: [
+				"7910639B4A640764"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:red_wine"
+			}
+			id: "378CCD01A32B2CD7"
+			optional: true
+			rewards: [
+				{
+					id: "0B4F9691761BA1F6"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "2C9389E5187CDCC7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6B95BD5770732CD5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4DD28D49CF9D3FA6"
+					item: { count: 1, id: "vinery:noir_wine" }
+					type: "item"
+				}
+				{
+					id: "71660C91C3A32313"
+					item: { count: 1, id: "vinery:red_wine" }
+					type: "item"
+				}
+				{
+					id: "67632FBD691656C0"
+					item: { count: 1, id: "vinery:strad_wine" }
+					type: "item"
+				}
+				{
+					id: "2BC516C8C9855EB2"
+					item: { count: 1, id: "vinery:cherry_wine" }
+					type: "item"
+				}
+				{
+					id: "00485D1FFA24CA50"
+					item: { count: 1, id: "vinery:cristel_wine" }
+					type: "item"
+				}
+				{
+					id: "6603436FCF7ED8DA"
+					item: { count: 1, id: "vinery:bottle_mojang_noir" }
+					type: "item"
+				}
+				{
+					id: "427DD4181DB3A782"
+					item: { count: 1, id: "vinery:mead" }
+					type: "item"
+				}
+				{
+					id: "5EAD02E08674E6CA"
+					item: { count: 1, id: "vinery:apple_cider" }
+					type: "item"
+				}
+				{
+					id: "773B595F00BFF1B7"
+					item: { count: 1, id: "vinery:apple_wine" }
+					type: "item"
+				}
+				{
+					id: "4BED396C486E2C2D"
+					item: { count: 1, id: "vinery:glowing_wine" }
+					type: "item"
+				}
+				{
+					id: "78CC24F29E49F098"
+					item: { count: 1, id: "vinery:mellohi_wine" }
+					type: "item"
+				}
+				{
+					id: "7480B53680EB0F67"
+					item: { count: 1, id: "vinery:solaris_wine" }
+					type: "item"
+				}
+				{
+					id: "3ADA37D447D96279"
+					item: { count: 1, id: "vinery:jellie_wine" }
+					type: "item"
+				}
+			]
+			x: 6.8d
+			y: -15.8d
+		}
+		{
+			dependencies: ["1A6AC4D5977CA13D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "vinery:aegis_wine"
+			}
+			id: "12885D370A4A3A2E"
+			optional: true
+			rewards: [
+				{
+					id: "4CE1F4D71F38EACF"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					id: "693A5657F3477925"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "53B4AD5370DE3DA2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "12D9A1F71CBD7288"
+					item: { count: 1, id: "vinery:eiswein" }
+					type: "item"
+				}
+				{
+					id: "1316D46C8E536E80"
+					item: { count: 1, id: "vinery:aegis_wine" }
+					type: "item"
+				}
+				{
+					id: "5413C1EEB720B36B"
+					item: { count: 1, id: "vinery:bolvar_wine" }
+					type: "item"
+				}
+				{
+					id: "1DDFC56285C3A818"
+					item: { count: 1, id: "vinery:chorus_wine" }
+					type: "item"
+				}
+				{
+					id: "5233F78E8BBD0FA9"
+					item: { count: 1, id: "vinery:chenet_wine" }
+					type: "item"
+				}
+				{
+					id: "0F94EDCC3F65CDB0"
+					item: { count: 1, id: "vinery:magnetic_wine" }
+					type: "item"
+				}
+				{
+					id: "69DE3298D08F21DE"
+					item: { count: 1, id: "vinery:stal_wine" }
+					type: "item"
+				}
+				{
+					id: "503ACEF5DD304C71"
+					item: { count: 1, id: "vinery:clark_wine" }
+					type: "item"
+				}
+				{
+					id: "5C4B3200110247FF"
+					item: { count: 1, id: "vinery:villagers_fright" }
+					type: "item"
+				}
+				{
+					id: "2395A55270B8EE2B"
+					item: { count: 1, id: "vinery:creepers_crush" }
+					type: "item"
+				}
+				{
+					id: "79F3F697D399F217"
+					item: { count: 1, id: "vinery:kelp_cider" }
+					type: "item"
+				}
+				{
+					id: "673FCF821BC30992"
+					item: { count: 1, id: "vinery:jo_special_mixture" }
+					type: "item"
+				}
+				{
+					id: "2D55BCA73C02D7BE"
+					item: { count: 1, id: "vinery:lilitu_wine" }
+					type: "item"
+				}
+			]
+			x: 14.25d
+			y: -17.25d
+		}
+		{
+			dependencies: ["74525E3F4965BAC2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_fruit_brew:orange_wine"
+			}
+			id: "4C8B5A94358E86F6"
+			optional: true
+			rewards: [
+				{
+					id: "2BE1200542FD93EA"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "1D95ECCD6173132C"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+				{
+					id: "3BA405F83D8BB223"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "48BA1E98BEC272C5"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:apple_cider" }
+					type: "item"
+				}
+				{
+					id: "45052DB5D1F30AB7"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:tequila" }
+					type: "item"
+				}
+				{
+					id: "28614187D94FB2A6"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:bayberry_wine" }
+					type: "item"
+				}
+				{
+					id: "18BC15AFEB79BE18"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:blueberry_wine" }
+					type: "item"
+				}
+				{
+					id: "46F7B9F9C60642B4"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:cranberry_wine" }
+					type: "item"
+				}
+				{
+					id: "209A38F4FB2F4D06"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:durian_wine" }
+					type: "item"
+				}
+				{
+					id: "5E4988E8AC383171"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:fig_wine" }
+					type: "item"
+				}
+				{
+					id: "2E566E3195552CE9"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:glowberry_wine" }
+					type: "item"
+				}
+				{
+					id: "6035EAA406E1717E"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:hamimelon_wine" }
+					type: "item"
+				}
+				{
+					id: "1D17AD220FFF9D30"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:hawberry_wine" }
+					type: "item"
+				}
+				{
+					id: "109697D5FBD8BBA3"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:kiwi_wine" }
+					type: "item"
+				}
+				{
+					id: "05AF3589A0E3FEC4"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:lemon_wine" }
+					type: "item"
+				}
+				{
+					id: "36907BDF12E74204"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:lychee_wine" }
+					type: "item"
+				}
+				{
+					id: "1C531AFFE106A47D"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:mango_wine" }
+					type: "item"
+				}
+				{
+					id: "0614DF49AB1035BD"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:mangosteen_wine" }
+					type: "item"
+				}
+				{
+					id: "408EEDF866CD6AA0"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:orange_wine" }
+					type: "item"
+				}
+				{
+					id: "23822C0E96BDC750"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:peach_wine" }
+					type: "item"
+				}
+				{
+					id: "7A17231D8AEBB7EF"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:pear_wine" }
+					type: "item"
+				}
+				{
+					id: "39ABF79AD8C7A06E"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:persimmon_wine" }
+					type: "item"
+				}
+				{
+					id: "051F65800A416D3D"
+					item: { count: 1, id: "kaleidoscope_fruit_brew:pineapple_wine" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"67F0654AFE86CC53"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_tavern:emerald"
+			}
+			id: "2B61765F0B8DF897"
+			optional: true
+			rewards: [
+				{
+					id: "06641ECDF4CDCD8B"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "21579D35558DA715"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "52EAC61C9A404185"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4D33B8CCB2909EC7"
+					item: { count: 1, id: "kaleidoscope_tavern:mojito" }
+					type: "item"
+				}
+				{
+					id: "225CEF90C83A4388"
+					item: { count: 1, id: "kaleidoscope_tavern:screwdriver" }
+					type: "item"
+				}
+				{
+					id: "3BFF10D531C88C6B"
+					item: { count: 1, id: "kaleidoscope_tavern:bloody_mary" }
+					type: "item"
+				}
+				{
+					id: "4BA9C5A6FD108622"
+					item: { count: 1, id: "kaleidoscope_tavern:white_lady" }
+					type: "item"
+				}
+				{
+					id: "7FE4DD2E8E572C3A"
+					item: { count: 1, id: "kaleidoscope_tavern:godfather" }
+					type: "item"
+				}
+				{
+					id: "775A746F8BF2CFCB"
+					item: { count: 1, id: "kaleidoscope_tavern:grasshopper" }
+					type: "item"
+				}
+				{
+					id: "6DEB07D275123336"
+					item: { count: 1, id: "kaleidoscope_tavern:depth_charge" }
+					type: "item"
+				}
+				{
+					id: "2D15820B3DF1EDCD"
+					item: { count: 1, id: "kaleidoscope_tavern:nether_special" }
+					type: "item"
+				}
+				{
+					id: "5BC87A80709C238E"
+					item: { count: 1, id: "kaleidoscope_tavern:sculk_special" }
+					type: "item"
+				}
+				{
+					id: "627D0145BA698FF1"
+					item: { count: 1, id: "kaleidoscope_tavern:allium_garden" }
+					type: "item"
+				}
+				{
+					id: "5D5DDD1B09418B18"
+					item: { count: 1, id: "kaleidoscope_tavern:brass_heart" }
+					type: "item"
+				}
+				{
+					id: "00CAA72288EEB690"
+					item: { count: 1, id: "kaleidoscope_tavern:emerald" }
+					type: "item"
+				}
+			]
+			x: 13.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"23F00A5563EE7F5E"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "kaleidoscope_world_liquor:johnnie_walker"
+			}
+			id: "09D2B087901535E5"
+			optional: true
+			rewards: [
+				{
+					id: "35BF54D964DC1958"
+					table_id: 6147831488619026649L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "593B856EB05F22DA"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "20EA575B676D3885"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "508AF66BEFF460E3"
+					item: { count: 1, id: "kaleidoscope_world_liquor:absolut_vodka" }
+					type: "item"
+				}
+				{
+					id: "33A0DDD939CA3327"
+					item: { count: 1, id: "kaleidoscope_world_liquor:bacardi_carta_blanca" }
+					type: "item"
+				}
+				{
+					id: "3CFA11D834B8016E"
+					item: { count: 1, id: "kaleidoscope_world_liquor:bamboo_leaf_green_liquor" }
+					type: "item"
+				}
+				{
+					id: "5FD391877137375A"
+					item: { count: 1, id: "kaleidoscope_world_liquor:bombay_sapphire_gin" }
+					type: "item"
+				}
+				{
+					id: "59D987187C554066"
+					item: { count: 1, id: "kaleidoscope_world_liquor:cool_tea" }
+					type: "item"
+				}
+				{
+					id: "2702E0F97694294B"
+					item: { count: 1, id: "kaleidoscope_world_liquor:jack_daniel" }
+					type: "item"
+				}
+				{
+					id: "7BF966FB9BEB7A7B"
+					item: { count: 1, id: "kaleidoscope_world_liquor:johnnie_walker" }
+					type: "item"
+				}
+				{
+					id: "3FA0A35F488CE5B1"
+					item: { count: 1, id: "kaleidoscope_world_liquor:kwas_chlebowy" }
+					type: "item"
+				}
+				{
+					id: "05ED130FD06B5A62"
+					item: { count: 1, id: "kaleidoscope_world_liquor:lafite_1982" }
+					type: "item"
+				}
+				{
+					id: "31F80AC1963F22D9"
+					item: { count: 1, id: "kaleidoscope_world_liquor:pina_colada" }
+					type: "item"
+				}
+				{
+					id: "0C0CD0609B5773F8"
+					item: { count: 1, id: "kaleidoscope_world_liquor:skyy_vodka" }
+					type: "item"
+				}
+				{
+					id: "693B178F433D5BA0"
+					item: { count: 1, id: "kaleidoscope_world_liquor:smirnoff_red_vodka" }
+					type: "item"
+				}
+				{
+					id: "6EF66197734EF219"
+					item: { count: 1, id: "kaleidoscope_world_liquor:sour_plum" }
+					type: "item"
+				}
+				{
+					id: "00D050F2E214104F"
+					item: { count: 1, id: "kaleidoscope_world_liquor:spiryt_vodka" }
+					type: "item"
+				}
+				{
+					id: "4C349EBBC4294895"
+					item: { count: 1, id: "kaleidoscope_world_liquor:strongbow" }
+					type: "item"
+				}
+				{
+					id: "2E12C27F8979B958"
+					item: { count: 1, id: "smc:friends_drink" }
+					type: "item"
+				}
+				{
+					id: "149B1CF2F9080F9C"
+					item: { count: 1, id: "smc:ice_tea" }
+					type: "item"
+				}
+			]
+			x: -11.25d
+			y: 0.0d
+		}
+	]
+}

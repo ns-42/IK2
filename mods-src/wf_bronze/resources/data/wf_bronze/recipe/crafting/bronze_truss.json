@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "P": {
+   "tag": "c:plates/bronze"
+  },
+  "N": {
+   "tag": "c:nuggets/bronze"
+  }
+ },
+ "pattern": [
+  "PPP",
+  "NNN",
+  "PPP"
+ ],
+ "result": {
+  "count": 8,
+  "id": "wf_bronze:bronze_truss"
+ }
+}

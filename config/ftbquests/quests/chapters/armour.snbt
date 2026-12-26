@@ -1,0 +1,1255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "armour"
+	group: "652BEAB0168668BD"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_armour.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4D6293504EAA12A8"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "0EC5F6186FAEA9A7"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.4259d
+			x: -1.7d
+			y: -3.25d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "6099C5831176F0C7"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.0926d
+			x: -1.7d
+			y: -3.25d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1ED481773EB7B033"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.463d
+			x: 5.25d
+			y: -5.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5775232FBC6DEFEF"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.1296d
+			x: 5.25d
+			y: -5.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2454B858B40371FD"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.463d
+			x: 14.75d
+			y: -3.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "1D61277958240651"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.1296d
+			x: 14.75d
+			y: -3.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "4F83E2DF0F76E97B"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.6481d
+			x: 16.3d
+			y: 3.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "24CADFF3C36C9EE0"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.3148d
+			x: 16.3d
+			y: 3.6d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["04DC23A7249E82F7"]
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 6.0d
+								id: "minecraft:generic.armor.chest"
+								operation: "add_value"
+								slot: "chest"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 0.0525d
+								id: "stoneycore:deflect_chance.chest"
+								operation: "add_value"
+								slot: "chest"
+								type: "stoneycore:deflect_chance"
+							}
+						]
+					}
+				}
+				id: "knightsheraldry:hauberk"
+			}
+			id: "34186CC449494B9B"
+			rewards: [{
+				count: 16
+				id: "62ADFDE487847E72"
+				item: {
+					count: 1
+					id: "minecraft:string"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "3CA4933E543F1B5B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34186CC449494B9B"]
+			hide_dependency_lines: false
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 1.0d
+								id: "minecraft:generic.armor.head"
+								operation: "add_value"
+								slot: "head"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 0.0038d
+								id: "stoneycore:deflect_chance.head"
+								operation: "add_value"
+								slot: "head"
+								type: "stoneycore:deflect_chance"
+							}
+						]
+					}
+				}
+				id: "knightsheraldry:quilted_coif"
+			}
+			id: "6B6DA8920104DF63"
+			rewards: [
+				{
+					count: 8
+					id: "3B9AAA2A62043EEE"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1BF7027714DA5A40"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3ECE0E0AEDBDFDD0"
+					item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 1.0d, id: "minecraft:generic.armor.head", operation: "add_value", slot: "head", type: "minecraft:generic.armor" }, { amount: 0.0029d, id: "stoneycore:deflect_chance.head", operation: "add_value", slot: "head", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "knightsheraldry:quilted_coif" }
+					type: "item"
+				}
+				{
+					id: "46B9912709597843"
+					item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 4.0d, id: "minecraft:generic.armor.chest", operation: "add_value", slot: "chest", type: "minecraft:generic.armor" }, { amount: 0.0141d, id: "stoneycore:deflect_chance.chest", operation: "add_value", slot: "chest", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "knightsheraldry:gambeson" }
+					type: "item"
+				}
+				{
+					id: "650C028E808035CE"
+					item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 2.0d, id: "minecraft:generic.armor.legs", operation: "add_value", slot: "legs", type: "minecraft:generic.armor" }, { amount: 0.0056d, id: "stoneycore:deflect_chance.legs", operation: "add_value", slot: "legs", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "knightsheraldry:gambeson_breeches" }
+					type: "item"
+				}
+				{
+					id: "5E05BA8DD3BC89B1"
+					item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 1.0d, id: "minecraft:generic.armor.feet", operation: "add_value", slot: "feet", type: "minecraft:generic.armor" }, { amount: 0.0011d, id: "stoneycore:deflect_chance.feet", operation: "add_value", slot: "feet", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "knightsheraldry:gambeson_boots" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["34186CC449494B9B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "knightsheraldry:surcoat"
+			}
+			id: "0DC2D48B03AF76AF"
+			rewards: [
+				{
+					count: 2
+					id: "653BD0A1B4B03584"
+					item: {
+						count: 1
+						id: "minecraft:white_banner"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "04FA902D77DCA411"
+					item: {
+						count: 1
+						id: "minecraft:black_dye"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7DF77BAF455A9867"
+				item: { count: 1, id: "knightsheraldry:surcoat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6B6DA8920104DF63"]
+			hide_dependency_lines: false
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 5.0d
+								id: "minecraft:generic.armor.chest"
+								operation: "add_value"
+								slot: "chest"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 0.0375d
+								id: "stoneycore:deflect_chance.chest"
+								operation: "add_value"
+								slot: "chest"
+								type: "stoneycore:deflect_chance"
+							}
+						]
+					}
+				}
+				id: "knightsheraldry:arming_doublet"
+			}
+			id: "1C513BC7BB86B3AB"
+			rewards: [
+				{
+					id: "2E168DEE0EEA56AD"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "4FBA33D36E156DEB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "64C87491D912BA3F"
+				item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 5.0d, id: "minecraft:generic.armor.chest", operation: "add_value", slot: "chest", type: "minecraft:generic.armor" }, { amount: 0.0281d, id: "stoneycore:deflect_chance.chest", operation: "add_value", slot: "chest", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "knightsheraldry:arming_doublet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0DC2D48B03AF76AF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "knightsheraldry:cloak"
+			}
+			id: "2D54C54F5371A40C"
+			optional: true
+			rewards: [
+				{
+					id: "780DB5D6E2F426DA"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "7A7499C70FF57744"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1744C5D49838248C"
+				item: { count: 1, id: "knightsheraldry:cloak" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"34186CC449494B9B"
+				"299C5AE89E532A73"
+			]
+			icon: {
+				id: "kubejs:iron_chain_links"
+			}
+			id: "4D0CE3E26827C638"
+			rewards: [{
+				count: 16
+				id: "69C14F51D821444C"
+				item: {
+					count: 1
+					id: "kubejs:iron_chain_links"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "1565D00100969460"
+				item: { count: 1, id: "kubejs:iron_chain_links" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D0CE3E26827C638"]
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 4.0d
+								id: "minecraft:generic.armor.chest"
+								operation: "add_value"
+								slot: "chest"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 0.039d
+								id: "stoneycore:deflect_chance.chest"
+								operation: "add_value"
+								slot: "chest"
+								type: "stoneycore:deflect_chance"
+							}
+						]
+					}
+				}
+				id: "wf_knights:iron_hauberk"
+			}
+			id: "4F74E1CDF71A126F"
+			rewards: [{
+				count: 16
+				id: "153F5697F026DD78"
+				item: {
+					count: 1
+					id: "kubejs:iron_chain_links"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "46AA8A5366332219"
+					item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 1.0d, id: "minecraft:generic.armor.head", operation: "add_value", slot: "head", type: "minecraft:generic.armor" }, { amount: 0.0169d, id: "stoneycore:deflect_chance.head", operation: "add_value", slot: "head", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "wf_knights:iron_mail_coif" }
+					type: "item"
+				}
+				{
+					id: "4CC9B6F591ED3AF7"
+					item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 4.0d, id: "minecraft:generic.armor.chest", operation: "add_value", slot: "chest", type: "minecraft:generic.armor" }, { amount: 0.0293d, id: "stoneycore:deflect_chance.chest", operation: "add_value", slot: "chest", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "wf_knights:iron_hauberk" }
+					type: "item"
+				}
+			]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F74E1CDF71A126F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:iron_mail_gloves"
+			}
+			id: "14EC0A9AD5D88112"
+			rewards: [
+				{
+					id: "4F6225D1F917BFC3"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "3EE758D7FDCC077F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "59823E7B34C9C0F9"
+				item: { count: 1, id: "wf_knights:iron_mail_gloves" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["4F74E1CDF71A126F"]
+			hide_dependency_lines: false
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 4.0d
+								id: "minecraft:generic.armor.legs"
+								operation: "add_value"
+								slot: "legs"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 0.0277d
+								id: "stoneycore:deflect_chance.legs"
+								operation: "add_value"
+								slot: "legs"
+								type: "stoneycore:deflect_chance"
+							}
+						]
+					}
+				}
+				id: "wf_knights:iron_mail_breeches"
+			}
+			id: "6EF8FFF1C15DD79D"
+			rewards: [
+				{
+					id: "2B905214BCD4DFC5"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "11B9A82B23B5F614"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7BCA675A327ADCCE"
+				item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 4.0d, id: "minecraft:generic.armor.legs", operation: "add_value", slot: "legs", type: "minecraft:generic.armor" }, { amount: 0.0208d, id: "stoneycore:deflect_chance.legs", operation: "add_value", slot: "legs", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "wf_knights:iron_mail_breeches" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["6EF8FFF1C15DD79D"]
+			hide_dependency_lines: false
+			icon: {
+				components: {
+					"minecraft:attribute_modifiers": {
+						modifiers: [
+							{
+								amount: 1.0d
+								id: "minecraft:generic.armor.feet"
+								operation: "add_value"
+								slot: "feet"
+								type: "minecraft:generic.armor"
+							}
+							{
+								amount: 0.0113d
+								id: "stoneycore:deflect_chance.feet"
+								operation: "add_value"
+								slot: "feet"
+								type: "stoneycore:deflect_chance"
+							}
+						]
+					}
+				}
+				id: "wf_knights:iron_mail_boots"
+			}
+			id: "7051921D8A280B6A"
+			rewards: [
+				{
+					id: "5C97F74618E13BEC"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "7264DCAC6A85682D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "63948EA736D3E1B1"
+				item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 1.0d, id: "minecraft:generic.armor.feet", operation: "add_value", slot: "feet", type: "minecraft:generic.armor" }, { amount: 0.0085d, id: "stoneycore:deflect_chance.feet", operation: "add_value", slot: "feet", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "wf_knights:iron_mail_boots" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["14EC0A9AD5D88112"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:iron_mail_spaulders"
+			}
+			id: "7FC455C235758534"
+			optional: true
+			rewards: [
+				{
+					id: "450F6CBA40E42220"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "1474845FF0764500"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5DC9E4E4A11907C1"
+				item: { count: 1, id: "wf_knights:iron_mail_spaulders" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["4F74E1CDF71A126F"]
+			icon: {
+				id: "wf_knights:stone_barbute"
+			}
+			id: "009F9E328E227A27"
+			rewards: [{
+				count: 2
+				id: "6DAED6858A2AA61F"
+				item: {
+					count: 1
+					id: "minecraft:gold_ingot"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "16AD443B729E32E7"
+				item: { count: 1, id: "wf_knights:stone_barbute" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"009F9E328E227A27"
+				"450F8B22724B2067"
+			]
+			icon: {
+				id: "kubejs:barbute_cast"
+			}
+			id: "1A3B9E94AB6477FC"
+			rewards: [{
+				count: 4
+				id: "0F782887A7D377C1"
+				item: {
+					count: 1
+					id: "minecraft:gold_ingot"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5F71F5C72F4C425C"
+				item: { count: 1, id: "kubejs:barbute_cast" }
+				type: "item"
+			}]
+			x: 10.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A3B9E94AB6477FC"]
+			icon: {
+				id: "wf_knights:iron_barbute"
+			}
+			id: "411BE37EA85E38E1"
+			rewards: [
+				{
+					count: 12
+					id: "03AE85F60ADE884F"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1B936D215D816E91"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "70F67E8585075D08"
+				item: { count: 1, id: "wf_knights:iron_barbute" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["411BE37EA85E38E1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:iron_brigandine"
+			}
+			id: "426322A64B17E064"
+			rewards: [{
+				count: 8
+				id: "73C5A771638E9E21"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "500CEDCE6A80AAA7"
+				item: { count: 1, id: "wf_knights:iron_brigandine" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["411BE37EA85E38E1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:bronze_plate_cuirass"
+			}
+			id: "1A6DED3DE7D46CEB"
+			rewards: [{
+				count: 6
+				id: "3E09596C28F53C89"
+				item: {
+					count: 1
+					id: "alloyed:bronze_ingot"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0A2CFCF94231D42D"
+				item: { count: 1, id: "wf_knights:bronze_plate_cuirass" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1A6DED3DE7D46CEB"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:copper_plate_cuirass"
+			}
+			id: "4335497B3167D790"
+			optional: true
+			rewards: [
+				{
+					id: "3336CA3C2B5FDAED"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "43A3DD39CB155883"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0D9FE590FA15075C"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "04A27C364F525884"
+					item: { count: 1, id: "wf_knights:iron_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "18EECFDBD15D8FCC"
+					item: { count: 1, id: "wf_knights:copper_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "2E64F65DD1BDA2B2"
+					item: { count: 1, id: "wf_knights:bronze_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "1318B2BAE41046D1"
+					item: { count: 1, id: "wf_knights:gold_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "3DC4766E9C7B48DE"
+					item: { count: 1, id: "wf_knights:silver_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "140C84A6B1D91A95"
+					item: { count: 1, id: "wf_knights:zinc_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "16EA50392FDEC72B"
+					item: { count: 1, id: "wf_knights:lead_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "61476673BF861BC6"
+					item: { count: 1, id: "wf_knights:brass_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "241769FC292932BB"
+					item: { count: 1, id: "wf_knights:electrum_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "26C0912E9B7F86BD"
+					item: { count: 1, id: "wf_knights:rose_gold_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "3B8437E076D229CE"
+					item: { count: 1, id: "wf_knights:amethyst_bronze_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "63EFCC805EB33FC2"
+					item: { count: 1, id: "wf_knights:pig_iron_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "7224BA4C74945C0B"
+					item: { count: 1, id: "wf_knights:slimesteel_plate_cuirass" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["59AD71FB461BC2BB"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:iron_greaves"
+			}
+			id: "73EF48939D9FB7EE"
+			rewards: [
+				{
+					id: "77763989464A977E"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "7DB9D8B1E37D8F7A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6D9EB1643C70B079"
+				item: { count: 1, id: "wf_knights:iron_greaves" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: -4.25d
+		}
+		{
+			dependencies: ["411BE37EA85E38E1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:iron_gauntlet"
+			}
+			id: "59AD71FB461BC2BB"
+			rewards: [
+				{
+					id: "1931CFB43F3E9ABF"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "63632EA0AC6D7523"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "379679865C741B72"
+				item: { count: 1, id: "wf_knights:iron_gauntlet" }
+				type: "item"
+			}]
+			x: 12.75d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"1A6DED3DE7D46CEB"
+				"5192C00CBA0CE8C3"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:inferium_armet"
+			}
+			id: "173B29F6D6FA95C8"
+			rewards: [{
+				count: 16
+				id: "2A785EB22D2E26EA"
+				item: {
+					count: 1
+					id: "mysticalagriculture:prudentium_essence"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "52A0DECF34959071"
+				item: { components: { "minecraft:attribute_modifiers": { modifiers: [ { amount: 1.5d, id: "minecraft:generic.armor_toughness.chest", operation: "add_value", slot: "chest", type: "minecraft:generic.armor_toughness" }, { amount: 8.0d, id: "minecraft:generic.armor.chest", operation: "add_value", slot: "chest", type: "minecraft:generic.armor" }, { amount: 0.0495d, id: "stoneycore:deflect_chance.chest", operation: "add_value", slot: "chest", type: "stoneycore:deflect_chance" } ] } }, count: 1, id: "wf_knights:inferium_hauberk" }
+				type: "item"
+			}]
+			x: 15.25d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"173B29F6D6FA95C8"
+				"58DE9D33E1203483"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:tertium_plate_cuirass"
+			}
+			id: "647893BB5CE97D85"
+			optional: true
+			rewards: [
+				{
+					id: "09E298E4055B43DF"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "003D324E710ECFD3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4FCCAA94B00D5C4C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "496ACFE213E4FFF2"
+					item: { count: 1, id: "wf_knights:inferium_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "52E88A2DAEAE6885"
+					item: { count: 1, id: "wf_knights:prudentium_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "4068BF32C6FD73E6"
+					item: { count: 1, id: "wf_knights:tertium_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "7A5943BBE8826677"
+					item: { count: 1, id: "wf_knights:imperium_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "1E0EC04845D8A0B9"
+					item: { count: 1, id: "wf_knights:supremium_plate_cuirass" }
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["411BE37EA85E38E1"]
+			icon: {
+				id: "wf_knights:iron_plate_cuirass"
+			}
+			id: "63DCA04A3324B6CF"
+			rewards: [
+				{
+					count: 2
+					id: "35362A41AD430811"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "12C9E973893035AE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4DBBD8255B638363"
+					item: { count: 1, id: "wf_knights:iron_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "6F6B9BE22E56E9D2"
+					item: { count: 1, id: "wf_knights:iron_plate_spaulders" }
+					type: "item"
+				}
+				{
+					id: "1A51E99E9E1F5D8B"
+					item: { count: 1, id: "wf_knights:iron_gauntlet" }
+					type: "item"
+				}
+				{
+					id: "21A118BD5FBF2CBC"
+					item: { count: 1, id: "wf_knights:iron_plate_cuisses" }
+					type: "item"
+				}
+				{
+					id: "01974A300BF6F1DD"
+					item: { count: 1, id: "wf_knights:iron_sabatons" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"63DCA04A3324B6CF"
+				"76CE51D58A58D79E"
+			]
+			icon: {
+				id: "knightsheraldry:plate_cuirass"
+			}
+			id: "2B4BFED536166CB6"
+			rewards: [{
+				count: 8
+				id: "18E59F63932C07E8"
+				item: {
+					count: 1
+					id: "alloyed:steel_ingot"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7D7F71688C40037C"
+				item: { count: 1, id: "knightsheraldry:plate_cuirass" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B4BFED536166CB6"]
+			icon: {
+				id: "knightsheraldry:golden_armet"
+			}
+			id: "19A0CCEAB3794343"
+			rewards: [
+				{
+					count: 2
+					id: "16D1E51A192B296B"
+					item: {
+						count: 1
+						id: "kubejs:gilded_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3CB07A6328281CB9"
+					item: {
+						count: 1
+						id: "kubejs:darkened_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "5D824C0F54339E44"
+				item: { count: 1, id: "kubejs:gilded_steel_ingot" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"19A0CCEAB3794343"
+				"74E8A16D25AA35DD"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "wf_knights:manyullyn_plate_cuirass"
+			}
+			id: "0448E1F2EA6835CD"
+			optional: true
+			rewards: [
+				{
+					id: "046686A795B6EF55"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "5FA4208BAA40065A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6E1CA2698940A172"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "09D0B2AD4378F001"
+					item: { count: 1, id: "knightsheraldry:plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "66001F8117A9AFD3"
+					item: { count: 1, id: "knightsheraldry:golden_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "2459FCF7B723C7C5"
+					item: { count: 1, id: "knightsheraldry:dark_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "1D48539AD76D1391"
+					item: { count: 1, id: "wf_knights:cobalt_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "124F3C421CAB22E5"
+					item: { count: 1, id: "wf_knights:knightslime_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "14E6425312AC16E3"
+					item: { count: 1, id: "wf_knights:hepatizon_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "098C3DA99E95CF54"
+					item: { count: 1, id: "wf_knights:queens_slime_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "0288742E7A8AF6D9"
+					item: { count: 1, id: "wf_knights:manyullyn_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "37ED9D29D41B1653"
+					item: { count: 1, id: "wf_knights:diamond_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "7057621FB60FD473"
+					item: { count: 1, id: "wf_knights:platinum_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "6880D73D61882E04"
+					item: { count: 1, id: "wf_knights:netherite_plate_cuirass" }
+					type: "item"
+				}
+			]
+			x: 20.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"19A0CCEAB3794343"
+				"58DE9D33E1203483"
+			]
+			icon: {
+				id: "wf_knights:supremium_plate_cuirass"
+			}
+			id: "2F1C411A8C7D7191"
+			rewards: [
+				{
+					id: "35E29E6903E77D49"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "13CB472819FF2BAA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "2411FD4BD2150965"
+				item: { count: 1, id: "wf_knights:supremium_plate_cuirass" }
+				type: "item"
+			}]
+			x: 23.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A3B9E94AB6477FC"]
+			icon: {
+				id: "tconstruct:blank_sand_cast"
+			}
+			id: "33B1F91D6BD83CEA"
+			optional: true
+			rewards: [
+				{
+					id: "08418C533D2F554A"
+					table_id: 625601022544300037L
+					type: "random"
+				}
+				{
+					id: "4A2526621B644126"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "671CC62FF86A119A"
+				type: "checkmark"
+			}]
+			x: 10.25d
+			y: -2.25d
+		}
+	]
+}

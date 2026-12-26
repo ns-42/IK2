@@ -1,0 +1,248 @@
+[territory]
+	#HOMELANDS: one continuous regional homeland per kingdom per dimension (the default). Restart to switch.
+	#BIOME: legacy biome and structure-style classifier. Switching modes preserves saved settlements.
+	#Allowed Values: HOMELANDS, BIOME
+	mode = "HOMELANDS"
+	#Scale in blocks between homeland sites when creating a new homeland layout (512 to 32768).
+	#Try 1536 for compact campaigns, 3072 normally, 6144 for long expeditions.
+	# Default: 3072
+	# Range: 512 ~ 32768
+	spacingBlocks = 3072
+	#Empty includes every defined kingdom (including the fallback) when creating a homeland layout.
+	#Non-empty selects unique fully qualified IDs (for example "mcakingdoms:yew").
+	kingdoms = []
+
+[settlementDiscovery]
+	#Default horizontal territory radius for detected settlements.
+	# Default: 64
+	# Range: 16 ~ 512
+	defaultSettlementRadius = 64
+	#Horizontal radius searched for village POIs when a loaded chunk is inspected.
+	# Default: 48
+	# Range: 16 ~ 256
+	poiSearchRadius = 48
+	#Minimum village POIs needed to recognize a settlement.
+	# Default: 5
+	# Range: 1 ~ 64
+	poiMinimumCount = 5
+	#Maximum queued loaded chunks inspected per server tick.
+	# Default: 2
+	# Range: 1 ~ 64
+	chunkScansPerTick = 2
+	#Spatial fallback: anchor distance at which a candidate matches an existing settlement when no village record or shared
+	#identity decides. With villageIdentity STRUCTURE, point-of-interest clusters outside generated villages use poiLinkDistance
+	#instead.
+	# Default: 32
+	# Range: 0 ~ 256
+	candidateMergeDistance = 32
+	#STRUCTURE: every candidate inside a generated village's structure footprint is that village, and records found to
+	#be pieces of one village are merged. SPATIAL: only the anchor-distance and overlap matching, without merging; for troubleshooting.
+	#Allowed Values: STRUCTURE, SPATIAL
+	villageIdentity = "STRUCTURE"
+	#Blocks beyond a generated village's structure box that still belong to that village.
+	# Default: 48
+	# Range: 0 ~ 128
+	structureMergeMargin = 48
+	#Merge settlement records that turn out to be pieces of one generated village.
+	autoReconcile = true
+	#Also reconcile every record once when the server starts, instead of only as its chunks are scanned.
+	reconcileOnStartup = true
+	#Unloaded chunks the start-up reconciliation may read for structure references; the rest reconcile when their chunks load.
+	# Default: 64
+	# Range: 0 ~ 4096
+	reconcileStartupChunkBudget = 64
+	#Chunk reads the start-up reconciliation spends per server tick.
+	# Default: 4
+	# Range: 1 ~ 64
+	reconcileChunkReadsPerTick = 4
+	#Structure tags or structure ids treated as generated villages. A leading # is optional.
+	villageStructureTags = ["minecraft:village"]
+	#Village POIs closer than this, horizontally, belong to one cluster.
+	# Default: 40
+	# Range: 8 ~ 128
+	poiLinkDistance = 40
+	#A POI cluster needs at least one bed or bell to count as a settlement.
+	poiRequireHomeOrMeeting = true
+	#Ignore POI clusters whose mean height is more than 24 blocks below the surface.
+	poiSurfaceOnly = true
+	#Spatial fallback: share of the smaller area two bounds must overlap for a candidate to match an existing settlement when
+	#no village record or shared identity decides. With villageIdentity STRUCTURE, point-of-interest clusters outside generated
+	#villages use poiLinkDistance instead.
+	# Default: 0.5
+	# Range: 0.1 ~ 1.0
+	candidateOverlapFraction = 0.5
+
+[politics]
+	#Let a player whose civic residence is in the chosen capital found that kingdom's first government with themselves as leader; operators can always found.
+	openFounding = true
+	#Send committed foundings, accessions, vacancies and memorials to players who turned political notices on
+	#in their own Kingdoms settings (off by default on each client). Only public facts are announced, once.
+	politicalNotices = true
+	#Show public office holders' roles above them to nearby players (each player can hide badges in their settings).
+	officeBadges = true
+	#Who may vote in resident elections: REGISTERED (every active registered resident, default) or ONLINE (only connected residents when voting opens).
+	#Allowed Values: REGISTERED, ONLINE
+	electorateScope = "REGISTERED"
+	#How recently a registered resident must have played (in real days) to be counted as an eligible voter when electorateScope is REGISTERED.
+	# Default: 14
+	# Range: 1 ~ 365
+	electorateActivityDays = 14
+	#How long office offers, drafts and assignments wait for an answer (72000 = 3 game days).
+	# Default: 72000
+	# Range: 1200 ~ 2400000
+	offerExpiryTicks = 72000
+	#How long a proposed agreement between kingdoms stays open (720000 = 30 game days).
+	# Default: 720000
+	# Range: 24000 ~ 7200000
+	agreementProposalTicks = 720000
+	#How a kingdom without a lawful successor finds a new leader: COUNCIL_THEN_ELECTION (survival recovery) or OPERATOR_ONLY.
+	#Allowed Values: COUNCIL_THEN_ELECTION, OPERATOR_ONLY
+	interregnumRecovery = "COUNCIL_THEN_ELECTION"
+	#How long the throne stays empty after mourning before automatic interregnum recovery begins (72000 = 3 game days).
+	# Default: 72000
+	# Range: 0 ~ 2400000
+	interregnumGraceTicks = 72000
+
+[civicIdentity]
+	#Ticks between positive home-evidence checks for each loaded NPC.
+	# Default: 200
+	# Range: 20 ~ 24000
+	evidenceInterval = 200
+	#Let players register or move their own civic residence from verified evidence: their bed-set respawn point
+	#inside a recognized settlement, while they stand in it. It records a civic home only (no land, office or NPC home).
+	playerRegistration = true
+	#Game ticks after any residence change before a player may move their residence again (24000 = one
+	#Minecraft day of server ticks, not wall time). Operators can override it. 0 turns the wait off.
+	# Default: 24000
+	# Range: 0 ~ 2400000
+	residenceMoveCooldown = 24000
+
+[migration]
+	#Opt-in, once per world: before players load, move advancement and statistic progress recorded under the
+	#pre-rename namespace ultima_kingdoms: to mcakingdoms:. Each changed player file is kept as <file>.ultima-bak first.
+	#Recipe-book entries are not rewritten; those recipes unlock again when their ingredients are held. Off by default.
+	legacyProgress = false
+
+[capitals]
+	#With MCA Capitals installed: PER_KINGDOM lets Capitals govern the crown of each kingdom whose village is one of its
+	#governing capitals (MCA: Kingdoms then refuses crown actions there and keeps its civic layer), while kingdoms without a
+	#Capitals capital keep MCA: Kingdoms governments. ALL_READ_ONLY keeps every MCA: Kingdoms crown action read-only.
+	#Capitals is only read, never written. Ignored when Capitals is not installed.
+	#Allowed Values: PER_KINGDOM, ALL_READ_ONLY
+	interop = "PER_KINGDOM"
+
+[heraldry]
+	#Physical heraldry: kingdom banners, shields and noticeboards bind to a kingdom when placed, and authorized officials
+	#seal charters at a seal press. Off: new placements stand for no kingdom, no new charter is sealed and no colours change;
+	#revoking a sealed record and recovering a charter still work, and existing records stay readable. The items exist
+	#either way, so worlds keep loading.
+	enabled = true
+
+[dynasty]
+	#Dynastic succession and the court. Newly founded governments start with the law configured in defaultLaw
+	#(mcakingdoms:designated_then_lineage by default), while existing governments keep their saved law until
+	#their leader or an operator adopts another. Off: no law is adopted, no succession case opens or advances
+	#and no title is granted or accepted; existing records stay readable, and withdrawing a claim, resigning
+	#a title and revoking a title still work.
+	enabled = true
+	#Game ticks a player heir has to accept or decline the crown before the succession waits for review (72000 = three
+	#Minecraft days).
+	# Default: 72000
+	# Range: 1200 ~ 2400000
+	acceptanceTicks = 72000
+	#Game ticks a kingdom mourns a ruler whose death was observed: its pages say so and its banners darken. Shown only;
+	#no villager or player is changed. 0 turns mourning off.
+	# Default: 24000
+	# Range: 0 ~ 2400000
+	mourningTicks = 24000
+	#Game ticks after a claim is decided before the same person may file the same kind of claim again (an appeal).
+	#0 turns the wait off.
+	# Default: 24000
+	# Range: 0 ~ 2400000
+	claimCooldownTicks = 24000
+	#Herald announcements: tell a kingdom's connected officials when its succession law changes, a succession opens under it,
+	#someone renounces or declines, and a succession waits for review. The death or abdication itself is already a
+	#political notice; the request to an heir or a council is sent either way.
+	announcements = true
+	#Succession law given to newly founded governments (existing governments keep their saved law). Unknown IDs fall back to mcakingdoms:manual_only.
+	defaultLaw = "mcakingdoms:designated_then_lineage"
+
+[development]
+	#Settlement development and economy. OFF (the default, also for upgraded worlds): nothing is planned, saved or built.
+	#OBSERVE: settlement pages explain development from verified buildings and completed works; nothing is debited or built.
+	#PROJECTS: officials post public works that players fund with real deliveries; finishing one is a recorded milestone,
+	#and no block is placed. MANAGED_GROWTH: as PROJECTS, and a funded work with a small template is built on its surveyed
+	#plot in settlements that opted in, a few blocks at a time, in loaded chunks only. FULL_ECONOMY: as MANAGED_GROWTH, plus
+	#an abstract, clearly labelled goods ledger and capped abstract trade between settlements of kingdoms with an
+	#agreement in force; no real item or currency is ever created by it. Lowering the mode pauses work and keeps every record;
+	#stopping or cancelling a work, withdrawing consent, protecting a home, rolling back and claiming refunds work in every mode.
+	#Allowed Values: OFF, OBSERVE, PROJECTS, MANAGED_GROWTH, FULL_ECONOMY
+	mode = "OFF"
+	#Pause all construction; funding and records continue.
+	constructionPaused = false
+	#Pause deliveries, abstract production and abstract trade; construction continues.
+	economyPaused = false
+	#Most blocks construction places each second, across the whole server.
+	# Default: 4
+	# Range: 1 ~ 32
+	blocksPerPass = 4
+	#Most open works on the server at once.
+	# Default: 64
+	# Range: 1 ~ 512
+	maxProjects = 64
+	#Most open works in one settlement at once.
+	# Default: 4
+	# Range: 1 ~ 16
+	projectsPerSettlement = 4
+	#Most abstract units of one commodity two settlements trade per Minecraft day (FULL_ECONOMY). 0 turns trade off.
+	# Default: 8
+	# Range: 0 ~ 64
+	tradeCap = 8
+	#Blocks around a player's protected home (their bed) that no construction touches.
+	# Default: 8
+	# Range: 0 ~ 32
+	homeProtectionRadius = 8
+	#Dimensions where construction may happen. Other dimensions are never built in.
+	dimensions = ["minecraft:overworld"]
+
+[waystones]
+	#With Waystones installed: a normal waystone inside a recognized settlement is named after it when it first needs a name
+	#(a generated stone's first activation, or a newly placed unnamed stone). Existing names and every name a player chooses are kept.
+	settlementNames = true
+	#How long a new waystone waits for its settlement to be recognized before it keeps Waystones' own name, in ticks.
+	# Default: 6000
+	# Range: 200 ~ 72000
+	pendingTicks = 6000
+
+[conversation]
+	#Server-authoritative conversational governance level (0.6.0).
+	#FULL: players can ask, review and commit lawful governance, staffing, diplomacy, treasury, justice and defence decisions through MCA: Conversations.
+	#READ_ONLY: villagers explain live world facts, roles and referrals without mutating state.
+	#OFF: disables the 0.6.0 conversational audience bridge; Kingdom Hub and commands remain usable.
+	#Allowed Values: OFF, READ_ONLY, FULL
+	access = "FULL"
+	#Allow creating new pending appointment offers and nominations (for players and third-party NPC nominations).
+	#Turning this off still allows answering or withdrawing already pending offers.
+	appointmentOffers = true
+	#Allow NPC officials (registrar, works reeve, commons speaker, herald) to perform bounded clerical maintenance.
+	npcClericalDuties = true
+	#Ticks between bounded public-concern evaluation passes per settlement (2400 = 2 minutes).
+	# Default: 2400
+	# Range: 200 ~ 72000
+	publicConcernIntervalTicks = 2400
+	#Allow governments whose charter opted into the civilian NPC response policy to evaluate incoming recognition and eligible nonmilitary accords.
+	civilianNpcResponses = true
+	#Shortest time in ticks between steward reminders about the same subject (12000 = half a game day).
+	# Default: 12000
+	# Range: 1200 ~ 168000
+	stewardReminderTicks = 12000
+
+[immersion]
+	#Let villagers' MCA hearts and personalities have a small effect on petitions, NPC elections, court offers and dialogue (read-only; never affects permissions, taxes, punishment or inheritance).
+	villagerFeelings = true
+	#Multiplier on villager feeling strength (0.0 disables the effect; final modifier is always bounded to ±20).
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	feelingsStrength = 1.0
+	#Opt-in: allow good governance (resolved petitions or rescued residents) to raise a villager's MCA hearts by at most +3 per day. Kingdoms never removes hearts.
+	mcaHeartsFromGovernance = false

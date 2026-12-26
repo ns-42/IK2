@@ -1,0 +1,163 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_farmer.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "7A01DD21E03B7FE4"
+	loot_size: 2
+	order_index: 6
+	rewards: [
+		{
+			count: 16
+			id: "1F0392038AB9CB1C"
+			item: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "141CB8B50E117C5E"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_seeds"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "290DBBFBA511A04C"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "2177903C563E784F"
+			item: {
+				count: 1
+				id: "farmersdelight:onion"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1C99425E489A3C36"
+			item: {
+				count: 1
+				id: "farmersdelight:rice"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "0C26BAAA5802FCF3"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "786640378C582CDE"
+			item: {
+				count: 1
+				id: "productivebees:honey_treat"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "6100E88580D1D8FD"
+			item: {
+				count: 1
+				id: "productivebees:wax"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "5D382CB5547F34A4"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "2B8C1A1E73E83A57"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "41B1C1D7C0AE61AB"
+			item: {
+				count: 1
+				id: "minecraft:sweet_berries"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "6FC31F225B761747"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "1FC33597E47A1ED5"
+			item: {
+				count: 1
+				id: "farmersdelight:organic_compost"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 8
+			id: "2C1E036F82A8C3B9"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+		}
+		{
+			count: 4
+			id: "31545DDB83D3C340"
+			item: {
+				count: 1
+				id: "minecraft:glistering_melon_slice"
+			}
+		}
+		{
+			count: 2
+			id: "2D5A40428ED5828E"
+			item: {
+				count: 1
+				id: "productivebees:bee_cage"
+			}
+		}
+		{ id: "034C24F3D8B5D6D6", item: { count: 1, id: "quark:seed_pouch" } }
+		{
+			id: "41F05F7E24747E3B"
+			item: {
+				count: 1
+				id: "productivebees:sturdy_bee_cage"
+			}
+			weight: 0.5f
+		}
+	]
+}

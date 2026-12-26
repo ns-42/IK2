@@ -1,0 +1,30 @@
+{
+  "villagerQuestChance": 0.0,
+  "villagerRumorChance": 0.0,
+  "disableQuestCoordinateClick": false,
+  "disableQuestMap": false,
+  "xaeroMinimapMarkersEnabled": true,
+  "journeyMapMarkersEnabled": true,
+  "hidePauseMenuQuestMapButton": true,
+  "shareQuestsBetweenPlayers": false,
+  "inventoryJournalButtonPosition": "left",
+  "hideInventoryJournalButton": true,
+  "questTrackerPosition": "top_left",
+  "questTrackerScale": 1.0,
+  "showQuestTrackerDirection": true,
+  "questBoardVillageChance": 1.0E-6,
+  "individualBoardOffers": true,
+  "questBoardStructures": [
+    "#wf_guild:village"
+  ],
+  "questBoardPreferMeetingPoint": true,
+  "questBoardPlacementSearchRadius": 24,
+  "questBoardDropsOnBreak": true,
+  "questBoardMinimumPlacementDistance": 8,
+  "ambientDialoguesEnabled": true,
+  "progressiveDialogueText": false,
+  "courierCombatGraceTicks": 200,
+  "ambientDialogueCheckIntervalTicks": 100,
+  "ambientDialogueChance": 0.08,
+  "ambientDialogueActivityRadius": 24.0
+}

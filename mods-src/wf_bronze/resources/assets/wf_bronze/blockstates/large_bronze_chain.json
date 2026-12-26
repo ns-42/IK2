@@ -1,0 +1,17 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "wf_bronze:block/large_bronze_chain/block",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y": {
+   "model": "wf_bronze:block/large_bronze_chain/block"
+  },
+  "axis=z": {
+   "model": "wf_bronze:block/large_bronze_chain/block",
+   "x": 90,
+   "y": 180
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "sophisticatedstorage:entity/chest/gold_tier",
+        "sophisticatedstorage:entity/chest/left_gold_tier",
+        "sophisticatedstorage:entity/chest/right_gold_tier"
+      ],
+      "palette_key": "wf_steel_storage:palettes/trim_key",
+      "permutations": {
+        "steel": "wf_steel_storage:palettes/trim_steel"
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+	icon: {
+		id: "create:copper_diving_helmet"
+	}
+	id: "1ED8224C71B3712F"
+	loot_crate: {
+		color: 2064284
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Diver's Chest"
+		string_id: "diver"
+	}
+	loot_size: 2
+	order_index: 18
+	rewards: [
+		{
+			count: 8
+			id: "1BE0E4A90EC6BF63"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 6
+			id: "0785FB6FE1B79A83"
+			item: {
+				count: 1
+				id: "hybrid_aquatic:cooked_fish_steak"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 12
+			id: "0CBC599AB8805771"
+			item: {
+				count: 1
+				id: "minecraft:prismarine_shard"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "4C9BB173CB549960"
+			item: {
+				count: 1
+				id: "minecraft:prismarine_crystals"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "2E7BCAB5EC856C83"
+			item: {
+				count: 1
+				id: "hybrid_aquatic:cooked_shrimp"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "24952B1ED4C49257"
+			item: {
+				count: 1
+				id: "hybrid_aquatic:glowstick"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "2436C67C6F0C8B87"
+			item: {
+				count: 1
+				id: "create_submarine:phycological_membrane"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "143CABD111772C3E"
+			item: {
+				count: 1
+				id: "sablefloaters:wooden_floater"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "468D2A46ABCFDF03"
+			item: {
+				count: 1
+				id: "ballastmod:ballast_stones"
+			}
+			weight: 2.0f
+		}
+		{ id: "29E179213DDC0DEB", item: { count: 1, id: "minecraft:nautilus_shell" } }
+		{ id: "218514BE8B2A1953", item: { count: 1, id: "minecraft:turtle_scute" } }
+		{
+			id: "23CFB47CC228CB67"
+			item: {
+				count: 1
+				id: "create_submarine:pressure_goggles"
+			}
+			weight: 0.5f
+		}
+	]
+}

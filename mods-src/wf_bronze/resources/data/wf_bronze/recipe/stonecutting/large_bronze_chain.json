@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "alloyed:bronze_casing"
+ },
+ "result": {
+  "count": 4,
+  "id": "wf_bronze:large_bronze_chain"
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "sophisticatedstorage:block/gold_barrel_side",
+        "sophisticatedstorage:block/gold_barrel_top",
+        "sophisticatedstorage:block/gold_barrel_bottom"
+      ],
+      "palette_key": "wf_steel_storage:palettes/trim_key",
+      "permutations": {
+        "steel": "wf_steel_storage:palettes/trim_steel"
+      }
+    },
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "sophisticatedbackpacks:block/gold_clips"
+      ],
+      "palette_key": "wf_steel_storage:palettes/clips_key",
+      "permutations": {
+        "steel": "wf_steel_storage:palettes/clips_steel"
+      }
+    },
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "sophisticatedstorage:item/basic_to_gold_tier_upgrade",
+        "sophisticatedstorage:item/copper_to_gold_tier_upgrade",
+        "sophisticatedstorage:item/iron_to_gold_tier_upgrade"
+      ],
+      "palette_key": "wf_steel_storage:palettes/icon_key",
+      "permutations": {
+        "steel": "wf_steel_storage:palettes/icon_steel"
+      }
+    },
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "sophisticatedstorage:item/gold_to_diamond_tier_upgrade"
+      ],
+      "palette_key": "wf_steel_storage:palettes/to_key",
+      "permutations": {
+        "into_steel": "wf_steel_storage:palettes/to_steel"
+      }
+    },
+    {
+      "type": "paletted_permutations",
+      "textures": [
+        "sophisticatedstorage:item/gold_to_diamond_tier_upgrade",
+        "sophisticatedstorage:item/gold_to_netherite_tier_upgrade"
+      ],
+      "palette_key": "wf_steel_storage:palettes/from_key",
+      "permutations": {
+        "from_steel": "wf_steel_storage:palettes/from_steel"
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_engineer.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "7D82E8DF55FFA3C4"
+	loot_size: 2
+	order_index: 5
+	rewards: [
+		{
+			count: 8
+			id: "5AB4DE949A891D59"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "3FC3ADAE907595D0"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "59DCFDE34B86139B"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "368DD49FCB47DF27"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1603F6BFE6765CFE"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "5F33E396D7DBB715"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1B5145DD097F95F8"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1F1377CF7B09CAC6"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "57172A15C4B2FB12"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			weight: 2.0f
+		}
+		{ id: "5765D5A986FA463A", item: { count: 1, id: "create:super_glue" } }
+		{
+			count: 2
+			id: "51D7B55F02168358"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+		{
+			count: 16
+			id: "7924EA2D78F07C60"
+			item: {
+				count: 1
+				id: "rubberworks:rubber_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 5
+			id: "5FD75BF0B28A0FE6"
+			item: {
+				count: 1
+				id: "alloyed:steel_nugget"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "2640306AECF99CB6"
+			item: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
+		}
+		{ id: "6AA5C596C5F907A4", item: { count: 1, id: "create:goggles" } }
+		{ id: "16A7DD9CB3262A9D", item: { count: 1, id: "create:mechanical_drill" } }
+		{ id: "7454722B9BE46F64", item: { count: 1, id: "create:mechanical_saw" } }
+		{
+			id: "5CA96641E3EF0959"
+			item: {
+				count: 1
+				id: "create:deployer"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "452B41506627A523"
+			item: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "6B9A9D24A9FD0CA8"
+			item: {
+				count: 1
+				id: "create:copper_backtank"
+			}
+			weight: 0.5f
+		}
+	]
+}

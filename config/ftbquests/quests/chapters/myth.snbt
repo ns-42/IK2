@@ -1,0 +1,1175 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "myth"
+	group: "5F3DEAE801C4950B"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_myth.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "146F8A4A048D2A21"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "3B2757213B5D4CB2"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.2407d
+			x: -0.3d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "589F0F02631A3FF1"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.9074d
+			x: -0.3d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "67B1C8FCC594892C"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.1296d
+			x: 3.2d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4A2A78A9666AE809"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.7963d
+			x: 3.2d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "5A1DCFF3357B49E7"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9815d
+			x: 6.75d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "12384F9FDDF75A75"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.6481d
+			x: 6.75d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2CF337186097561D"
+			image: "wf_core:textures/quests/look/sign_4.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.1296d
+			x: 10.4d
+			y: 6.15d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "6763ADA116D03665"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.7963d
+			x: 10.4d
+			y: 6.15d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "3AD3FD440D2D7200"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.3889d
+			x: 15.0d
+			y: 5.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "75B8D3AB664A6A38"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.0556d
+			x: 15.0d
+			y: 5.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "40F99C0304B18031"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7222d
+			x: 4.2d
+			y: 6.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "65A434CB7E2A853F"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.3889d
+			x: 4.2d
+			y: 6.6d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"65CFCD47E1866A97"
+				"76CE51D58A58D79E"
+			]
+			icon: {
+				id: "iceandfire:bestiary"
+			}
+			id: "62024E8B6159BCBD"
+			rewards: [{
+				count: 3
+				id: "4F92F12EC58CE01A"
+				item: {
+					count: 1
+					id: "iceandfire:manuscript"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "5D85AED26CC513CB"
+				item: { count: 1, id: "iceandfire:bestiary" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62024E8B6159BCBD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:pixie_dust"
+			}
+			id: "43E3E9AD41CC1651"
+			rewards: [{
+				count: 2
+				id: "133731F10A25291A"
+				item: {
+					count: 1
+					id: "iceandfire:pixie_jar_empty"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "468D8600EF5B87D9"
+					structure: "iceandfire:pixie_village"
+					type: "structure"
+				}
+				{
+					id: "26960A98D139CBB2"
+					item: { count: 1, id: "iceandfire:pixie_dust" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["62024E8B6159BCBD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:stymphalian_bird_feather"
+			}
+			id: "4102B4D8A7439326"
+			rewards: [{
+				count: 32
+				id: "7909E01F709ADA68"
+				item: {
+					count: 1
+					id: "minecraft:arrow"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:stymphalian_bird"
+				id: "51E0432F7917CA3F"
+				type: "kill"
+				value: 3L
+			}]
+			x: 1.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["62024E8B6159BCBD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:cockatrice_eye"
+			}
+			id: "301BD098DB5D7E28"
+			rewards: [{
+				id: "2CD9144281BB8FCD"
+				item: {
+					count: 1
+					id: "minecraft:milk_bucket"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:cockatrice"
+				id: "122F8365EBAEAD3D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["62024E8B6159BCBD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:hippogryph_talon"
+			}
+			id: "368B00AE78842E4F"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "168D83229DD16934"
+				item: {
+					count: 1
+					id: "minecraft:cooked_rabbit"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "596D2862BD238FED"
+				item: { count: 1, id: "iceandfire:hippogryph_talon" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62024E8B6159BCBD"]
+			icon: {
+				id: "iceandfire:cyclops_eye"
+			}
+			id: "6F9017A3E46F97C0"
+			rewards: [
+				{
+					id: "12801C7666B7A9D9"
+					item: {
+						count: 1
+						id: "iceandfire:blindfold"
+					}
+					type: "item"
+				}
+				{
+					id: "0C41922FA69D4428"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0A4049B8F874811A"
+					structure: "iceandfire:cyclops_cave"
+					type: "structure"
+				}
+				{
+					entity: "iceandfire:cyclops"
+					id: "603414C41EC8AF9A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F9017A3E46F97C0"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:cyclops_skull"
+			}
+			id: "3384E0BFF8954029"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "513CF0A40631265E"
+				item: {
+					count: 1
+					id: "minecraft:item_frame"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3D68AE481A695D0A"
+				item: { count: 1, id: "iceandfire:cyclops_skull" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["6F9017A3E46F97C0"]
+			icon: {
+				id: "iceandfire:gorgon_head"
+			}
+			id: "2DE22C99B6A43E97"
+			rewards: [
+				{
+					id: "1CC12A599889B1A4"
+					item: {
+						count: 1
+						id: "iceandfire:earplugs"
+					}
+					type: "item"
+				}
+				{
+					id: "462151037EAD67DF"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "236544FC466E35D5"
+					structure: "idas:labyrinth"
+					type: "structure"
+				}
+				{
+					entity: "iceandfire:gorgon"
+					id: "44149CBEEC4B8656"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 5.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DE22C99B6A43E97"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:siren_tear"
+			}
+			id: "1FCDB09F23747962"
+			rewards: [{
+				count: 8
+				id: "4987C066BF5C659C"
+				item: {
+					count: 1
+					id: "minecraft:prismarine_crystals"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "02D9324DF6F13501"
+					structure: "iceandfire:siren_island"
+					type: "structure"
+				}
+				{
+					id: "5670B05D011B8CE6"
+					item: { count: 1, id: "iceandfire:siren_tear" }
+					type: "item"
+				}
+			]
+			x: 5.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1FCDB09F23747962"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:sea_serpent_fang"
+			}
+			id: "1DE8F9AD4D816EB8"
+			rewards: [
+				{
+					id: "24BE18FA7FB24FCF"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+				{
+					id: "126700E7C4C1A61F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:sea_serpent"
+				id: "63B0D291B01DE5D6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["2DE22C99B6A43E97"]
+			icon: {
+				id: "iceandfire:hydra_fang"
+			}
+			id: "259E4C29BC6CD07E"
+			rewards: [
+				{
+					count: 2
+					id: "17DA5E2BB0F88E85"
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2B983549EDD28F9C"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "56771A2B0BBCDEBE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "53AD8DC254EA078E"
+					structure: "iceandfire:hydra_cave"
+					type: "structure"
+				}
+				{
+					entity: "iceandfire:hydra"
+					id: "147B635BAEF1749D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["259E4C29BC6CD07E"]
+			icon: {
+				id: "iceandfire:ectoplasm"
+			}
+			id: "16919ABF5EA72449"
+			rewards: [{
+				count: 32
+				id: "29F9638168449667"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:ghost"
+				id: "7D644E1B04D969BB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16919ABF5EA72449"]
+			icon: {
+				id: "iceandfire:dread_shard"
+			}
+			id: "5EF6FF2C644093F9"
+			rewards: [
+				{
+					count: 3
+					id: "143723D14828B551"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "135BEF4663BF4FEE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2F5F492CDFACB068"
+					structure: "idas:iceandfire/dread_citadel"
+					type: "structure"
+				}
+				{
+					id: "1F3D24E112133C81"
+					item: { count: 1, id: "iceandfire:dread_shard" }
+					type: "item"
+				}
+			]
+			x: 13.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5EF6FF2C644093F9"
+				"74E8A16D25AA35DD"
+			]
+			icon: {
+				id: "iceandfire:dragon_skull_fire"
+			}
+			id: "17B6D0CD97B16A7C"
+			rewards: [{
+				count: 2
+				id: "23885D94AAE7B174"
+				item: {
+					count: 1
+					id: "minecraft:golden_apple"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2ADDFC65F22F5359"
+				structure: "iceandfire:fire_dragon_roost"
+				type: "structure"
+			}]
+			x: 13.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17B6D0CD97B16A7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:fire_dragon_heart"
+			}
+			id: "7835A5DBC4C4C25E"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "4CA69F840B30A6B6"
+					item: {
+						count: 1
+						id: "iceandfire:dragonforge_fire_brick"
+					}
+					type: "item"
+				}
+				{
+					id: "6B9E700CE7B7608A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "3212DC29FC432F7C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["17B6D0CD97B16A7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:ice_dragon_heart"
+			}
+			id: "14A5037E93489B35"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "1CC21EA5EC5B22FC"
+					item: {
+						count: 1
+						id: "iceandfire:dragonforge_ice_brick"
+					}
+					type: "item"
+				}
+				{
+					id: "4346509802798603"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "47A5D68924FF7258"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17B6D0CD97B16A7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:lightning_dragon_heart"
+			}
+			id: "5288C4F145532BBA"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "265144247C501ACC"
+					item: {
+						count: 1
+						id: "iceandfire:dragonforge_lightning_brick"
+					}
+					type: "item"
+				}
+				{
+					id: "445228FC8974DA47"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "414302B60E5913A7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["43610E86B3F1FB58"]
+			icon: {
+				id: "iceandfire:dragonegg_red"
+			}
+			id: "371423971E85D7E5"
+			rewards: [
+				{
+					count: 32
+					id: "1F57D0C230DEFCCE"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "6DA8F131793A9877"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "1885E672E590B2CD"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_crown"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_egg"
+					criterion: ""
+					id: "654C207A9F3FCC19"
+					type: "advancement"
+				}
+				{
+					id: "7CA9AE5F53C05F0C"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 6.25d
+		}
+		{
+			dependencies: ["17B6D0CD97B16A7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:dragon_meal"
+			}
+			id: "445CE2C7F8A53CA9"
+			optional: true
+			rewards: [
+				{
+					id: "2EF227B22BEFDD33"
+					table_id: 1798250405675246871L
+					type: "random"
+				}
+				{
+					id: "4C132B68394163BB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "70DADE38221042F3"
+				item: { count: 1, id: "iceandfire:dragon_meal" }
+				type: "item"
+			}]
+			x: 15.25d
+			y: 2.75d
+		}
+		{
+			dependencies: ["17B6D0CD97B16A7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:dragon_horn"
+			}
+			id: "4DB9115BB6B9B4A7"
+			optional: true
+			rewards: [
+				{
+					id: "197AE1C5E3342F26"
+					table_id: 1798250405675246871L
+					type: "random"
+				}
+				{
+					id: "0175C0870E37271F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "586980AE92466AF5"
+				item: { count: 1, id: "iceandfire:dragon_horn" }
+				type: "item"
+			}]
+			x: 15.25d
+			y: 4.25d
+		}
+		{
+			dependencies: [
+				"7835A5DBC4C4C25E"
+				"14A5037E93489B35"
+				"5288C4F145532BBA"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_myth_dragon_head.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "43610E86B3F1FB58"
+			rewards: [
+				{
+					id: "1B35B18A57133241"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "06C07CD2C50761F2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5253DEB12E83967E"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["43610E86B3F1FB58"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:dragonscales_red"
+			}
+			id: "17E01A1A42CEE622"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "044F9A6ACDF45E2E"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "17359A7DD4ECF9DE"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonscales_amethyst)item(iceandfire:dragonscales_black)item(iceandfire:dragonscales_blue)item(iceandfire:dragonscales_bronze)item(iceandfire:dragonscales_copper)item(iceandfire:dragonscales_electric)item(iceandfire:dragonscales_gray)item(iceandfire:dragonscales_green)item(iceandfire:dragonscales_red)item(iceandfire:dragonscales_sapphire)item(iceandfire:dragonscales_silver)item(iceandfire:dragonscales_white))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 5.5d
+		}
+		{
+			dependencies: ["17E01A1A42CEE622"]
+			hide_dependency_lines: false
+			icon: {
+				id: "iceandfire:dragonscales_sapphire"
+			}
+			id: "2E8036C269F21FFC"
+			optional: true
+			rewards: [
+				{
+					id: "3B0BA8B25DE15997"
+					table_id: 1798250405675246871L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "59ED20E123A3DF05"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2EA201B70DBDE57C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "16703FCDFA655C80"
+					item: { count: 1, id: "iceandfire:dragonscales_red" }
+					type: "item"
+				}
+				{
+					id: "73D118C9637C05B3"
+					item: { count: 1, id: "iceandfire:dragonscales_green" }
+					type: "item"
+				}
+				{
+					id: "4B15E8BEFA62192B"
+					item: { count: 1, id: "iceandfire:dragonscales_bronze" }
+					type: "item"
+				}
+				{
+					id: "786B83FC94F4B20F"
+					item: { count: 1, id: "iceandfire:dragonscales_gray" }
+					type: "item"
+				}
+				{
+					id: "5A5F6976EE6D3464"
+					item: { count: 1, id: "iceandfire:dragonscales_blue" }
+					type: "item"
+				}
+				{
+					id: "75525EE319783EE3"
+					item: { count: 1, id: "iceandfire:dragonscales_white" }
+					type: "item"
+				}
+				{
+					id: "277715172B193071"
+					item: { count: 1, id: "iceandfire:dragonscales_sapphire" }
+					type: "item"
+				}
+				{
+					id: "2E163D7FE7F08A4B"
+					item: { count: 1, id: "iceandfire:dragonscales_silver" }
+					type: "item"
+				}
+				{
+					id: "2CC143172FFBB489"
+					item: { count: 1, id: "iceandfire:dragonscales_electric" }
+					type: "item"
+				}
+				{
+					id: "4FE78B6F94E2E4B8"
+					item: { count: 1, id: "iceandfire:dragonscales_amethyst" }
+					type: "item"
+				}
+				{
+					id: "7D5A9F4D9C5967D2"
+					item: { count: 1, id: "iceandfire:dragonscales_copper" }
+					type: "item"
+				}
+				{
+					id: "5C17491A2AF42D11"
+					item: { count: 1, id: "iceandfire:dragonscales_black" }
+					type: "item"
+				}
+			]
+			x: 2.75d
+			y: 5.5d
+		}
+		{
+			dependencies: ["43610E86B3F1FB58"]
+			icon: {
+				id: "iceandfire:dragonforge_fire_core_disabled"
+			}
+			id: "57341CCDC1FF0C11"
+			rewards: [{
+				count: 4
+				id: "10F9351F794337ED"
+				item: {
+					count: 1
+					id: "minecraft:iron_block"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "06D93A735B55BBFF"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonforge_fire_core_disabled)item(iceandfire:dragonforge_ice_core_disabled)item(iceandfire:dragonforge_lightning_core_disabled))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["57341CCDC1FF0C11"]
+			icon: {
+				id: "iceandfire:dragonsteel_fire_ingot"
+			}
+			id: "704DF4866981B201"
+			rewards: [
+				{
+					count: 8
+					id: "65D42760D59AFABD"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone"
+					}
+					type: "item"
+				}
+				{
+					id: "1F7FE0D705401BD8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "036D362410861AB5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(iceandfire:dragonsteel_fire_ingot)item(iceandfire:dragonsteel_ice_ingot)item(iceandfire:dragonsteel_lightning_ingot))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["704DF4866981B201"]
+			icon: {
+				id: "iceandfire:dragonsteel_lightning_ingot"
+			}
+			id: "3B1D8653F9973022"
+			rewards: [
+				{
+					id: "7CFEB3699DCBA8CF"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "00F293982AF4AC07"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57BF7CEB2E0D5F12"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone"
+					}
+					type: "item"
+				}
+				{
+					id: "4C0F2F0AEC38FF14"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "69CE1531B64A853C"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_crown"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "516198E24EF50DDD"
+					item: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+					type: "item"
+				}
+				{
+					id: "6C671161452AFDEC"
+					item: { count: 1, id: "iceandfire:dragonsteel_ice_ingot" }
+					type: "item"
+				}
+				{
+					id: "06E6F8CE2AB46AF7"
+					item: { count: 1, id: "iceandfire:dragonsteel_lightning_ingot" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["17B6D0CD97B16A7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "butchery:raw_dragon_meat"
+			}
+			id: "5B0C00AD25C70000"
+			optional: true
+			rewards: [
+				{
+					id: "5B0C000925C70032"
+					table_id: 1798250405675246871L
+					type: "random"
+				}
+				{
+					id: "5B0C000925C70033"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5B0C000925C70034"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5B0C000725C70031"
+				item: { count: 1, id: "butchery:raw_dragon_meat" }
+				type: "item"
+			}]
+			x: 17.25d
+			y: 3.5d
+		}
+	]
+}

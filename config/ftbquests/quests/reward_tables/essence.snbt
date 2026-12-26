@@ -1,0 +1,142 @@
+{
+	icon: {
+		id: "mysticalagriculture:inferium_essence"
+	}
+	id: "1639DC14D9447372"
+	loot_crate: {
+		color: 7649839
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Essence Pouch"
+		string_id: "essence"
+	}
+	loot_size: 2
+	order_index: 19
+	rewards: [
+		{
+			count: 16
+			id: "68B6F129F0B41276"
+			item: {
+				count: 1
+				id: "mysticalagriculture:inferium_essence"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "034576A7E8328FDB"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prosperity_shard"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "0D501D3A49F661FD"
+			item: {
+				count: 1
+				id: "mysticalagriculture:mystical_fertilizer"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 8
+			id: "01FD7BD4498BA550"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prudentium_essence"
+			}
+			weight: 2.5f
+		}
+		{
+			id: "70985295FCF65106"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prosperity_seed_base"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1B34BBCC0803105D"
+			item: {
+				count: 1
+				id: "mysticalagriculture:inferium_farmland"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "14F47A4500310D93"
+			item: {
+				count: 1
+				id: "mysticalagriculture:experience_droplet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "7EECF35E12221C9B"
+			item: {
+				count: 1
+				id: "mysticalagriculture:tertium_essence"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "7964B1A4D330C57B"
+			item: {
+				count: 1
+				id: "mysticalagriculture:earth_essence"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "06E5F0EF4954BD3C"
+			item: {
+				count: 1
+				id: "mysticalagriculture:water_essence"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "65AD3981191FF1D4"
+			item: {
+				count: 1
+				id: "mysticalagriculture:soul_dust"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "2D85DD93AA735195"
+			item: {
+				count: 1
+				id: "mysticalagriculture:inferium_growth_accelerator"
+			}
+		}
+		{
+			id: "0AC457329ECC9E78"
+			item: {
+				count: 1
+				id: "mysticalagriculture:watering_can"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "09193E4AF52CEF96"
+			item: {
+				count: 1
+				id: "mysticalagriculture:imperium_essence"
+			}
+			weight: 0.5f
+		}
+	]
+}

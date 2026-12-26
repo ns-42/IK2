@@ -1,0 +1,117 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_ranger.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "350A4136B8E4BA24"
+	loot_size: 2
+	order_index: 9
+	rewards: [
+		{
+			count: 4
+			id: "2162AE551D5F5F2B"
+			item: {
+				count: 1
+				id: "alexsbutchery:raw_venison"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "217A4D24DB8CB213"
+			item: {
+				count: 1
+				id: "naturalist:hide"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "3199443A2FEF289E"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 32
+			id: "2347537FEDE20C33"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "35E0A06534BC7F31"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "7706DB125F8826C7"
+			item: {
+				count: 1
+				id: "alexsmobs:bear_fur"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1057A0C885647BE0"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "3E12CC2ABAB80C04"
+			item: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "237BE9267F4C9CA3"
+			item: {
+				count: 1
+				id: "naturalist:antler"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 16
+			id: "54B4419A9BF9D3FC"
+			item: {
+				count: 1
+				id: "minecraft:spectral_arrow"
+			}
+			weight: 1.5f
+		}
+		{ id: "05A48ABD418EE36F", item: { count: 1, id: "minecraft:spyglass" } }
+		{ id: "307FDAEAF7E080D4", item: { count: 1, id: "minecraft:saddle" } }
+		{ id: "23051AE6081D679D", item: { count: 1, id: "supplementaries:slingshot" } }
+		{ id: "1812B15C5651CA0F", item: { count: 1, id: "minecraft:name_tag" } }
+		{
+			command: "/loot give {p} loot minecraft:chests/pillager_outpost"
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "710FC4B7F8F6D43E"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "": {
+   "model": "wf_bronze:block/bronze_window"
+  }
+ }
+}

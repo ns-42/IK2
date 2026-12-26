@@ -1,0 +1,116 @@
+{
+	icon: {
+		id: "irons_artifice:bullet"
+	}
+	id: "3E68834ADB1E55EE"
+	loot_crate: {
+		color: 9067056
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Gunsmith's Case"
+		string_id: "gunsmith"
+	}
+	loot_size: 2
+	order_index: 22
+	rewards: [
+		{
+			count: 8
+			id: "1D872605EAE2AC88"
+			item: {
+				count: 1
+				id: "irons_artifice:blackpowder"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 16
+			id: "6E4B8874F399F9D5"
+			item: {
+				count: 1
+				id: "irons_artifice:bullet"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "30B0DC09804AC3F2"
+			item: {
+				count: 1
+				id: "irons_artifice:simple_mechanical_components"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "40B8FF8FD8597B57"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "0FF33130BAAE2AA0"
+			item: {
+				count: 1
+				id: "create:copper_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "33D9BF26A32DF4E2"
+			item: {
+				count: 1
+				id: "create:brass_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "4A1E3AA4B2006D79"
+			item: {
+				count: 1
+				id: "irons_artifice:mechanical_components"
+			}
+			weight: 1.5f
+		}
+		{ id: "27CB8EF4D75309D8", item: { count: 1, id: "irons_artifice:gun_oil_modifier" } }
+		{ id: "5787A3DFF841DA66", item: { count: 1, id: "irons_artifice:scattershot_modifier" } }
+		{ id: "1AA68EF1100593D5", item: { count: 1, id: "irons_artifice:blackpowder_charge_modifier" } }
+		{
+			id: "59249F3488943288"
+			item: {
+				count: 1
+				id: "irons_artifice:hair_trigger_modifier"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "2E256411276ED9DD"
+			item: {
+				count: 1
+				id: "irons_artifice:clockwork_components"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "58766B47196D9914"
+			item: {
+				count: 1
+				id: "irons_artifice:bullet_box"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "0E745B55C464F281"
+			item: {
+				count: 1
+				id: "irons_artifice:tricorne"
+			}
+			weight: 0.7f
+		}
+	]
+}

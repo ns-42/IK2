@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "create:shaft"
+  },
+  {
+   "item": "alloyed:bronze_casing"
+  },
+  {
+   "item": "alloyed:bronze_casing"
+  }
+ ],
+ "result": {
+  "count": 1,
+  "id": "wf_bronze:large_bronze_cogwheel"
+ }
+}

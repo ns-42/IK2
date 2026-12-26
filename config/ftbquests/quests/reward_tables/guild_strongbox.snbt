@@ -1,0 +1,201 @@
+{
+	icon: {
+		id: "kubejs:guild_charter"
+	}
+	id: "25F260C62F76C8EF"
+	loot_crate: {
+		color: 9127187
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Adventurer's Strongbox"
+		string_id: "guild_strongbox"
+	}
+	loot_size: 2
+	order_index: 23
+	rewards: [
+		{
+			count: 32
+			id: "31F7F27C86CD54F2"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "2FB4047CFEE32AFD"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 32
+			id: "1B212BB5356ACEE0"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "70CAD901017B54E6"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "60A57FB5E6BA3AD4"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "5E7A5E5AE0EE91AF"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:iron"
+					}
+				}
+				count: 1
+				id: "tconstruct:small_blade"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "4A8C6185F855E0EF"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:iron"
+					}
+				}
+				count: 1
+				id: "tconstruct:small_axe_head"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1BCD80670482A992"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:iron"
+					}
+				}
+				count: 1
+				id: "tconstruct:tool_handle"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1E696A1D6CED6770"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:iron"
+					}
+				}
+				count: 1
+				id: "tconstruct:bow_limb"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "14CC4A5D3E346819"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:bronze"
+					}
+				}
+				count: 1
+				id: "tconstruct:small_blade"
+			}
+			weight: 1.5f
+		}
+		{ id: "28CC316C0A3AF8D4", item: { components: { "minecraft:custom_data": { Material: "tconstruct:bronze" } }, count: 1, id: "tconstruct:broad_blade" } }
+		{ id: "59D87D6AB6373778", item: { components: { "minecraft:custom_data": { Material: "tconstruct:bronze" } }, count: 1, id: "tconstruct:tough_handle" } }
+		{ id: "66C5B222F159B346", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:sharpness": 2 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "2D87A3683723F75F", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:smite": 3 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "70AE5FF9411D5334", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:power": 2 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "33FD049E79D68F2E", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:protection": 2 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{
+			id: "18EB8077A3FCB8AF"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:unbreaking": 2
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 0.8f
+		}
+		{
+			id: "35D7203352CDF495"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				count: 1
+				id: "tconstruct:small_blade"
+			}
+			weight: 0.4f
+		}
+		{
+			id: "660C1AD2A2E990AE"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				count: 1
+				id: "tconstruct:broad_axe_head"
+			}
+			weight: 0.4f
+		}
+		{
+			id: "7F9E30190E7A304C"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:looting": 2
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 0.4f
+		}
+		{
+			id: "4A419AFEFCE9FCD9"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 0.8f
+		}
+		{ id: "06452842033087ED", item: { count: 1, id: "numismatics:sprocket" } }
+	]
+}

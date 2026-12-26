@@ -1,0 +1,2461 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "53A79C6317ADAF67"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_create.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "76D0B247C2ADEF5C"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1346BBAD0779A634"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.3148d
+			x: 5.6d
+			y: 6.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "42D9C9E006E789F3"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.9815d
+			x: 5.6d
+			y: 6.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2982C795381966B8"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0556d
+			x: -2.4d
+			y: 5.7d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "1C342A290416EB2D"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7222d
+			x: -2.4d
+			y: 5.7d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "03016D6BCA22A56B"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.6481d
+			x: 20.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "725B0FE8AB66A51B"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.3148d
+			x: 20.0d
+			y: -5.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "6447319631626BE4"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.0556d
+			x: -4.7d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "49AD8B8471E87A43"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.7222d
+			x: -4.7d
+			y: 2.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "6EE8F52322F070E7"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9074d
+			x: 0.5d
+			y: -6.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "54AA6AC96F7763C0"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.5741d
+			x: 0.5d
+			y: -6.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "20C67A5FBFB90279"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.8333d
+			x: 1.25d
+			y: 5.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "7BB40A97673166AE"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.5d
+			x: 1.25d
+			y: 5.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "0654324D0329FD48"
+			image: "wf_core:textures/quests/look/sign_4.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.3519d
+			x: 5.0d
+			y: 5.3d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "24949CB4B3CB9320"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.0185d
+			x: 5.0d
+			y: 5.3d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "60A8FC3F6EC6886F"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.5741d
+			x: 10.6d
+			y: -4.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "588EC859855371C5"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.2407d
+			x: 10.6d
+			y: -4.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "6431C614DA42DB36"
+			image: "wf_core:textures/quests/look/sign_4.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.1667d
+			x: 11.6d
+			y: 7.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "2E45DC2E6C116559"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.8333d
+			x: 11.6d
+			y: 7.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1F4F83669AC68EA1"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5741d
+			x: 15.6d
+			y: -5.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "0F37F3E143098EBB"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.2407d
+			x: 15.6d
+			y: -5.6d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "26131AF3B7397E3A"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.8704d
+			x: 15.2d
+			y: 6.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "3FF3F0FED0EF8B37"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.537d
+			x: 15.2d
+			y: 6.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "20724CF592C48187"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.537d
+			x: 20.6d
+			y: 3.9d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "620400D455023453"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.2037d
+			x: 20.6d
+			y: 3.9d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3ACF61708A27097F"]
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "107EF0881C7857D5"
+			rewards: [
+				{
+					count: 16
+					id: "7990ACC0D2E1343C"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "479D7498CEA54E35"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "421FA66698F340B2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				count: 16L
+				id: "2DBED2D3C18E5299"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55FBA8432D595E8D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:goggles"
+			}
+			id: "589C378D97F3E29F"
+			rewards: [
+				{
+					id: "248E234C05872285"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "2D94A6ED5A3F5270"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5722CC9B25FA3434"
+				item: { count: 1, id: "create:goggles" }
+				type: "item"
+			}]
+			x: -4.4d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"107EF0881C7857D5"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:wrench"
+			}
+			id: "55FBA8432D595E8D"
+			rewards: [
+				{
+					id: "2AEEAC488A861F66"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "15F1EFBB65B02AF1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "307C7AA6740C8246"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: -2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["232D23AAB08C34B8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:andesite_casing"
+			}
+			id: "137EDD65485D2746"
+			rewards: [
+				{
+					id: "1BE6DA9573A58CDD"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "4632BE0F2F8FA16B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "6CA0671F7C4CE6DB"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["107EF0881C7857D5"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:clipboard"
+			}
+			id: "007324A69B22CD41"
+			optional: true
+			rewards: [
+				{
+					id: "3802560FC6480B60"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "3089BB9D9B0141F8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "45C353C22588DF28"
+				item: { count: 1, id: "create:clipboard" }
+				type: "item"
+			}]
+			x: -1.6d
+			y: 2.1d
+		}
+		{
+			dependencies: ["55FBA8432D595E8D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:brown_toolbox"
+			}
+			id: "523D3FEBCCF9C84B"
+			optional: true
+			rewards: [
+				{
+					id: "5A4C3AD5B2C29647"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1D237769E4940508"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1653D0807CC9662E"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(create:toolboxes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.4d
+			y: 0.8d
+		}
+		{
+			dependencies: ["107EF0881C7857D5"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:sand_paper"
+			}
+			id: "17AFA0C8B3EF650C"
+			optional: true
+			rewards: [
+				{
+					id: "2F39E8A4D2346D1D"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "51DD27010AD08E86"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "297C381B27FBFD68"
+				item: { count: 1, id: "create:sand_paper" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["107EF0881C7857D5"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "232D23AAB08C34B8"
+			rewards: [{
+				id: "7CB1E5F7BFD1963B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "4E1CFF3589E7342E"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2AAB6B9C1533B6F9"
+					item: { count: 1, id: "create:cogwheel" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "758461D2ACB2955C"
+					item: { count: 1, id: "create:large_cogwheel" }
+					type: "item"
+				}
+			]
+			x: 2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["137EDD65485D2746"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:gearbox"
+			}
+			id: "246614E611C8A46D"
+			rewards: [
+				{
+					id: "270FB991D4AC417B"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "642097D898006807"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "283D77A6964A87B4"
+				item: { count: 1, id: "create:gearbox" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: -3.6d
+		}
+		{
+			dependencies: ["246614E611C8A46D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:vertical_gearbox"
+			}
+			id: "124A54203D30EF0B"
+			rewards: [
+				{
+					id: "6A95F8B9A234464E"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "68FD84E613CD69BA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1093A13BACE0BAB3"
+				item: { count: 1, id: "create:vertical_gearbox" }
+				type: "item"
+			}]
+			x: -0.8d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"137EDD65485D2746"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:clutch"
+			}
+			id: "1CFC22A32694F628"
+			rewards: [
+				{
+					id: "3923AB0AD2F23907"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1864A93DD4A5C976"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7BD46D0D9F7D5BFF"
+				item: { count: 1, id: "create:clutch" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1CFC22A32694F628"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:gearshift"
+			}
+			id: "71091C8AB20B0D3C"
+			rewards: [
+				{
+					id: "2F9022883BA6FCE0"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "312E61DB3489887E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3973AAAA2437534E"
+				item: { count: 1, id: "create:gearshift" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: -6.25d
+		}
+		{
+			dependencies: ["137EDD65485D2746"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:encased_chain_drive"
+			}
+			id: "5049ECAD1488EB38"
+			rewards: [
+				{
+					id: "134270A912B9D1B8"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "3A06D72752F1BDD2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "7A8D96ED1F880106"
+				item: { count: 1, id: "create:encased_chain_drive" }
+				type: "item"
+			}]
+			x: 2.1d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"299C5AE89E532A73"
+				"5049ECAD1488EB38"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:adjustable_chain_gearshift"
+			}
+			id: "11211C81CA4FE1A5"
+			optional: true
+			rewards: [
+				{
+					id: "0B78C8A4C1030DB4"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "41D80E0D368A310E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "13FEF2EFFA5B3782"
+				item: { count: 1, id: "create:adjustable_chain_gearshift" }
+				type: "item"
+			}]
+			x: 2.1d
+			y: -6.25d
+		}
+		{
+			dependencies: [
+				"232D23AAB08C34B8"
+				"44528241761FCB03"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "36681171A501B3B9"
+			rewards: [
+				{
+					id: "65C361DBA3FB14B8"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "045BFDB888323CCA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "4EFE8D99D8A8E587"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"232D23AAB08C34B8"
+				"44528241761FCB03"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:andesite_funnel"
+			}
+			id: "1832CC0140074FB3"
+			rewards: [
+				{
+					id: "546010A234CDECB9"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "076B8105E7A55688"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "65984EEC71C360B1"
+				item: { count: 1, id: "create:andesite_funnel" }
+				type: "item"
+			}]
+			x: 0.9d
+			y: 2.2d
+		}
+		{
+			dependencies: ["1832CC0140074FB3"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:andesite_tunnel"
+			}
+			id: "5FBF6F3521031BBB"
+			rewards: [
+				{
+					id: "3FE1D329BB1FD254"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5136EBAB1EF7109F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "1F0B43C00CA3A7C0"
+				item: { count: 1, id: "create:andesite_tunnel" }
+				type: "item"
+			}]
+			x: 0.2d
+			y: 3.9d
+		}
+		{
+			dependencies: ["232D23AAB08C34B8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:chute"
+			}
+			id: "463CC99A483E034B"
+			rewards: [
+				{
+					id: "16350372C0800A88"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7262DD6A786B4685"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "764CCC68D0D2A06D"
+				item: { count: 1, id: "create:chute" }
+				type: "item"
+			}]
+			x: 4.3d
+			y: 1.95d
+		}
+		{
+			dependencies: ["137EDD65485D2746"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:depot"
+			}
+			id: "1F9C1EF0AF5C6D10"
+			rewards: [
+				{
+					id: "19147D45569D86EA"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "60B341A1D8A9D52F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "14441F7EC7E4B3D1"
+				item: { count: 1, id: "create:depot" }
+				type: "item"
+			}]
+			x: 4.7d
+			y: -2.6d
+		}
+		{
+			dependencies: [
+				"299C5AE89E532A73"
+				"1F9C1EF0AF5C6D10"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:weighted_ejector"
+			}
+			id: "73F2BD2D6AD37247"
+			optional: true
+			rewards: [
+				{
+					id: "088A9D64C5DC5447"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "6EB1CB9E69A5AE23"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "34EB0488C90B397A"
+				item: { count: 1, id: "create:weighted_ejector" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.9d
+		}
+		{
+			dependencies: ["232D23AAB08C34B8"]
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "6F6A7EDB34D9548E"
+			rewards: [{
+				id: "7A3ACF819FA00C26"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "561E01E46AD391B6"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F6A7EDB34D9548E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:hand_crank"
+			}
+			id: "6B9093D701356E8D"
+			rewards: [
+				{
+					id: "3325DA1FF0D562FB"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "55DEE24256B89B2E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7822B93BB958943C"
+				item: { count: 1, id: "create:hand_crank" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: -2.1d
+		}
+		{
+			dependencies: ["6F6A7EDB34D9548E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:large_water_wheel"
+			}
+			id: "653B7652CF21ADDE"
+			rewards: [
+				{
+					id: "4E4C6C5AC3AB312E"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "792880055368500C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "670B5F05EA9ED509"
+				item: { count: 1, id: "create:large_water_wheel" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["6F6A7EDB34D9548E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "172E901B2E1E8095"
+			rewards: [
+				{
+					id: "72E864AC54327053"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1A689D4974F43FDC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "692A213CDEE1FC72"
+					item: { count: 1, id: "create:windmill_bearing" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2D98D7E3B948E630"
+					item: { count: 1, id: "create:white_sail" }
+					type: "item"
+				}
+			]
+			x: 7.9d
+			y: 2.3d
+		}
+		{
+			dependencies: [
+				"653B7652CF21ADDE"
+				"299C5AE89E532A73"
+				"60C80F5A9FBE4276"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:flywheel"
+			}
+			id: "25D03464269F3585"
+			optional: true
+			rewards: [
+				{
+					id: "1E8BA86AACEB64D1"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1D786DD5FC0DE41F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "15D7382F843E9466"
+				item: { count: 1, id: "create:flywheel" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.7d
+		}
+		{
+			dependencies: [
+				"6F6A7EDB34D9548E"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:speedometer"
+			}
+			id: "68ADD72AFA5E23D9"
+			rewards: [
+				{
+					id: "4464117D41D6B611"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5389A13C4FAB6651"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "317B3BEBB1606C15"
+				item: { count: 1, id: "create:speedometer" }
+				type: "item"
+			}]
+			x: 5.95d
+			y: 2.3d
+		}
+		{
+			dependencies: ["68ADD72AFA5E23D9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:stressometer"
+			}
+			id: "3D13CACCBDF90669"
+			rewards: [
+				{
+					id: "1870A039EC051220"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "6FC914326FA4C7E4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2A6EDDCDD57C4AFC"
+				item: { count: 1, id: "create:stressometer" }
+				type: "item"
+			}]
+			x: 5.95d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6F6A7EDB34D9548E"]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "06D632A29F7AA847"
+			rewards: [{
+				id: "472732836832FE5E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "43CA3463AFD2E45D"
+					item: { count: 1, id: "create:mechanical_press" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6BE5428B9F0C184D"
+					item: { count: 1, id: "create:iron_sheet" }
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06D632A29F7AA847"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:millstone"
+			}
+			id: "6A7AC0CA914882AC"
+			rewards: [
+				{
+					id: "30BD4EE5101CC3B9"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7710F6CA4D5455F0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "64C474B75F585960"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: 10.6d
+			y: 2.4d
+		}
+		{
+			dependencies: ["06D632A29F7AA847"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "7A0F212C483303BC"
+			rewards: [
+				{
+					id: "7B86B60AD9F4AEB7"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "102F7F8C6D898233"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4D16F1AB083DCEE7"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: 10.9d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"06D632A29F7AA847"
+				"2B3F92F87C55B622"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "7D2670F6B9F0E78A"
+			rewards: [
+				{
+					count: 16
+					id: "65287E6197A7709E"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "4E0C32254131E407"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "090CF037931DDAEF"
+				item: { count: 1, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			x: 12.6d
+			y: -2.3d
+		}
+		{
+			dependencies: ["7D2670F6B9F0E78A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:crushed_raw_iron"
+			}
+			id: "4C32C39F63D3C55F"
+			rewards: [
+				{
+					id: "2E1762C75D0A8352"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "30BB9B829AD7134A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "0CC145E489043334"
+				item: { count: 1, id: "create:crushed_raw_iron" }
+				type: "item"
+			}]
+			x: 12.6d
+			y: -4.1d
+		}
+		{
+			dependencies: [
+				"4C32C39F63D3C55F"
+				"76CE51D58A58D79E"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:crushed_raw_gold"
+			}
+			id: "7C1F823EF81F7C33"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7F95E85C1BE9D70E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "53FBF80C042A5B4B"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "467FBAE4E40ECC2A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5BAB29070DCEABD1"
+					item: { count: 1, id: "create:crushed_raw_iron" }
+					type: "item"
+				}
+				{
+					id: "12CA2DEFA8D10AEC"
+					item: { count: 1, id: "create:crushed_raw_copper" }
+					type: "item"
+				}
+				{
+					id: "6EBE0261127B5C76"
+					item: { count: 1, id: "create:crushed_raw_tin" }
+					type: "item"
+				}
+				{
+					id: "6A85B6452200CE70"
+					item: { count: 1, id: "create:crushed_raw_zinc" }
+					type: "item"
+				}
+				{
+					id: "3B370292CD57501F"
+					item: { count: 1, id: "create:crushed_raw_lead" }
+					type: "item"
+				}
+				{
+					id: "2C8DC8F541311A9E"
+					item: { count: 1, id: "create:crushed_raw_gold" }
+					type: "item"
+				}
+				{
+					id: "3B966CC4AB7FF434"
+					item: { count: 1, id: "create_more_additions:crushed_raw_silver" }
+					type: "item"
+				}
+				{
+					id: "42AF76195447B420"
+					item: { count: 1, id: "create:crushed_raw_uranium" }
+					type: "item"
+				}
+				{
+					id: "1D3DD376901477A2"
+					item: { count: 1, id: "createpropulsion:crushed_raw_platinum" }
+					type: "item"
+				}
+			]
+			x: 12.6d
+			y: -6.1d
+		}
+		{
+			dependencies: ["06D632A29F7AA847"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "1CCA9F5B2FAD4F0C"
+			rewards: [
+				{
+					id: "40574F298F3E2C1A"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "515DB6671064EC37"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "64B6059F4A300DED"
+					item: { count: 1, id: "create:mechanical_saw" }
+					type: "item"
+				}
+				{
+					id: "5F684654618A561A"
+					item: { count: 1, id: "create:mechanical_drill" }
+					type: "item"
+				}
+			]
+			x: 12.4d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"1CCA9F5B2FAD4F0C"
+				"299C5AE89E532A73"
+				"60C80F5A9FBE4276"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:deployer"
+			}
+			id: "740C01F26DA66D1B"
+			rewards: [
+				{
+					id: "3DF5DBC2E1677C59"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "2D5CD74207B5A771"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4DA88C8F285B25F0"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 12.4d
+			y: 4.2d
+		}
+		{
+			dependencies: ["6A7AC0CA914882AC"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:wheat_flour"
+			}
+			id: "6164C036C7250898"
+			rewards: [
+				{
+					id: "6DF7FDCE461DF2E8"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "4103F20984EA7DE5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "7D3FF2FA17E7D5AC"
+				item: { count: 1, id: "create:wheat_flour" }
+				type: "item"
+			}]
+			x: 10.6d
+			y: 4.2d
+		}
+		{
+			dependencies: ["6164C036C7250898"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:dough"
+			}
+			id: "197745A1DEAC919F"
+			rewards: [
+				{
+					id: "555AC1162EC813C5"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "4A488791F7DDB52B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "17A82778FC223829"
+				item: { count: 1, id: "create:dough" }
+				type: "item"
+			}]
+			x: 10.6d
+			y: 5.95d
+		}
+		{
+			dependencies: ["197745A1DEAC919F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:sweet_roll"
+			}
+			id: "4E11BA9EDE69A51B"
+			optional: true
+			rewards: [
+				{
+					id: "49CE49FBF582CDBD"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "15CE83FAEEC136E3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "50CEB89AF6243FA1"
+				item: { count: 1, id: "create:sweet_roll" }
+				type: "item"
+			}]
+			x: 12.3d
+			y: 5.95d
+		}
+		{
+			dependencies: ["06D632A29F7AA847"]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "3884C6BA957EC5E8"
+			rewards: [{
+				id: "585990C5A4A6195F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1903597BC4494370"
+					item: { count: 1, id: "create:mechanical_mixer" }
+					type: "item"
+				}
+				{
+					id: "2A85120C3B791D5A"
+					item: { count: 1, id: "create:basin" }
+					type: "item"
+				}
+			]
+			x: 15.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3884C6BA957EC5E8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:fluid_pipe"
+			}
+			id: "44FFD2E9CE9DFD01"
+			rewards: [
+				{
+					id: "52FD709E7189D904"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "4059CCF1546E3A0E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "64E89572C39BB981"
+				item: { count: 1, id: "create:fluid_pipe" }
+				type: "item"
+			}]
+			x: 16.7d
+			y: -2.4d
+		}
+		{
+			dependencies: ["44FFD2E9CE9DFD01"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "345D5900CD4D8520"
+			rewards: [
+				{
+					id: "4FDD38638B0EB54E"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "16E8D1143CC36CE3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7B5A803AEA291A71"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: 16.05d
+			y: -4.25d
+		}
+		{
+			dependencies: ["44FFD2E9CE9DFD01"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:fluid_tank"
+			}
+			id: "772DFB0D1BD8642F"
+			rewards: [
+				{
+					id: "1B9D4F809839BA1E"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1DFD97D9D82047F5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "1B243948FCEE083E"
+				item: { count: 1, id: "create:fluid_tank" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -2.05d
+		}
+		{
+			dependencies: ["44FFD2E9CE9DFD01"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:fluid_valve"
+			}
+			id: "38B92DBCC7D4F11F"
+			optional: true
+			rewards: [
+				{
+					id: "1292F7D5D75A36CB"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "30CBF230A30EE66F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "65DC99D227E39D09"
+				item: { count: 1, id: "create:fluid_valve" }
+				type: "item"
+			}]
+			x: 18.95d
+			y: -3.75d
+		}
+		{
+			dependencies: [
+				"3884C6BA957EC5E8"
+				"44528241761FCB03"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:spout"
+			}
+			id: "40729F535ED61C01"
+			rewards: [
+				{
+					id: "6B53FD7A9E6ACA94"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "321B060D247BA44E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5C152A25D7A7EF71"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 14.6d
+			y: -2.3d
+		}
+		{
+			dependencies: ["772DFB0D1BD8642F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:item_drain"
+			}
+			id: "18FF0A0FE87C519B"
+			rewards: [
+				{
+					id: "587F2A7C2932E9CD"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "11F237F1AC03999E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "13975405D7EBDD94"
+				item: { count: 1, id: "create:item_drain" }
+				type: "item"
+			}]
+			x: 20.9d
+			y: -1.75d
+		}
+		{
+			dependencies: ["40729F535ED61C01"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:hose_pulley"
+			}
+			id: "000EC3B44CB67967"
+			optional: true
+			rewards: [
+				{
+					id: "6A2F0A9256EBF510"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "46AC1BFF09C0B1F3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5923B7784AE162D0"
+				item: { count: 1, id: "create:hose_pulley" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -4.1d
+		}
+		{
+			dependencies: ["3884C6BA957EC5E8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:mechanical_bearing"
+			}
+			id: "42C9506420E17645"
+			rewards: [
+				{
+					id: "53FFD6186909A881"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "13EEB2F332AA16CA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "01F2EB28D385F5AC"
+					item: { count: 1, id: "create:mechanical_bearing" }
+					type: "item"
+				}
+				{
+					id: "5F9EBEADEE42D795"
+					item: { count: 1, id: "create:mechanical_piston" }
+					type: "item"
+				}
+				{
+					id: "3A1C209B9EA20BCD"
+					item: { count: 1, id: "create:super_glue" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 2.4d
+		}
+		{
+			dependencies: ["42C9506420E17645"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:linear_chassis"
+			}
+			id: "715D916BFA838594"
+			rewards: [
+				{
+					id: "7C4BFA2CB137C37C"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "56720BA0688AF68F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "683532BD9F5F4D9F"
+				item: { count: 1, id: "create:linear_chassis" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["42C9506420E17645"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:rope_pulley"
+			}
+			id: "4D73E4D91BCAAFC6"
+			rewards: [
+				{
+					id: "4641A665B22BB6E2"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "1181AE3BD7F90875"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "24EF46EF585F681B"
+				item: { count: 1, id: "create:rope_pulley" }
+				type: "item"
+			}]
+			x: 16.1d
+			y: 5.15d
+		}
+		{
+			dependencies: [
+				"42C9506420E17645"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:cart_assembler"
+			}
+			id: "45A156C47C654A9C"
+			optional: true
+			rewards: [
+				{
+					id: "567EFEA58CA3EB62"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "3A9BCC1C2F3DA723"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2C5B947ED53252D0"
+				item: { count: 1, id: "create:cart_assembler" }
+				type: "item"
+			}]
+			x: 14.6d
+			y: 5.15d
+		}
+		{
+			dependencies: ["42C9506420E17645"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:mechanical_harvester"
+			}
+			id: "7F58E3FF2FAD9CF9"
+			rewards: [
+				{
+					id: "4FDABAC559592DBA"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "17E2C133F1675764"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "11D33F4FECB2F280"
+					item: { count: 1, id: "create:mechanical_harvester" }
+					type: "item"
+				}
+				{
+					id: "32E4376524A681CA"
+					item: { count: 1, id: "create:mechanical_plough" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"7F58E3FF2FAD9CF9"
+				"299C5AE89E532A73"
+				"2B3F92F87C55B622"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:mechanical_roller"
+			}
+			id: "6E2CE0DC9A6D2011"
+			optional: true
+			rewards: [
+				{
+					id: "02CFF91A4FCD722F"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "243624E734D82E09"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "50E5B277C75172DC"
+				item: { count: 1, id: "create:mechanical_roller" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.15d
+		}
+		{
+			dependencies: [
+				"6C307B8711CB78F7"
+				"4C8F0421E3228D75"
+			]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "282F762C121419EE"
+			rewards: [{
+				id: "4AE08BD68D8A5461"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "59DA6A3A25D7A35B"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"3884C6BA957EC5E8"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:empty_blaze_burner"
+			}
+			id: "6C307B8711CB78F7"
+			rewards: [
+				{
+					id: "6B327ABD302314B5"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7801C2B4DF4B146E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "42DE20747F97EB31"
+				item: { count: 1, id: "create:empty_blaze_burner" }
+				type: "item"
+			}]
+			x: 17.9d
+			y: 2.1d
+		}
+		{
+			dependencies: ["282F762C121419EE"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:blaze_cake"
+			}
+			id: "5389E3C2BCC1CD63"
+			rewards: [
+				{
+					id: "53C8AC6511B575EE"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "6BD5F95D3628B9D9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "442E5C16E62D613D"
+				item: { count: 1, id: "create:blaze_cake" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"3884C6BA957EC5E8"
+				"3EC9DA52D4F1C08F"
+				"47966B66444338A0"
+			]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "2DCB87B07FFABDB8"
+			rewards: [
+				{
+					count: 16
+					id: "736C7971C3EF750D"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4AB2505F68BB5D4D"
+					item: {
+						count: 1
+						id: "create:zinc_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "62AA0F0157948464"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "75A8E254F9301B79"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 19.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0269E2D99C04FBD1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "46D12DFBFB7C2C1A"
+			optional: true
+			rewards: [
+				{
+					id: "7494AA6395251DC5"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7AC7345C6F2C1BEE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "5D7B95CADB458C4C"
+				item: { count: 1, id: "petrolpark:shared/harness" }
+				type: "item"
+			}]
+			x: 7.9d
+			y: 6.9d
+		}
+		{
+			dependencies: ["44528241761FCB03"]
+			hide_dependency_lines: false
+			icon: {
+				id: "rubberworks:sapper"
+			}
+			id: "7898D1AA3010BD59"
+			rewards: [
+				{
+					id: "2D86DDAA656DB104"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "03E59B597EADBDFE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "64F3E9D61DF66D51"
+				item: { count: 1, id: "rubberworks:sapper" }
+				type: "item"
+			}]
+			x: -3.3d
+			y: 4.6d
+		}
+		{
+			dependencies: ["7898D1AA3010BD59"]
+			hide_dependency_lines: false
+			icon: {
+				id: "rubberworks:compressor"
+			}
+			id: "1877C5AF56B9517F"
+			rewards: [
+				{
+					id: "194ABB0C5AA4985C"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "7645502CB7F0CF11"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1D019217DE6E4548"
+				item: { count: 1, id: "rubberworks:compressor" }
+				type: "item"
+			}]
+			x: -1.6d
+			y: 4.6d
+		}
+		{
+			dependencies: [
+				"772DFB0D1BD8642F"
+				"1A951814DB8344C8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "creativeengineering:steel_tank"
+			}
+			id: "26BD06F7867D0C2B"
+			optional: true
+			rewards: [
+				{
+					id: "6486444643663786"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "01D8C81FC296C9ED"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "484577313EFB4F72"
+				type: "checkmark"
+			}]
+			x: 20.7d
+			y: -3.45d
+		}
+		{
+			dependencies: ["44FFD2E9CE9DFD01"]
+			hide_dependency_lines: false
+			icon: {
+				id: "creativeengineering:steel_pipe"
+			}
+			id: "1D8469782DC968DB"
+			optional: true
+			rewards: [
+				{
+					id: "23926BECAA53D4E9"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "5FC908009DF986DF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "00ACFC4D290AC860"
+				item: { count: 1, id: "creativeengineering:steel_pipe" }
+				type: "item"
+			}]
+			x: 17.55d
+			y: -4.45d
+		}
+		{
+			dependencies: ["36681171A501B3B9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createtransmission:transmission_chain"
+			}
+			id: "299EBD1E8FAF9669"
+			rewards: [
+				{
+					id: "07BE7699575D1DA3"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "6D03DECBE9A810C3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5A519D2E38F62917"
+				item: { count: 1, id: "createtransmission:transmission_chain" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["36681171A501B3B9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cmverticaladditions:vertical_belt_connector"
+			}
+			id: "6917FC7513AFD1FA"
+			rewards: [
+				{
+					id: "5E781A9011BC0DF9"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "20C90BC1264BEAC4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "29413A7A7AD3C58D"
+				item: { count: 1, id: "cmverticaladditions:vertical_belt_connector" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 4.25d
+		}
+		{
+			dependencies: ["246614E611C8A46D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcasing:andesite_configurable_gearbox"
+			}
+			id: "5B322E019E6F45F8"
+			rewards: [
+				{
+					id: "19FF15E77ED1D3F3"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "19D6CE3884075FC3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4084A56CA240C4B1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(createcasing:andesite_configurable_gearbox)item(createcasing:brass_configurable_gearbox)item(createcasing:bronze_configurable_gearbox)item(createcasing:copper_configurable_gearbox)item(createcasing:industrial_iron_configurable_gearbox)item(createcasing:platinum_configurable_gearbox)item(createcasing:railway_configurable_gearbox)item(createcasing:refined_radiance_configurable_gearbox)item(createcasing:shadow_steel_configurable_gearbox)item(createcasing:steel_configurable_gearbox)item(createcasing:weathered_iron_configurable_gearbox))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -0.4d
+			y: -5.1d
+		}
+		{
+			dependencies: ["1CFC22A32694F628"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcasing:andesite_automatic_clutch"
+			}
+			id: "1E61DFD11D14A866"
+			rewards: [
+				{
+					id: "696D2F00DB6025C1"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "415F955251B4276F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "156D4F0DB08DFB99"
+				item: { components: { "ftbfiltersystem:filter": "or(item(createcasing:andesite_automatic_clutch)item(createcasing:brass_automatic_clutch)item(createcasing:bronze_automatic_clutch)item(createcasing:copper_automatic_clutch)item(createcasing:industrial_iron_automatic_clutch)item(createcasing:platinum_automatic_clutch)item(createcasing:railway_automatic_clutch)item(createcasing:refined_radiance_automatic_clutch)item(createcasing:shadow_steel_automatic_clutch)item(createcasing:steel_automatic_clutch)item(createcasing:weathered_iron_automatic_clutch))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: -5.6d
+		}
+		{
+			dependencies: [
+				"172E901B2E1E8095"
+				"299C5AE89E532A73"
+			]
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "4681BE8E6988D960"
+			rewards: [
+				{
+					count: 3
+					id: "68FD372914DA0B0A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "79313AAC874F0BD5"
+					item: {
+						count: 1
+						id: "create:white_sail"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6B94DBBD826808E2"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "0DBB3D9AB0F91AD4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1603456F1188F4B2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_bronze"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "create:windmill_maxed"
+				criterion: ""
+				id: "2D03C425B1A6E008"
+				type: "advancement"
+			}]
+			x: 7.9d
+			y: 4.9d
+		}
+	]
+}

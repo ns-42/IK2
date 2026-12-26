@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "wf_steel_storage:steel_backpack"
+        }
+      ],
+      "functions": [
+        {
+          "function": "sophisticatedbackpacks:copy_backpack_data"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "wf_steel_storage:blocks/steel_backpack"
+}

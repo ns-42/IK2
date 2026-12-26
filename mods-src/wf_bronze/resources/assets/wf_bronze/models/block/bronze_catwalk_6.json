@@ -1,0 +1,10 @@
+{
+ "parent": "dndecor:block/catwalks/block_6",
+ "textures": {
+  "0": "dndecor:block/catwalks/bronze_catwalk_bronze",
+  "1": "dndecor:block/catwalks/bronze_catwalk_bottom_bronze",
+  "2": "dndecor:block/catwalks/bronze_catwalk_side_bronze",
+  "3": "dndecor:block/catwalks/bronze_catwalk_inner_bronze",
+  "particle": "dndecor:block/catwalks/bronze_catwalk_bronze"
+ }
+}

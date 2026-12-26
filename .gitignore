@@ -1,0 +1,12 @@
+*.jar
+*.jar.*
+*.zip
+*.bak
+logs/
+saves/
+crash-reports/
+mods/
+screenshots/
+__pycache__/
+*.sparkprofile
+resourceful-config-web.json

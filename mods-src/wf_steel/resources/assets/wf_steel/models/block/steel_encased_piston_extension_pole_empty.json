@@ -1,0 +1,7 @@
+{
+ "parent": "bits_n_bobs:block/encased_piston_pole/block_empty",
+ "textures": {
+  "casing": "alloyed:block/steel_casing",
+  "opening": "alloyed:block/steel_gearbox"
+ }
+}

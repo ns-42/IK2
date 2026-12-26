@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "alloyed:steel_casing"
+ },
+ "result": {
+  "count": 4,
+  "id": "wf_steel:large_steel_chain"
+ }
+}

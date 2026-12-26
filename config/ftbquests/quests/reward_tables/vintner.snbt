@@ -1,0 +1,143 @@
+{
+	icon: {
+		id: "kaleidoscope_tavern:grape"
+	}
+	id: "55517C2A921918D9"
+	loot_crate: {
+		color: 8528203
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Vintner's Case"
+		string_id: "vintner"
+	}
+	loot_size: 2
+	order_index: 16
+	rewards: [
+		{
+			count: 8
+			id: "21589EA79EB932A1"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:grape"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "47F4CC97FDDA1BCC"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:green_grape"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "6E73BBDF23ECF82F"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:empty_bottle"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "6F75445D122AA65D"
+			item: {
+				count: 1
+				id: "minecraft:glass_bottle"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "6C7C947115F3745C"
+			item: {
+				count: 1
+				id: "minecraft:sugar"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "1FAC01A19D1033BE"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "1C23A9BF826E248A"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:trellis"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "6A331AD8E17B6B8F"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:empty_glassware"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "2413C7C75F6A8088"
+			item: {
+				count: 1
+				id: "vinery:red_grape_seeds"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "74BDA31DF56C9BCD"
+			item: {
+				count: 1
+				id: "vinery:white_grape_seeds"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "59B81D11D21A9E53"
+			item: {
+				count: 1
+				id: "vinery:cherry"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "48037CD27E979F23"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:ice_grape"
+			}
+		}
+		{
+			count: 2
+			id: "024B7B95E80C42E8"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:gold_grape"
+			}
+		}
+		{
+			id: "5CB105BF458D7BA0"
+			item: {
+				count: 1
+				id: "kaleidoscope_tavern:shaker"
+			}
+			weight: 0.7f
+		}
+	]
+}

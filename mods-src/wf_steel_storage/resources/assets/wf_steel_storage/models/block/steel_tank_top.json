@@ -1,0 +1,9 @@
+{
+  "parent": "sophisticatedstorage:block/gold_tank_top",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "tier_side": "sophisticatedstorage:block/gold_barrel_side_steel",
+    "tier_top": "sophisticatedstorage:block/gold_barrel_top_steel",
+    "tier_bottom": "sophisticatedstorage:block/gold_barrel_bottom_steel"
+  }
+}

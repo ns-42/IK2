@@ -1,0 +1,17 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "alloyed:block/steel_catwalk"
+   }
+  },
+  {
+   "apply": {
+    "model": "alloyed:block/steel_catwalk_support"
+   },
+   "when": {
+    "bottom": "true"
+   }
+  }
+ ]
+}

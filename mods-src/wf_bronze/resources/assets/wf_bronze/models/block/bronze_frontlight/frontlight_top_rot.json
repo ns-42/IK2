@@ -1,0 +1,7 @@
+{
+ "parent": "dndecor:block/frontlight/frontlight_top_rot",
+ "textures": {
+  "0": "dndecor:block/frontlight/bronze_bronze",
+  "particle": "dndecor:block/frontlight/bronze_bronze"
+ }
+}

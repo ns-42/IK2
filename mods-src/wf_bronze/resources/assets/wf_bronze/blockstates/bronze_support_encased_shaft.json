@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "wf_core:block/bronze_support",
+   "x": 180
+  },
+  "facing=east": {
+   "model": "wf_core:block/bronze_support",
+   "x": 90,
+   "y": 90
+  },
+  "facing=north": {
+   "model": "wf_core:block/bronze_support",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "wf_core:block/bronze_support",
+   "x": 90,
+   "y": 180
+  },
+  "facing=up": {
+   "model": "wf_core:block/bronze_support"
+  },
+  "facing=west": {
+   "model": "wf_core:block/bronze_support",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

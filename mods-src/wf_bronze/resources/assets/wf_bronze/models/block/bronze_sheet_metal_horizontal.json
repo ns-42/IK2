@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column_horizontal",
+ "textures": {
+  "end": "dndecor:block/sheet_metals/bronze_top_bronze",
+  "side": "dndecor:block/sheet_metals/bronze_bronze"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "sources": [
+  {
+   "type": "minecraft:paletted_permutations",
+   "textures": [
+    "dndecor:block/industrial_cogwheel",
+    "dndecor:block/large_industrial_cogwheel",
+    "bits_n_bobs:block/industrial_grating",
+    "bits_n_bobs:block/industrial_grating_connected",
+    "bits_n_bobs:block/industrial_grating_panel_side",
+    "bits_n_bobs:block/industrial_truss",
+    "create:block/palettes/industrial_iron_window",
+    "create:block/palettes/industrial_iron_window_connected",
+    "create:block/palettes/industrial_iron_window_end",
+    "create:block/palettes/industrial_iron_window_pane_top"
+   ],
+   "palette_key": "wf_bronze:palette/iron",
+   "permutations": {
+    "bronze": "wf_bronze:palette/bronze"
+   }
+  },
+  {
+   "type": "minecraft:paletted_permutations",
+   "textures": [
+    "dndecor:block/boilers/bronze",
+    "dndecor:block/boilers/bronze_large",
+    "dndecor:block/boilers/bronze_medium",
+    "dndecor:block/boilers/bronze_small",
+    "dndecor:block/bolts/bronze",
+    "dndecor:block/catwalks/bronze_catwalk",
+    "dndecor:block/catwalks/bronze_catwalk_bottom",
+    "dndecor:block/catwalks/bronze_catwalk_bottom_connected",
+    "dndecor:block/catwalks/bronze_catwalk_connected",
+    "dndecor:block/catwalks/bronze_catwalk_inner",
+    "dndecor:block/catwalks/bronze_catwalk_inner_connected",
+    "dndecor:block/catwalks/bronze_catwalk_side",
+    "dndecor:block/frontlight/bronze",
+    "dndecor:block/lamps/bronze",
+    "dndecor:block/lamps/bronze_lit",
+    "dndecor:block/large_chains/bronze",
+    "dndecor:block/sheet_metals/bronze",
+    "dndecor:block/sheet_metals/bronze_connected",
+    "dndecor:block/sheet_metals/bronze_top",
+    "dndecor:block/sheet_metals/bronze_top_connected",
+    "dndecor:block/text_plates/bronze"
+   ],
+   "palette_key": "wf_bronze:palette/dndecor",
+   "permutations": {
+    "bronze": "wf_bronze:palette/dndecor_to"
+   }
+  },
+  {
+   "type": "minecraft:paletted_permutations",
+   "textures": [
+    "dndecor:block/brass_floor"
+   ],
+   "palette_key": "wf_bronze:palette/tread",
+   "permutations": {
+    "bronze": "wf_bronze:palette/tread_to"
+   }
+  }
+ ]
+}

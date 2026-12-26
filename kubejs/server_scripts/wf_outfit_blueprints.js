@@ -1,0 +1,38 @@
+// WarFactions (WF6): outfit blueprints (user, 2026-12-12). Two blueprints, each cut in a stonecutter into one piece of
+// the outfit you want (the blueprint is used up, so a piece costs one blueprint's worth of leather and string):
+//  - Workwear Blueprint: Zombie World's cleaner (sanitation), construction, chef, welder, miner and supermarket (mart)
+//    sets, and (12-15) the suit: jacket, trousers, black and brown dress shoes, plus our coloured suits. Everything else Zombie World adds
+//    is in Item Obliterator.
+//  - Pirate Outfit Blueprint I, II, III (12-25, user): one per tier of Let's Forge Pirates. I cuts every tier 1 piece and
+//    the crews without tiers (craftsman, deckhand, fisherman, merchants, skull helmets), II and III the tier 2 and 3 pieces
+//    of the pirate, corsair and sailors. No tanned leather in I, one in II, three in III (one leather is a diamond). Their own
+//    crafting recipes go (that replaces wf_pirate_armor_recipes.js, now a stub). Cutlasses and the hook stay obliterated.
+// Workwear and pirate tier 1 are leather-tier armour, pirate tiers 2 and 3 a bit better: startup_scripts/wf_pirate_armor_stats.js.
+// Items: startup_scripts/wf_outfit_blueprints.js. Rhino: var only.
+var WFOB_ZW = ["zw_equipment:sanitation_cap", "zw_equipment:sanitation_jacket", "zw_equipment:sanitation_pants", "zw_equipment:construction_helmet", "zw_equipment:construction_vest", "zw_equipment:construction_pants", "zw_equipment:chef_hat", "zw_equipment:chef_jacket", "zw_equipment:chef_pants", "zw_equipment:welder_helmet", "zw_equipment:welder_jacket", "zw_equipment:welder_pants", "zw_equipment:miner_helmet", "zw_equipment:miner_top", "zw_equipment:miner_pants", "zw_equipment:mart_vest", "zw_equipment:mart_pants", "zw_equipment:suit_jacket", "zw_equipment:suit_pants", "zw_equipment:dress_shoes_black", "zw_equipment:dress_shoes_brown"];
+// our suits in ten colours (wf_tweaks 1.0.38+; skipped while that jar isn't in)
+['black', 'navy', 'midnight', 'gray', 'light_gray', 'brown', 'tan', 'olive', 'burgundy', 'cream'].forEach(function (c) {
+  WFOB_ZW.push('wf_tweaks:suit_jacket_' + c, 'wf_tweaks:suit_pants_' + c);
+});
+var WFOB_PIRATE = ["lfpirates:corsair_tier_1_helmet", "lfpirates:corsair_tier_1_chestplate", "lfpirates:corsair_tier_1_leggings", "lfpirates:corsair_tier_1_boots", "lfpirates:corsair_tier_2_helmet", "lfpirates:corsair_tier_2_chestplate", "lfpirates:corsair_tier_2_leggings", "lfpirates:corsair_tier_2_boots", "lfpirates:corsair_tier_3_helmet", "lfpirates:corsair_tier_3_chestplate", "lfpirates:corsair_tier_3_leggings", "lfpirates:corsair_tier_3_boots", "lfpirates:craftsman_helmet", "lfpirates:craftsman_chestplate", "lfpirates:craftsman_leggings", "lfpirates:craftsman_boots", "lfpirates:deckhand_helmet", "lfpirates:deckhand_chestplate", "lfpirates:deckhand_leggings", "lfpirates:deckhand_boots", "lfpirates:fisherman_helmet", "lfpirates:fisherman_chestplate", "lfpirates:fisherman_leggings", "lfpirates:fisherman_boots", "lfpirates:merchant_1_helmet", "lfpirates:merchant_1_chestplate", "lfpirates:merchant_1_leggings", "lfpirates:merchant_1_boots", "lfpirates:merchant_2_helmet", "lfpirates:merchant_2_chestplate", "lfpirates:merchant_2_leggings", "lfpirates:merchant_2_boots", "lfpirates:merchant_3_helmet", "lfpirates:merchant_3_chestplate", "lfpirates:merchant_3_leggings", "lfpirates:merchant_3_boots", "lfpirates:pirate_tier_1_helmet", "lfpirates:pirate_tier_1_chestplate", "lfpirates:pirate_tier_1_leggings", "lfpirates:pirate_tier_1_boots", "lfpirates:pirate_tier_2_helmet", "lfpirates:pirate_tier_2_chestplate", "lfpirates:pirate_tier_2_leggings", "lfpirates:pirate_tier_2_boots", "lfpirates:pirate_tier_3_helmet", "lfpirates:pirate_tier_3_chestplate", "lfpirates:pirate_tier_3_leggings", "lfpirates:pirate_tier_3_boots", "lfpirates:sailor_blue_tier_1_helmet", "lfpirates:sailor_blue_tier_1_chestplate", "lfpirates:sailor_blue_tier_1_leggings", "lfpirates:sailor_blue_tier_1_boots", "lfpirates:sailor_blue_tier_2_helmet", "lfpirates:sailor_blue_tier_2_chestplate", "lfpirates:sailor_blue_tier_2_leggings", "lfpirates:sailor_blue_tier_2_boots", "lfpirates:sailor_blue_tier_3_helmet", "lfpirates:sailor_blue_tier_3_chestplate", "lfpirates:sailor_blue_tier_3_leggings", "lfpirates:sailor_blue_tier_3_boots", "lfpirates:sailor_gray_tier_1_helmet", "lfpirates:sailor_gray_tier_1_chestplate", "lfpirates:sailor_gray_tier_1_leggings", "lfpirates:sailor_gray_tier_1_boots", "lfpirates:sailor_gray_tier_2_helmet", "lfpirates:sailor_gray_tier_2_chestplate", "lfpirates:sailor_gray_tier_2_leggings", "lfpirates:sailor_gray_tier_2_boots", "lfpirates:sailor_gray_tier_3_helmet", "lfpirates:sailor_gray_tier_3_chestplate", "lfpirates:sailor_gray_tier_3_leggings", "lfpirates:sailor_gray_tier_3_boots", "lfpirates:sailor_nordic_tier_1_helmet", "lfpirates:sailor_nordic_tier_1_chestplate", "lfpirates:sailor_nordic_tier_1_leggings", "lfpirates:sailor_nordic_tier_1_boots", "lfpirates:sailor_nordic_tier_2_helmet", "lfpirates:sailor_nordic_tier_2_chestplate", "lfpirates:sailor_nordic_tier_2_leggings", "lfpirates:sailor_nordic_tier_2_boots", "lfpirates:sailor_nordic_tier_3_helmet", "lfpirates:sailor_nordic_tier_3_chestplate", "lfpirates:sailor_nordic_tier_3_leggings", "lfpirates:sailor_nordic_tier_3_boots", "lfpirates:sailor_red_tier_1_helmet", "lfpirates:sailor_red_tier_1_chestplate", "lfpirates:sailor_red_tier_1_leggings", "lfpirates:sailor_red_tier_1_boots", "lfpirates:sailor_red_tier_2_helmet", "lfpirates:sailor_red_tier_2_chestplate", "lfpirates:sailor_red_tier_2_leggings", "lfpirates:sailor_red_tier_2_boots", "lfpirates:sailor_red_tier_3_helmet", "lfpirates:sailor_red_tier_3_chestplate", "lfpirates:sailor_red_tier_3_leggings", "lfpirates:sailor_red_tier_3_boots", "lfpirates:skull_1_helmet", "lfpirates:skull_2_helmet", "lfpirates:skull_3_helmet", "lfpirates:skull_4_helmet", "lfpirates:skull_5_helmet"];
+ServerEvents.recipes(function (event) {
+  event.remove({ id: /^zw_equipment:/ }); // ZW's own recipes (the kitchen knife's is warfactions:kitchen_knife)
+  event.remove({ output: /^lfpirates:.*_(helmet|chestplate|leggings|boots)$/ });
+  event.shaped('kubejs:workwear_blueprint', ['SLS', 'LPL', 'SLS'],
+    { S: 'minecraft:string', L: 'minecraft:leather', P: 'minecraft:paper' }).id('warfactions:blueprint/workwear');
+  event.shaped('kubejs:pirate_blueprint', ['SLS', 'LPL', 'SGS'],
+    { S: 'minecraft:string', L: 'minecraft:leather', P: 'minecraft:paper', G: 'minecraft:gold_nugget' }).id('warfactions:blueprint/pirate');
+  // the two new items exist only after a restart; until then blueprint I cuts everything
+  var tiers = Item.exists('kubejs:pirate_blueprint_2') && Item.exists('kubejs:pirate_blueprint_3');
+  if (tiers) event.shaped('kubejs:pirate_blueprint_2', ['STS', 'LPL', 'SGS'],
+    { S: 'minecraft:string', L: 'minecraft:leather', T: 'lfpirates:tannedleather', P: 'minecraft:paper', G: 'minecraft:gold_nugget' }).id('warfactions:blueprint/pirate_2');
+  if (tiers) event.shaped('kubejs:pirate_blueprint_3', ['STS', 'TPT', 'SGS'],
+    { S: 'minecraft:string', T: 'lfpirates:tannedleather', P: 'minecraft:paper', G: 'minecraft:gold_nugget' }).id('warfactions:blueprint/pirate_3');
+  WFOB_ZW.forEach(function (id) {
+    if (Item.exists(id)) event.stonecutting(id, 'kubejs:workwear_blueprint').id('warfactions:blueprint/workwear/' + id.split(':')[1]);
+  });
+  WFOB_PIRATE.forEach(function (id) {
+    var bp = !tiers ? 'kubejs:pirate_blueprint' : id.indexOf('_tier_3_') > 0 ? 'kubejs:pirate_blueprint_3' : id.indexOf('_tier_2_') > 0 ? 'kubejs:pirate_blueprint_2' : 'kubejs:pirate_blueprint';
+    if (Item.exists(id)) event.stonecutting(id, bp).id('warfactions:blueprint/pirate/' + id.split(':')[1]);
+  });
+});

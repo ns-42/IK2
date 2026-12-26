@@ -1,0 +1,132 @@
+{
+	id: "4ABBBB2678AF9A90"
+	loot_crate: {
+		color: 8359846
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		item_name: "Industrial Cache"
+		string_id: "end_goal_industrial"
+	}
+	loot_size: 3
+	order_index: 12
+	rewards: [
+		{
+			count: 2
+			id: "7C46B658D331E496"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "7B553C655E4A2076"
+			type: "xp_levels"
+			weight: 3.0f
+			xp_levels: 15
+		}
+		{
+			count: 32
+			id: "50A7A60FB85ED4DC"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 6
+			id: "7E737ADEEBBF915F"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "59E2349EA1E7343E"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "1364603703500B10"
+			item: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "43ECD85141230B34"
+			item: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "7D2A105BFFA7657A"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_socketing"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "2C6C7206BB530A2A"
+			item: {
+				count: 1
+				id: "minecraft:quartz_block"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "47F39EF49E15F33C"
+			item: {
+				count: 1
+				id: "minecraft:sea_lantern"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 64
+			id: "48CF5161A30C8463"
+			item: {
+				count: 1
+				id: "minecraft:prismarine_bricks"
+			}
+			weight: 2.0f
+		}
+		{ id: "532029C5FAEEA4F6", item: { count: 1, id: "minecraft:totem_of_undying" } }
+		{ id: "25D497595B083693", item: { count: 1, id: "minecraft:enchanted_golden_apple" } }
+		{
+			id: "75E0677C191084D9"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:mending": 1
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 2.0f
+		}
+		{ id: "04F09875F4F1BAF5", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:looting": 3 } } }, count: 1, id: "minecraft:enchanted_book" } }
+	]
+}

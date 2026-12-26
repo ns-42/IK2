@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "dndecor:block/sheet_metals/industrial_top_steel",
+  "side": "dndecor:block/sheet_metals/industrial_steel"
+ }
+}

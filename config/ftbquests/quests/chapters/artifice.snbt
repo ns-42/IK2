@@ -1,0 +1,1855 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "artifice"
+	group: "652BEAB0168668BD"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_artifice.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "087A2E75AF3B7F7E"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "141CC00F5C87953B"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.4259d
+			x: 8.0d
+			y: 1.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4BCDCB1D9369CA35"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.0926d
+			x: 8.0d
+			y: 1.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "37548A883EAC3954"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.3519d
+			x: -0.95d
+			y: -2.75d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "18971DD468B06E77"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.0185d
+			x: -0.95d
+			y: -2.75d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "55FBA8AA99C4F4B3"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.7222d
+			x: -2.6d
+			y: 7.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "0F715BBC9E1C9EF5"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.3889d
+			x: -2.6d
+			y: 7.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "261F5BDD4CEF4C24"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.8704d
+			x: 8.4d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4801185EE182B6C2"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.537d
+			x: 8.4d
+			y: -3.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1A812B0B1771A8B5"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.7222d
+			x: 6.7d
+			y: -5.75d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "076DFE5CEC0F12F9"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.3889d
+			x: 6.7d
+			y: -5.75d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "458FC67C55E9E106"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.3148d
+			x: -6.0d
+			y: 1.45d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "10D6B2C8E1919C36"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.9815d
+			x: -6.0d
+			y: 1.45d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "72EE1732DD38ADFC"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.9074d
+			x: -5.6d
+			y: 6.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "62E54AAFC82D28D3"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.5741d
+			x: -5.6d
+			y: 6.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "4C54B3386EAABC44"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0185d
+			x: -6.9d
+			y: -6.25d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "3797660295D9E672"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.6852d
+			x: -6.9d
+			y: -6.25d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["299C5AE89E532A73"]
+			icon: {
+				id: "irons_artifice:flintlock"
+			}
+			id: "5B328A1EB0AD60B7"
+			rewards: [
+				{
+					count: 16
+					id: "28B8A38A5DD708D3"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7C23BA8B6525B014"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				count: 4L
+				id: "43B569228815B286"
+				item: { count: 1, id: "irons_artifice:blackpowder" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5B328A1EB0AD60B7"
+				"76CE51D58A58D79E"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:simple_mechanical_components"
+			}
+			id: "6D4EA74673C97561"
+			rewards: [
+				{
+					id: "45657DC7A50C5DCB"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "7F099951F14576BD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "311CA73DB0D74F65"
+				item: { count: 1, id: "irons_artifice:simple_mechanical_components" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D4EA74673C97561"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:mechanical_components"
+			}
+			id: "57E3F1302E40F82E"
+			rewards: [
+				{
+					id: "109858FCFF4EDC97"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "15E43CFDF7BBDE14"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "73AACB733BA5EB6D"
+				item: { count: 1, id: "irons_artifice:mechanical_components" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57E3F1302E40F82E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:clockwork_components"
+			}
+			id: "4F6A749D2DB96A12"
+			optional: true
+			rewards: [
+				{
+					id: "7CF133DC64AB653C"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "02D8CA8F042DB3B3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "161757CE21EBB3A0"
+				item: { count: 1, id: "irons_artifice:clockwork_components" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5B328A1EB0AD60B7"
+				"76CE51D58A58D79E"
+			]
+			icon: {
+				id: "irons_artifice:flintlock"
+			}
+			id: "27662C256D79BEF9"
+			rewards: [{
+				id: "4DCEEE09D9E01471"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "19320E51A2382D48"
+				item: { count: 1, id: "irons_artifice:flintlock" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27662C256D79BEF9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:blackpowder"
+			}
+			id: "69B310FC040F3CE2"
+			rewards: [
+				{
+					id: "5AD8D35E7C8D2D59"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "270899E5B382F2BD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "59D1756DB2E4D2E1"
+				item: { count: 1, id: "irons_artifice:blackpowder" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 2.75d
+		}
+		{
+			dependencies: ["27662C256D79BEF9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:bullet"
+			}
+			id: "126F399C35314B89"
+			rewards: [
+				{
+					id: "2DDB4023639F20CA"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "2C670A6FA5551370"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				count: 16L
+				id: "141E14BCA25116B9"
+				item: { count: 1, id: "irons_artifice:bullet" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -2.75d
+		}
+		{
+			dependencies: ["126F399C35314B89"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:bullet_box"
+			}
+			id: "50A2BBA84A6DB16D"
+			optional: true
+			rewards: [
+				{
+					id: "62C750CB369C0957"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "59BC1503980B5BD2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5ECA4500C9AA0CDD"
+				item: { count: 1, id: "irons_artifice:bullet_box" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -5.0d
+		}
+		{
+			dependencies: ["69B310FC040F3CE2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:tricorne"
+			}
+			id: "65A15DACA0AE595D"
+			optional: true
+			rewards: [
+				{
+					id: "2E0F66E348FE67C6"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "38997137358D3A54"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3FDBF279A7DA0398"
+				item: { count: 1, id: "irons_artifice:tricorne" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6D4EA74673C97561"]
+			icon: {
+				id: "irons_artifice:musket"
+			}
+			id: "15A68D80CC09632C"
+			rewards: [{
+				id: "6CB9AD1EDE3A8BA0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "27937464665DA479"
+				item: { count: 1, id: "irons_artifice:musket" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4F6A749D2DB96A12"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:arquebus"
+			}
+			id: "3C591F04B8361D48"
+			rewards: [
+				{
+					id: "33A8F7C7699202FB"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "20B947E17D439AED"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4E1B723E6CD6BE2A"
+				item: { count: 1, id: "irons_artifice:arquebus" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["15A68D80CC09632C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:blunderbuss"
+			}
+			id: "0899746569B040C3"
+			rewards: [
+				{
+					id: "69CC4049476F7A7E"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "22B6E4FD9A4BFE07"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7C6952694DB2439D"
+				item: { count: 1, id: "irons_artifice:blunderbuss" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: -4.75d
+		}
+		{
+			dependencies: ["57E3F1302E40F82E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:blackpowder_revolver"
+			}
+			id: "65850DFA13517771"
+			rewards: [
+				{
+					id: "21143091AF8EC3CA"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "72648467D1C64F25"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1DC3586081254F46"
+				item: { count: 1, id: "irons_artifice:blackpowder_revolver" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: -2.0d
+		}
+		{
+			dependencies: ["65850DFA13517771"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:six_shooter"
+			}
+			id: "27FA5F5807A1A308"
+			optional: true
+			rewards: [
+				{
+					id: "4EAC5DDEE06CAC9A"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "26876400B28AA1A8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "618EEC29552E826E"
+				item: { count: 1, id: "irons_artifice:six_shooter" }
+				type: "item"
+			}]
+			x: 6.25d
+			y: -4.0d
+		}
+		{
+			dependencies: ["15A68D80CC09632C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:scope_attachment_modifier"
+			}
+			id: "11C686864BAF96EA"
+			rewards: [
+				{
+					id: "08BDF9256EFB792E"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "383FE586C0E81136"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "42071440F97BEE23"
+				item: { count: 1, id: "irons_artifice:scope_attachment_modifier" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -4.75d
+		}
+		{
+			dependencies: ["15A68D80CC09632C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:bayonet_attachment_modifier"
+			}
+			id: "47D79692D579EAA1"
+			rewards: [
+				{
+					id: "77C2F0C80E800989"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "514E072015E9E7C9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1C35EDB2A81428F1"
+				item: { count: 1, id: "irons_artifice:bayonet_attachment_modifier" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: -4.75d
+		}
+		{
+			dependencies: ["4F6A749D2DB96A12"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:suppressor_attachment_modifier"
+			}
+			id: "5869095FC7C95BE0"
+			optional: true
+			rewards: [
+				{
+					id: "1DFC692EAC3FE3BF"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "0A36B24CEE1E0069"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5C316EA98B2051A9"
+				item: { count: 1, id: "irons_artifice:suppressor_attachment_modifier" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27662C256D79BEF9"]
+			icon: {
+				id: "irons_artifice:lead_core_modifier"
+			}
+			id: "74352474709B09E4"
+			rewards: [{
+				id: "273E298E37D73C55"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7323A98D7138E773"
+				item: { count: 1, id: "irons_artifice:lead_core_modifier" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74352474709B09E4"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:steel_core_modifier"
+			}
+			id: "2F9BFC71C5D178A2"
+			rewards: [
+				{
+					id: "454887B12782725D"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "335FADE2E1B15C8E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "147E093372AC7206"
+				item: { count: 1, id: "irons_artifice:steel_core_modifier" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"74352474709B09E4"
+				"2DCB87B07FFABDB8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:spiral_tip_modifier"
+			}
+			id: "2A6115CA06B6C980"
+			rewards: [
+				{
+					id: "1363F258BC3AFE25"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "534299918038FE4F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4CA71DB1A9CEFAF1"
+				item: { count: 1, id: "irons_artifice:spiral_tip_modifier" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["74352474709B09E4"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:incendiary_tip_modifier"
+			}
+			id: "3DD7FCD4B4BE233C"
+			rewards: [
+				{
+					id: "41F192EB430343DA"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "39889C72770B776E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5F61E6F60831E06B"
+				item: { count: 1, id: "irons_artifice:incendiary_tip_modifier" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["126F399C35314B89"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:venom_capsule_modifier"
+			}
+			id: "27477142FA0183E3"
+			optional: true
+			rewards: [
+				{
+					id: "1A65B756E60B7118"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "6864F2173EADB1A3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4E5CA8DB3942C2E3"
+				item: { count: 1, id: "irons_artifice:venom_capsule_modifier" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -5.0d
+		}
+		{
+			dependencies: ["74352474709B09E4"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:frozen_jacket_modifier"
+			}
+			id: "40DFA020DEBE225C"
+			optional: true
+			rewards: [
+				{
+					id: "13EBFCE4F0E67A23"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "1005AC6251B773C5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3B5662FA153DD6AA"
+				item: { count: 1, id: "irons_artifice:frozen_jacket_modifier" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3DD7FCD4B4BE233C"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:bloodletting_tip_modifier"
+			}
+			id: "6124270662029730"
+			optional: true
+			rewards: [
+				{
+					id: "735CAAAE156D601B"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "25BC81E05595D6CE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6F34233DD3C8DA8A"
+				item: { count: 1, id: "irons_artifice:bloodletting_tip_modifier" }
+				type: "item"
+			}]
+			x: -10.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["126F399C35314B89"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:chain_shot_modifier"
+			}
+			id: "2FBFAD2CC97CC7A7"
+			optional: true
+			rewards: [
+				{
+					id: "12F8182F9871AACF"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "2A71C06453540DEB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3F6BFDA9CC3C3E53"
+				item: { count: 1, id: "irons_artifice:chain_shot_modifier" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: -5.0d
+		}
+		{
+			dependencies: ["126F399C35314B89"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:scattershot_modifier"
+			}
+			id: "79A111F4A9844124"
+			optional: true
+			rewards: [
+				{
+					id: "68385141DDCEC94D"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "17048CF1D03E307D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6728018DDC58E20B"
+				item: { count: 1, id: "irons_artifice:scattershot_modifier" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: -5.0d
+		}
+		{
+			dependencies: ["74352474709B09E4"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:breaching_shell_modifier"
+			}
+			id: "77B8C39F1E8382D7"
+			optional: true
+			rewards: [
+				{
+					id: "09696C6AA3591719"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "4EBE7FC299D00A35"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "72B7A0268198C3D6"
+				item: { count: 1, id: "irons_artifice:breaching_shell_modifier" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["69B310FC040F3CE2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:blackpowder_charge_modifier"
+			}
+			id: "69E1159C8A852DD4"
+			rewards: [
+				{
+					id: "3F4E614357C1ACEA"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "13B4F2A67F220587"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0BB9D30007D57F41"
+				item: { count: 1, id: "irons_artifice:blackpowder_charge_modifier" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6D4EA74673C97561"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:hair_trigger_modifier"
+			}
+			id: "704D3A408571E66D"
+			rewards: [
+				{
+					id: "58DA2641B5385CC3"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "65BE7D616C6CD7B0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "07CE7136918903D3"
+				item: { count: 1, id: "irons_artifice:hair_trigger_modifier" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["704D3A408571E66D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:buffer_spring_modifier"
+			}
+			id: "7D634FE05B0993E3"
+			rewards: [
+				{
+					id: "23628DD1CEAB6091"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "6EEDCC19FC85DEB3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "546F560A9993358F"
+				item: { count: 1, id: "irons_artifice:buffer_spring_modifier" }
+				type: "item"
+			}]
+			x: 2.85d
+			y: 4.75d
+		}
+		{
+			dependencies: ["704D3A408571E66D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:gun_oil_modifier"
+			}
+			id: "66783BBF4259C3AC"
+			optional: true
+			rewards: [
+				{
+					id: "60192D6826AE06E8"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "091377323EBC9369"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4B4B069A32CC9A2C"
+				item: { count: 1, id: "irons_artifice:gun_oil_modifier" }
+				type: "item"
+			}]
+			x: 1.35d
+			y: 4.75d
+		}
+		{
+			dependencies: ["4F6A749D2DB96A12"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:mechanical_repeater_modifier"
+			}
+			id: "58CE1512EA2D9AC6"
+			optional: true
+			rewards: [
+				{
+					id: "4F124C667DDA2AD8"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "5E5B7DA8C73FFA1A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1D9AF5D70D442798"
+				item: { count: 1, id: "irons_artifice:mechanical_repeater_modifier" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["704D3A408571E66D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:mechanical_accelerator_modifier"
+			}
+			id: "095F714F2936AC64"
+			optional: true
+			rewards: [
+				{
+					id: "106CE86DC92706EB"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "099259A121114684"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6DD75F7B7EB3EA3E"
+				item: { count: 1, id: "irons_artifice:mechanical_accelerator_modifier" }
+				type: "item"
+			}]
+			x: 5.85d
+			y: 4.75d
+		}
+		{
+			dependencies: [
+				"69B310FC040F3CE2"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:overcharged_powder_modifier"
+			}
+			id: "7B272022AE3488FC"
+			optional: true
+			rewards: [
+				{
+					id: "52423A4EA78EE25A"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "20481D1072D8A861"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5F2998B21F4CBA49"
+				item: { count: 1, id: "irons_artifice:overcharged_powder_modifier" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["69B310FC040F3CE2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:seeking_powder_modifier"
+			}
+			id: "25F521DA16508ACD"
+			optional: true
+			rewards: [
+				{
+					id: "14F94033582A5E38"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "71500F211F05AB05"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5FB5FECE5BDA05E8"
+				item: { count: 1, id: "irons_artifice:seeking_powder_modifier" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["69B310FC040F3CE2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:antigravity_powder_modifier"
+			}
+			id: "71DC38B89A07B83A"
+			optional: true
+			rewards: [
+				{
+					id: "21AD250E85FC9135"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "565C35B905418140"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6D31D9FACD7499DD"
+				item: { count: 1, id: "irons_artifice:antigravity_powder_modifier" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["126F399C35314B89"]
+			icon: {
+				id: "irons_artifice:hook_shot_modifier"
+			}
+			id: "10640BCDF0C55DE6"
+			rewards: [{
+				id: "6157DBC4FE72B8A2"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4BE02262D54B7446"
+				item: { count: 1, id: "irons_artifice:hook_shot_modifier" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"10640BCDF0C55DE6"
+				"2DCB87B07FFABDB8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:trick_bullet_modifier"
+			}
+			id: "62339256ACAE2BAB"
+			optional: true
+			rewards: [
+				{
+					id: "508968A254F8515D"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "57483E9BFEA8F31B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0332DC2E10D2DCD3"
+				item: { count: 1, id: "irons_artifice:trick_bullet_modifier" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"10640BCDF0C55DE6"
+				"2DCB87B07FFABDB8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:wind_chamber_modifier"
+			}
+			id: "5DAFA43332FD5A01"
+			optional: true
+			rewards: [
+				{
+					id: "370292D3205D553D"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "487668546F61F203"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "592F846253C56A27"
+				item: { count: 1, id: "irons_artifice:wind_chamber_modifier" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: -7.5d
+		}
+		{
+			dependencies: ["704D3A408571E66D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:gas_vent_modifier"
+			}
+			id: "196773257D20CCB3"
+			optional: true
+			rewards: [
+				{
+					id: "43ACC7E4E3E6FB20"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "5A919D8CEDD22E61"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "485D2544FF743313"
+				item: { count: 1, id: "irons_artifice:gas_vent_modifier" }
+				type: "item"
+			}]
+			x: 4.35d
+			y: 4.75d
+		}
+		{
+			dependencies: [
+				"10640BCDF0C55DE6"
+				"2DCB87B07FFABDB8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:voltaic_core_modifier"
+			}
+			id: "6A4D4B09901B7DA7"
+			optional: true
+			rewards: [
+				{
+					id: "345CBC64F54A79DF"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "1DB30ABE25DE906C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2890D93BD60EFDB0"
+				item: { count: 1, id: "irons_artifice:voltaic_core_modifier" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"10640BCDF0C55DE6"
+				"5CFE8A64F98AA2F7"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:soulfire_coin_modifier"
+			}
+			id: "1D855A1B6E30C9B5"
+			optional: true
+			rewards: [
+				{
+					id: "2777F4D29930AC07"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "60839E91BD219A4D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1F69252B83F57E62"
+				item: { count: 1, id: "irons_artifice:soulfire_coin_modifier" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"10640BCDF0C55DE6"
+				"2DCB87B07FFABDB8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:singularity_charge_modifier"
+			}
+			id: "1F0A4B164C520CC4"
+			optional: true
+			rewards: [
+				{
+					id: "657B5C33CC5C28D2"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "78B8D8715F8F90A8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1915F428B4DA452F"
+				item: { count: 1, id: "irons_artifice:singularity_charge_modifier" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -7.5d
+		}
+		{
+			dependencies: ["11C686864BAF96EA"]
+			icon: {
+				id: "irons_artifice:scope_attachment_modifier"
+			}
+			id: "48E4F9ED5680FB9F"
+			rewards: [
+				{
+					count: 6
+					id: "0F77FA75E154A951"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "57513795B0CD62FC"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "176A6A3B6D55A646"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+				{
+					id: "7C42E5413D1A97E1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5BCA156EA7CC02E9"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_industrial"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "irons_artifice:professionals_have_standards"
+				criterion: ""
+				id: "1E801741107BC9F8"
+				type: "advancement"
+			}]
+			x: 4.75d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3C591F04B8361D48"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:arquebus"
+			}
+			id: "1F2962F322B961AA"
+			optional: true
+			rewards: [
+				{
+					id: "2687C0C59F3B9253"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "7C9379D1EBAE052E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "34710EEC31EC2329"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0C3F4D9E274B8D9F"
+					item: { count: 1, id: "irons_artifice:flintlock" }
+					type: "item"
+				}
+				{
+					id: "5E781F09D9FCC5B9"
+					item: { count: 1, id: "irons_artifice:musket" }
+					type: "item"
+				}
+				{
+					id: "4AC5A18551BDA056"
+					item: { count: 1, id: "irons_artifice:blunderbuss" }
+					type: "item"
+				}
+				{
+					id: "662EBDAA09D59BE2"
+					item: { count: 1, id: "irons_artifice:blackpowder_revolver" }
+					type: "item"
+				}
+				{
+					id: "3223398BA5A688A0"
+					item: { count: 1, id: "irons_artifice:six_shooter" }
+					type: "item"
+				}
+				{
+					id: "17A0428C98ECBB6C"
+					item: { count: 1, id: "irons_artifice:arquebus" }
+					type: "item"
+				}
+			]
+			x: 13.75d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6124270662029730"
+				"2DCB87B07FFABDB8"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:enchanted_bullet_modifier"
+			}
+			id: "400C14FF7027879D"
+			optional: true
+			rewards: [
+				{
+					id: "729033714D96464D"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "0FA9D817920A218C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "78FAD8E8ACE09820"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4F5A17F4934DA648"
+					item: { count: 1, id: "irons_artifice:lead_core_modifier" }
+					type: "item"
+				}
+				{
+					id: "6A0727BE038D65C3"
+					item: { count: 1, id: "irons_artifice:steel_core_modifier" }
+					type: "item"
+				}
+				{
+					id: "561246180A634210"
+					item: { count: 1, id: "irons_artifice:spiral_tip_modifier" }
+					type: "item"
+				}
+				{
+					id: "5611A17FAF0C4C40"
+					item: { count: 1, id: "irons_artifice:incendiary_tip_modifier" }
+					type: "item"
+				}
+				{
+					id: "41260D51F8221F2D"
+					item: { count: 1, id: "irons_artifice:bloodletting_tip_modifier" }
+					type: "item"
+				}
+				{
+					id: "384666033A0B325D"
+					item: { count: 1, id: "irons_artifice:frozen_jacket_modifier" }
+					type: "item"
+				}
+				{
+					id: "58D502CE1CE08D35"
+					item: { count: 1, id: "irons_artifice:breaching_shell_modifier" }
+					type: "item"
+				}
+				{
+					id: "4AE80A008755EAD4"
+					item: { count: 1, id: "irons_artifice:chain_shot_modifier" }
+					type: "item"
+				}
+				{
+					id: "067DCEE1FEE3EF63"
+					item: { count: 1, id: "irons_artifice:scattershot_modifier" }
+					type: "item"
+				}
+				{
+					id: "211A792C63E95DEA"
+					item: { count: 1, id: "irons_artifice:venom_capsule_modifier" }
+					type: "item"
+				}
+				{
+					id: "64904B4B0C25121F"
+					item: { count: 1, id: "irons_artifice:hook_shot_modifier" }
+					type: "item"
+				}
+				{
+					id: "502F74313C39BFD5"
+					item: { count: 1, id: "irons_artifice:trick_bullet_modifier" }
+					type: "item"
+				}
+				{
+					id: "3971E402283A66DC"
+					item: { count: 1, id: "irons_artifice:enchanted_bullet_modifier" }
+					type: "item"
+				}
+				{
+					id: "18F49B3EADDD36F1"
+					item: { count: 1, id: "irons_artifice:blackpowder_charge_modifier" }
+					type: "item"
+				}
+				{
+					id: "5207D3EFEBCFF560"
+					item: { count: 1, id: "irons_artifice:overcharged_powder_modifier" }
+					type: "item"
+				}
+				{
+					id: "3CEF1BE712CBA3CB"
+					item: { count: 1, id: "irons_artifice:seeking_powder_modifier" }
+					type: "item"
+				}
+				{
+					id: "59A8FDE222FD3C59"
+					item: { count: 1, id: "irons_artifice:antigravity_powder_modifier" }
+					type: "item"
+				}
+				{
+					id: "412B35EABABDDA23"
+					item: { count: 1, id: "irons_artifice:singularity_charge_modifier" }
+					type: "item"
+				}
+			]
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"58CE1512EA2D9AC6"
+				"2DCB87B07FFABDB8"
+				"5CFE8A64F98AA2F7"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_artifice:mechanical_repeater_modifier"
+			}
+			id: "1B39E417182BCF9B"
+			optional: true
+			rewards: [
+				{
+					id: "6374AE4D1E4FFC60"
+					table_id: 4496988585456457198L
+					type: "random"
+				}
+				{
+					id: "1D577D09592F5211"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "177578A61FA86AAB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0D7B9FC1122C9211"
+					item: { count: 1, id: "irons_artifice:hair_trigger_modifier" }
+					type: "item"
+				}
+				{
+					id: "2871FA6A916D8D5A"
+					item: { count: 1, id: "irons_artifice:buffer_spring_modifier" }
+					type: "item"
+				}
+				{
+					id: "67D7E009A641F25F"
+					item: { count: 1, id: "irons_artifice:gun_oil_modifier" }
+					type: "item"
+				}
+				{
+					id: "27D79F4B975BE279"
+					item: { count: 1, id: "irons_artifice:gas_vent_modifier" }
+					type: "item"
+				}
+				{
+					id: "110D3D286C56FB7A"
+					item: { count: 1, id: "irons_artifice:mechanical_accelerator_modifier" }
+					type: "item"
+				}
+				{
+					id: "46A6C8D333525495"
+					item: { count: 1, id: "irons_artifice:mechanical_repeater_modifier" }
+					type: "item"
+				}
+				{
+					id: "4821D409B04EA1A0"
+					item: { count: 1, id: "irons_artifice:wind_chamber_modifier" }
+					type: "item"
+				}
+				{
+					id: "7D4B0425C1B3F6AF"
+					item: { count: 1, id: "irons_artifice:voltaic_core_modifier" }
+					type: "item"
+				}
+				{
+					id: "428710B7E253C320"
+					item: { count: 1, id: "irons_artifice:soulfire_coin_modifier" }
+					type: "item"
+				}
+				{
+					id: "514175037ED0FE14"
+					item: { count: 1, id: "irons_artifice:scope_attachment_modifier" }
+					type: "item"
+				}
+				{
+					id: "090156196DF717D1"
+					item: { count: 1, id: "irons_artifice:bayonet_attachment_modifier" }
+					type: "item"
+				}
+				{
+					id: "3622EA824C6093EB"
+					item: { count: 1, id: "irons_artifice:suppressor_attachment_modifier" }
+					type: "item"
+				}
+			]
+			x: 13.75d
+			y: 1.5d
+		}
+	]
+}

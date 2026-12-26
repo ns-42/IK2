@@ -1,0 +1,8 @@
+{
+ "parent": "bits_n_bobs:block/industrial_grating/item",
+ "textures": {
+  "0": "bits_n_bobs:block/industrial_grating_bronze",
+  "1": "bits_n_bobs:block/industrial_grating_panel_side_bronze",
+  "particle": "bits_n_bobs:block/industrial_grating_bronze"
+ }
+}

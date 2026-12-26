@@ -1,0 +1,118 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_angler.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "169C5AA8C2CCD820"
+	loot_size: 2
+	order_index: 1
+	rewards: [
+		{
+			count: 2
+			id: "43F21AEF84C61F5B"
+			item: {
+				count: 1
+				id: "starcatcher:lush_bait"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "28934220F8628D59"
+			item: {
+				count: 1
+				id: "starcatcher:copper_hook"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "451360FC2B21DCAA"
+			item: {
+				count: 1
+				id: "starcatcher:bobber"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "396B800F61F07FA6"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "440598117D2B3672"
+			item: {
+				count: 1
+				id: "minecraft:cooked_cod"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "35DDC8A087EEB514"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "1121EA3C8366031A"
+			item: {
+				count: 1
+				id: "farmersdelight:salmon_roll"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "7DC9BCC104C53420"
+			item: {
+				count: 1
+				id: "minecraft:nautilus_shell"
+			}
+		}
+		{ id: "51CE2BC0EF409E3D", item: { count: 1, id: "starcatcher:gold_hook" } }
+		{ id: "2321DB0D86521EA8", item: { count: 1, id: "starcatcher:golden_bobber" } }
+		{
+			id: "0FD90D26F3D2104C"
+			item: {
+				count: 1
+				id: "starcatcher:echoing_hook"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "3099C0C4D578FA4A"
+			item: {
+				count: 1
+				id: "starcatcher:legendary_bait"
+			}
+			weight: 0.5f
+		}
+		{
+			command: "/loot give {p} loot minecraft:chests/buried_treasure"
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "29B7CEE3D0B77CC0"
+			permission_level: 2
+			silent: true
+			type: "command"
+		}
+		{
+			id: "6138C0CDA88C25B7"
+			item: {
+				count: 1
+				id: "minecraft:heart_of_the_sea"
+			}
+			weight: 0.3f
+		}
+	]
+}

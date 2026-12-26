@@ -1,0 +1,138 @@
+{
+	icon: {
+		id: "create:track_signal"
+	}
+	id: "1635D41724A82AEB"
+	loot_crate: {
+		color: 4737096
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Railwayman's Trunk"
+		string_id: "railway"
+	}
+	loot_size: 2
+	order_index: 20
+	rewards: [
+		{
+			count: 16
+			id: "7836B89ADC1E4417"
+			item: {
+				count: 1
+				id: "create:track"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "41C4AC31E8F214B9"
+			item: {
+				count: 1
+				id: "create:railway_casing"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 16
+			id: "2D4E00669BDE304A"
+			item: {
+				count: 1
+				id: "railways:riveted_locometal"
+			}
+			weight: 2.5f
+		}
+		{
+			count: 8
+			id: "2AE08607FE57B750"
+			item: {
+				count: 1
+				id: "create:metal_bracket"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "13F49E5DDCC2B96F"
+			item: {
+				count: 1
+				id: "create:controller_rail"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "14C1DFFC04CC828B"
+			item: {
+				count: 1
+				id: "create:track_signal"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "5CC162B2D4BF0B98"
+			item: {
+				count: 1
+				id: "railways:link_and_pin"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "3772E3FF0CAA5FB7"
+			item: {
+				count: 1
+				id: "bellsandwhistles:metro_casing"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 16
+			id: "642942A41F77E318"
+			item: {
+				count: 1
+				id: "bellsandwhistles:station_platform"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "6EFAACD6105B0052"
+			item: {
+				count: 1
+				id: "bellsandwhistles:headlight"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "20597B05FC9D708E"
+			item: {
+				count: 1
+				id: "bellsandwhistles:metal_pilot"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "2C62293F3F63FA79"
+			item: {
+				count: 1
+				id: "create:sturdy_sheet"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "49D285E9A8447FC8"
+			item: {
+				count: 1
+				id: "create:train_door"
+			}
+			weight: 1.5f
+		}
+		{ id: "33E42B9F3864CAB7", item: { count: 1, id: "create:schedule" } }
+	]
+}

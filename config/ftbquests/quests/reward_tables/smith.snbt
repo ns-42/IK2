@@ -1,0 +1,144 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_smith.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4087F873E99C40BF"
+	loot_size: 2
+	order_index: 10
+	rewards: [
+		{
+			count: 16
+			id: "51BAD08C5C218A14"
+			item: {
+				count: 1
+				id: "tconstruct:grout"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 16
+			id: "1A4ADE23268A08EA"
+			item: {
+				count: 1
+				id: "tconstruct:seared_brick"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "28105358280E3E46"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "352B8B9B4D54796C"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "1F1A2205B8FA6114"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "0254E1D573016978"
+			item: {
+				count: 1
+				id: "tconstruct:pattern"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "329FD839A480F60C"
+			item: {
+				count: 1
+				id: "alloyed:bronze_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 3
+			id: "12AFC95562373B46"
+			item: {
+				count: 1
+				id: "tconstruct:cobalt_nugget"
+			}
+		}
+		{
+			count: 16
+			id: "61C7B4DB73C6EF85"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "3CADB4B849CF496C"
+			item: {
+				count: 1
+				id: "kubejs:iron_chain_links"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 5
+			id: "2CB72BBC9684E8BB"
+			item: {
+				count: 1
+				id: "alloyed:steel_nugget"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "47F0C25BD2765439"
+			item: {
+				count: 1
+				id: "tconstruct:rose_gold_ingot"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "5443E0FEB5D0946F"
+			item: {
+				count: 1
+				id: "tconstruct:slimesteel_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "6CD3C18F128AB402"
+			item: {
+				count: 1
+				id: "tconstruct:emerald_reinforcement"
+			}
+		}
+		{
+			count: 2
+			id: "43A8E3D2CA024AC5"
+			item: {
+				count: 1
+				id: "tconstruct:obsidian_reinforcement"
+			}
+		}
+	]
+}

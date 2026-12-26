@@ -1,0 +1,2069 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guild_wanted"
+	group: "5F3DEAE801C4950B"
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "7CC718123CCC589B"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "453AF806153FF929"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.945d
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "0C270D8E9BEBC388"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.6117d
+			x: 0.0d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "6BA7773E8D348502"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.5d
+			x: 3.75d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "1397440CB090E3DC"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.1667d
+			x: 3.75d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "09B235E72596560A"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.13d
+			x: 7.5d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "79DC815CFEAEAC5F"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.7967d
+			x: 7.5d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "7F85EC2CDC5BD1A1"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.055d
+			x: 11.25d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "174BCCB825A6E46F"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7217d
+			x: 11.25d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2797A258218AC205"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.685d
+			x: 15.0d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "20947194F3D8B926"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.3517d
+			x: 15.0d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "3DD8C5520EBD8788"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.055d
+			x: 18.75d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5EB11004A63FA035"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7217d
+			x: 18.75d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "405897BE5D0300D6"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.425d
+			x: 22.5d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "3EAE3C8DBC4EAFF5"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.0917d
+			x: 22.5d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "71A31F0B44F75D73"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.87d
+			x: 26.25d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "2D2CE0ECBCDCCBF0"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.5367d
+			x: 26.25d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "7E7E63D04E4DB9B4"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.055d
+			x: 30.0d
+			y: -3.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "6250EC9C6363CAAD"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7217d
+			x: 30.0d
+			y: -3.4d
+		}
+	]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4D712B6B36A32193"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "5289C40D956950C5"
+			rewards: [
+				{
+					count: 8
+					id: "1E8BBB7C19580D5B"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "1495F2267B4AD922"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "31E284CB5EFAFAFC"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "3C0BFEA12E2099A6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "762A66028B517F5A"
+				structure: "#minecraft:ruined_portal"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5289C40D956950C5"]
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "51A5B619E6A2445D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "35C92652597429CE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4BC77D455ACC6B2A"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "17601DF41C8B1FFD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Ashen Warden"
+				entity: "minecraft:zombie"
+				id: "79C0AAFE8C91ADDF"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.8d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5289C40D956950C5"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "74348CEAD636FF94"
+			optional: true
+			rewards: [
+				{
+					id: "54173B6A02774FAE"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "62ED2789D62045D8"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "4ED1A8757D4955D8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Riftwalker"
+				entity: "minecraft:wither_skeleton"
+				id: "14FC6E3312050521"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.8d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5289C40D956950C5"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4B40BB26DD50C37C"
+			optional: true
+			rewards: [
+				{
+					id: "47FD2F226BF10D02"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "63536770BDE78EB7"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "570FBB1BE63DAE33"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Veylan, Court Claim-Auditor"
+				entity: "minecraft:wither_skeleton"
+				id: "32CA87B29B60BB86"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.8d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5289C40D956950C5"]
+			icon: {
+				id: "minecraft:rail"
+			}
+			id: "64A438D47C05AB06"
+			rewards: [
+				{
+					count: 32
+					id: "07DFD194A90E9D51"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "3A289F9FC5D9AE5E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "30E01369B8B9CF63"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "6755E4FFE0773D0C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7E33D143C2FEFAA3"
+				structure: "#minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64A438D47C05AB06"]
+			icon: {
+				id: "minecraft:arrow"
+			}
+			id: "25771D963C3A1381"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5659139EFA24F311"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4DF6F92D1C116C66"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "43F13235E4B5E514"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Deep Marksman"
+				entity: "minecraft:skeleton"
+				id: "2FDA06A08B950D78"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.95d
+			y: -2.0d
+		}
+		{
+			dependencies: ["64A438D47C05AB06"]
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "05FA870A8424D820"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4CC10ADEEAC13922"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "36FF724C9781124E"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "7125FB68B2AF0FA4"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Broodmother"
+				entity: "minecraft:spider"
+				id: "48770DAFD37F1AF3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.55d
+			y: -2.0d
+		}
+		{
+			dependencies: ["64A438D47C05AB06"]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "3B6C758686CF31F7"
+			optional: true
+			rewards: [
+				{
+					id: "3C89A041C72073B0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1914FD0404AE42F5"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "6047D720EF721D60"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Cinder Knight"
+				entity: "minecraft:wither_skeleton"
+				id: "21A75E69332A4F3C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.95d
+			y: 2.0d
+		}
+		{
+			dependencies: ["64A438D47C05AB06"]
+			icon: {
+				id: "minecraft:gray_dye"
+			}
+			id: "17992EA29DD9F2CE"
+			optional: true
+			rewards: [
+				{
+					id: "2B2B7E10E783E000"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6EDDA4E7850BB4DF"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "2697D75EEC2343AC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Tharos, Tithe-Bearer of Ash"
+				entity: "minecraft:wither_skeleton"
+				id: "45A5CFB50992D73D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.55d
+			y: 2.0d
+		}
+		{
+			dependencies: ["64A438D47C05AB06"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "410BF5C089FCBF7E"
+			rewards: [
+				{
+					count: 32
+					id: "5A1C805E18AFE33D"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "2C1677931259D82A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0CF1A7A8291FC3ED"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "59086B1DD149D47C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4596A3BABC9F8112"
+				structure: "idas:pillager_camp"
+				type: "structure"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["410BF5C089FCBF7E"]
+			icon: {
+				id: "minecraft:spectral_arrow"
+			}
+			id: "2553B8422498981E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "12CDDEF7F0046B55"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "34C222FB097CF632"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "2EB6286701E48D40"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Crimson Bolt"
+				entity: "minecraft:pillager"
+				id: "04B842E872DC9E40"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.7d
+			y: -2.0d
+		}
+		{
+			dependencies: ["410BF5C089FCBF7E"]
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "76D13AF5E43ED057"
+			optional: true
+			rewards: [
+				{
+					id: "273E5D2795B96BAC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "49F752418DD8D0F1"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "7CA6B0329656838E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Iron Captain"
+				entity: "minecraft:vindicator"
+				id: "3735EA22FA9F1911"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.3d
+			y: -2.0d
+		}
+		{
+			dependencies: ["410BF5C089FCBF7E"]
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "0DB7492115DA316E"
+			optional: true
+			rewards: [
+				{
+					id: "4EEE640E793727BC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "07ED7B8E6C0A7A86"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "5008440971AF15A6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Gatebreaker"
+				entity: "minecraft:ravager"
+				id: "38EF4EA272B8DD82"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.7d
+			y: 2.0d
+		}
+		{
+			dependencies: ["410BF5C089FCBF7E"]
+			icon: {
+				id: "minecraft:iron_bars"
+			}
+			id: "32376CFF1012FA61"
+			optional: true
+			rewards: [
+				{
+					id: "1CAAC9F03A994842"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "41DFE2A974DB082E"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "1177FC188F87B835"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Warlord Gaunt"
+				entity: "minecraft:vindicator"
+				id: "0F5415DAC9BFA102"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.3d
+			y: 2.0d
+		}
+		{
+			dependencies: ["410BF5C089FCBF7E"]
+			icon: {
+				id: "minecraft:prismarine_bricks"
+			}
+			id: "78A209F6AC69F488"
+			rewards: [
+				{
+					count: 32
+					id: "3C54F725887B287D"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "483954B19DBB0A8B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3D8DC2F341FD9197"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "192FCB24F8C65DAB"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "48E598C71FA8495A"
+				structure: "#minecraft:ocean_ruin"
+				type: "structure"
+			}]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78A209F6AC69F488"]
+			icon: {
+				id: "minecraft:prismarine_shard"
+			}
+			id: "54B923B198758404"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "6827C322B0F622EA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1192AA2E679CFA46"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "40CCBBB0632EAEC6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Tidebreaker"
+				entity: "minecraft:drowned"
+				id: "603E60482C03260B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.45d
+			y: -2.0d
+		}
+		{
+			dependencies: ["78A209F6AC69F488"]
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "42CD96A0E5FD3792"
+			optional: true
+			rewards: [
+				{
+					id: "7A71D5B4DC0872D5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "083981896AA1DC02"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "500F7052407D6C0B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Drowned Admiral"
+				entity: "minecraft:drowned"
+				id: "10510AE63319ECB8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.05d
+			y: -2.0d
+		}
+		{
+			dependencies: ["78A209F6AC69F488"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "1D4CF84BDBDDB9AB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "708547505F2A5ACB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6A49DE7BD95B43B4"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "0509935D7219E1A8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Drowned Quartermaster"
+				entity: "minecraft:drowned"
+				id: "509764A8E68912BB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.45d
+			y: 2.0d
+		}
+		{
+			dependencies: ["78A209F6AC69F488"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "3850A28E1DB6C3DB"
+			optional: true
+			rewards: [
+				{
+					id: "70AB92F36DC9B923"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5C09AD6BBCB07D2A"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "279B4C671B4E7F1A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Salt Bailiff"
+				entity: "minecraft:drowned"
+				id: "64485988805FFA76"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.05d
+			y: 2.0d
+		}
+		{
+			dependencies: ["78A209F6AC69F488"]
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "222CBC9FD9C06A01"
+			rewards: [
+				{
+					count: 32
+					id: "77E645F1084D9FB6"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "14603D1F902E503B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "48A6B7FA674942C5"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "724A8711CDCC495C"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "60DACB8F13C8CEDA"
+				structure: "#wf_guild:jungle_temple"
+				type: "structure"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["222CBC9FD9C06A01"]
+			icon: {
+				id: "minecraft:cauldron"
+			}
+			id: "2D1EDF4F5EA9A118"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4AACC64192850DC9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "23800C5B336DAF84"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "18DFB7A46B804718"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Bog Matron"
+				entity: "irons_spellbooks:apothecarist"
+				id: "6CB91F765C0712EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.2d
+			y: -2.0d
+		}
+		{
+			dependencies: ["222CBC9FD9C06A01"]
+			icon: {
+				id: "minecraft:vine"
+			}
+			id: "66C27B1BECA459C5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "11EE2AA40C64FE6B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4ACD0467FF69632C"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "3F5C89249D2AD248"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Verdant Oracle"
+				entity: "irons_spellbooks:apothecarist"
+				id: "0D1024C9388EA41D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.8d
+			y: -2.0d
+		}
+		{
+			dependencies: ["222CBC9FD9C06A01"]
+			icon: {
+				id: "minecraft:chiseled_sandstone"
+			}
+			id: "766C30E9803C1872"
+			optional: true
+			rewards: [
+				{
+					id: "63632C656580D9E7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3F45A44FB6D69537"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "72A6C2412CADC220"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Gravebound Colossus"
+				entity: "minecraft:zombie"
+				id: "4F323DD450B08A4C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.2d
+			y: 2.0d
+		}
+		{
+			dependencies: ["222CBC9FD9C06A01"]
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "7CD90CBD1FA9F1EC"
+			optional: true
+			rewards: [
+				{
+					id: "17768F9989DF70F5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "035E3A713FD43C2A"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "0666ABBA9167AFC4"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Dune Tyrant"
+				entity: "minecraft:husk"
+				id: "70B5559AB472E63D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.8d
+			y: 2.0d
+		}
+		{
+			dependencies: ["222CBC9FD9C06A01"]
+			icon: {
+				id: "minecraft:snowball"
+			}
+			id: "539C6FC910A21267"
+			rewards: [
+				{
+					count: 32
+					id: "61E3124338F135AE"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "271E7340BC449B9F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "619C015F0C70AEB3"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "75FC8EBB35BAD34A"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "49854CAF4260AD9F"
+				structure: "minecraft:igloo"
+				type: "structure"
+			}]
+			x: 18.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["539C6FC910A21267"]
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "0382CBF96B33FE75"
+			optional: true
+			rewards: [
+				{
+					id: "0CE24C23D99FDEB4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1FE8AC8476B2E59A"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "6891E361D3C29809"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Frostbound Jarl"
+				entity: "minecraft:stray"
+				id: "632B7B0EAB019105"
+				type: "kill"
+				value: 1L
+			}]
+			x: 17.95d
+			y: -2.0d
+		}
+		{
+			dependencies: ["539C6FC910A21267"]
+			icon: {
+				id: "minecraft:snow_block"
+			}
+			id: "7F132793956B6E47"
+			optional: true
+			rewards: [
+				{
+					id: "194E3548BE1C0C23"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "287D400D145EAAF9"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "25C67E1A9EDCB990"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Winter Heir"
+				entity: "irons_spellbooks:cryomancer"
+				id: "506D9726B541FE05"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.55d
+			y: -2.0d
+		}
+		{
+			dependencies: ["539C6FC910A21267"]
+			icon: {
+				id: "minecraft:spruce_door"
+			}
+			id: "37966E3C77D12C06"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2430BAA2BFC0063F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3FA75974BBEAECEC"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "4880EDB06CED2807"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Cabin-breaker"
+				entity: "naturalist:bear"
+				id: "02ECF50F43C74A5B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 17.95d
+			y: 2.0d
+		}
+		{
+			dependencies: ["539C6FC910A21267"]
+			icon: {
+				id: "minecraft:coal"
+			}
+			id: "0BD7831FF52F721D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1D3C2E05A09FD11C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1DC6BF3E1B7E1BBF"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "4BA72236317A096A"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Ashen Crone"
+				entity: "irons_spellbooks:apothecarist"
+				id: "51188C90BBF46B03"
+				type: "kill"
+				value: 1L
+			}]
+			x: 19.55d
+			y: 2.0d
+		}
+		{
+			dependencies: ["539C6FC910A21267"]
+			icon: {
+				id: "minecraft:suspicious_gravel"
+			}
+			id: "6BB6F25D245EEDC4"
+			rewards: [
+				{
+					count: 32
+					id: "25625989AA37A936"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+				{
+					id: "59AB722853F39CCE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "299838BBA65A5676"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "3C55448AEED71989"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "40AE0A0862CFFD16"
+				structure: "#wf_guild:dig_site"
+				type: "structure"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BB6F25D245EEDC4"]
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "4EB123C78B669DF7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2A729E1052E8B43D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2B7AC9D91D668840"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "658DDF800019B1E9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Relic Eater"
+				entity: "minecraft:zombie"
+				id: "709061C8DEF66A3C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 21.7d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6BB6F25D245EEDC4"]
+			icon: {
+				id: "minecraft:stonecutter"
+			}
+			id: "37BB3435EAC9F8C0"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "08DA628AF346DB47"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6339A1E9EF4FDEB1"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "19C1EE1CAB0C3A45"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Quarryman"
+				entity: "minecraft:zombie"
+				id: "2A1B32215EFE6641"
+				type: "kill"
+				value: 1L
+			}]
+			x: 23.3d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6BB6F25D245EEDC4"]
+			icon: {
+				id: "minecraft:string"
+			}
+			id: "2DFAE358EA170130"
+			optional: true
+			rewards: [
+				{
+					id: "7E29EC486B9BAFAC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "37197459819E8E92"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "719D4985F938D714"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Weaver Below"
+				entity: "minecraft:spider"
+				id: "61F1381460B59A87"
+				type: "kill"
+				value: 1L
+			}]
+			x: 21.7d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6BB6F25D245EEDC4"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "69E1AACFA44C012E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "51E1535D74CE3AFE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2F4F07BA570A49DF"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "449335C921D8A2D1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Gourdmother"
+				entity: "irons_spellbooks:apothecarist"
+				id: "7698430B8BFCB17D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 23.3d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6BB6F25D245EEDC4"]
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "5784CB3BCEB3BDA2"
+			rewards: [
+				{
+					count: 8
+					id: "0D4FC0C6F49EF629"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5DD917B42C74C9BB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "79D782A35B3E8006"
+					table_id: 2734354328083417327L
+					type: "random"
+				}
+				{
+					id: "53FF8B2181C40DBD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3F6507A7E8CE6F51"
+				structure: "irons_spellbooks:catacombs"
+				type: "structure"
+			}]
+			x: 26.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5784CB3BCEB3BDA2"]
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "2F82F31B6F15FF11"
+			optional: true
+			rewards: [
+				{
+					id: "58A5FD16D1E1DABB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4D61ADBBF0420AD4"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "4DBBE9AD9F018FF1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Keeper of the Ossuary"
+				entity: "irons_spellbooks:necromancer"
+				id: "031AAA4BA9B26361"
+				type: "kill"
+				value: 1L
+			}]
+			x: 25.45d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5784CB3BCEB3BDA2"]
+			icon: {
+				id: "minecraft:candle"
+			}
+			id: "3CDC1E2691F21392"
+			optional: true
+			rewards: [
+				{
+					id: "4F24509B71BDB658"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2EB7CA46B8C90B06"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "06B549D5D54B28E7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Unfrocked Bishop"
+				entity: "irons_spellbooks:necromancer"
+				id: "451FA5BC3E845083"
+				type: "kill"
+				value: 1L
+			}]
+			x: 27.05d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5784CB3BCEB3BDA2"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "5D3BDE9F073386B7"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5FD47287A1E5D80E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "51DE547AAB502587"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "34EDB59B587BDEF7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Archevoker Mordane"
+				entity: "irons_spellbooks:archevoker"
+				id: "337F6FB5504C344D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 25.45d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5784CB3BCEB3BDA2"]
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "1CDB70AB07F89A15"
+			optional: true
+			rewards: [
+				{
+					id: "0C180CC4C5E4EB85"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2E217DC04E3EB097"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "6F6B96D4323849A8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Ember-Mad Aldric"
+				entity: "irons_spellbooks:pyromancer"
+				id: "686D9386D93099E6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 27.05d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5784CB3BCEB3BDA2"]
+			icon: {
+				id: "minecraft:dark_oak_door"
+			}
+			id: "4EC38251EE5A37EF"
+			rewards: [
+				{
+					id: "7F4135C48F59F70A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5DF942D038A94518"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "53AA4DDCA9203589"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "43C488B4B7B7391C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "68155BFE4C7FA2A2"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EC38251EE5A37EF"]
+			icon: {
+				id: "minecraft:dark_oak_log"
+			}
+			id: "3FD276F42802C37D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "522FA0FA87BFD724"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "76A470E5900DFFBC"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "70FD482381CD4B23"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Last Headsman"
+				entity: "minecraft:vindicator"
+				id: "45CB4D391E43438B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 29.2d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EC38251EE5A37EF"]
+			icon: {
+				id: "minecraft:chiseled_bookshelf"
+			}
+			id: "356B5DC1022262B6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "3D2DA9EDA9BF8344"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "72F418900270EE4C"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "7FDD335A8CDE1EE9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Hexed Archivist"
+				entity: "minecraft:evoker"
+				id: "0A047A2798F12DCC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 30.8d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EC38251EE5A37EF"]
+			icon: {
+				id: "minecraft:prismarine"
+			}
+			id: "5FB0D3A2A7564012"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "649B0B23B116F3F2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "21EB9BE750D99432"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "41A2CC0298519842"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Abyssal Sentinel"
+				entity: "minecraft:elder_guardian"
+				id: "7D1C3EC08245E1C1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 29.2d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4EC38251EE5A37EF"]
+			icon: {
+				id: "minecraft:sculk_sensor"
+			}
+			id: "2C5B9EE0CED4506D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4628C6C83541922C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "33D32D7E2F4E447A"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "13064C79EC75CA62"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "The Whisper Beneath"
+				entity: "minecraft:stray"
+				id: "4A585E1953C01AE7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 30.8d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4EC38251EE5A37EF"]
+			icon: {
+				id: "minecraft:red_dye"
+			}
+			id: "06BDC1280BEE921A"
+			optional: true
+			rewards: [
+				{
+					id: "4596D25DED2CFB34"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "639CC0021A9E07F1"
+					table_id: 6402120993549960309L
+					type: "random"
+				}
+				{
+					id: "777454E5C183DE62"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				custom_name: "Red Marrow, Bandit Chief"
+				entity: "minecraft:pillager"
+				id: "5BECA8C004564936"
+				type: "kill"
+				value: 1L
+			}]
+			x: 32.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "sophisticatedstorage:storage_tier_upgrade",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "c:ingots/steel"
+    },
+    "S": {
+      "item": "sophisticatedstorage:gold_tank"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MSM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "wf_steel_storage:steel_tank"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "F": {
+   "item": "wf_steel:steel_frontlight"
+  }
+ },
+ "pattern": [
+  "FF",
+  "FF"
+ ],
+ "result": {
+  "count": 1,
+  "id": "wf_steel:steel_lamp"
+ }
+}

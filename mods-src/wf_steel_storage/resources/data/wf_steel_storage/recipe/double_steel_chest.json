@@ -1,0 +1,24 @@
+{
+  "type": "sophisticatedstorage:double_chest_tier_upgrade",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "M": {
+      "tag": "c:ingots/steel"
+    },
+    "S": {
+      "item": "sophisticatedstorage:gold_chest"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MSM",
+    "MBM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "wf_steel_storage:steel_chest"
+  }
+}

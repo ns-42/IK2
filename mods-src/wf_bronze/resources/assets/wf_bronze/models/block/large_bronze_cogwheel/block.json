@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/air",
+ "textures": {
+  "particle": "alloyed:block/bronze_casing"
+ }
+}

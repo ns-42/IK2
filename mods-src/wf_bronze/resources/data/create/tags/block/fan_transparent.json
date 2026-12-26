@@ -1,0 +1,7 @@
+{
+ "replace": false,
+ "values": [
+  "wf_bronze:bronze_grating",
+  "wf_bronze:bronze_grating_panel"
+ ]
+}

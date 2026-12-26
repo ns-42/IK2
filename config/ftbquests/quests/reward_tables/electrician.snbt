@@ -1,0 +1,129 @@
+{
+	icon: {
+		id: "createaddition:copper_spool"
+	}
+	id: "599D8FB79BAFF5B6"
+	loot_crate: {
+		color: 15903515
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Electrician's Kit"
+		string_id: "electrician"
+	}
+	loot_size: 2
+	order_index: 21
+	rewards: [
+		{
+			count: 8
+			id: "3F65D5F94A39889A"
+			item: {
+				count: 1
+				id: "createaddition:copper_wire"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "27DE2EA6544EFD19"
+			item: {
+				count: 1
+				id: "createaddition:copper_spool"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 4
+			id: "34B6BCC7FDD8B8D7"
+			item: {
+				count: 1
+				id: "createaddition:connector"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "601F337CCF118AFB"
+			item: {
+				count: 1
+				id: "createaddition:spool"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "4908F91FA63B070F"
+			item: {
+				count: 1
+				id: "createaddition:gold_wire"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "535647A1EEADACBD"
+			item: {
+				count: 1
+				id: "createaddition:electrum_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "40EE2A79AF099447"
+			item: {
+				count: 1
+				id: "createaddition:capacitor"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "2D4E2906DBA97BA2"
+			item: {
+				count: 1
+				id: "createaddition:biomass_pellet"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "4CD10067D423A5F1"
+			item: {
+				count: 1
+				id: "createdieselgenerators:engine_piston"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "65A65EC68B7EBE13"
+			item: {
+				count: 1
+				id: "createaddition:large_connector"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 6
+			id: "06EDCB7E423D7546"
+			item: {
+				count: 1
+				id: "createthrusters:andesite_cable"
+			}
+			weight: 1.5f
+		}
+		{ id: "24AEF604A3F699AF", item: { count: 1, id: "createaddition:redstone_relay" } }
+		{ id: "5B08E0B3281FAD72", item: { count: 1, id: "createdieselgenerators:canister" } }
+		{
+			id: "154F529A6248687E"
+			item: {
+				count: 1
+				id: "createsolar:solar_panel"
+			}
+			weight: 0.7f
+		}
+	]
+}

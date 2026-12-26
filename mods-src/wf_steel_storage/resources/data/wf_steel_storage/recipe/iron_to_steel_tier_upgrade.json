@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "tag": "c:ingots/steel"
+    },
+    "S": {
+      "item": "sophisticatedstorage:iron_to_gold_tier_upgrade"
+    }
+  },
+  "pattern": [
+    "MMM",
+    "MSM",
+    "MMM"
+  ],
+  "result": {
+    "count": 1,
+    "id": "wf_steel_storage:iron_to_steel_tier_upgrade"
+  }
+}

@@ -1,0 +1,201 @@
+{
+	icon: {
+		id: "minecraft:golden_apple"
+	}
+	id: "58D8E71FAD9DC475"
+	loot_crate: {
+		color: 6697881
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Veteran's Strongbox"
+		string_id: "guild_veteran"
+	}
+	loot_size: 2
+	order_index: 24
+	rewards: [
+		{
+			count: 16
+			id: "687C88A5BEC21A53"
+			item: {
+				count: 1
+				id: "minecraft:spectral_arrow"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "6DC7C88886609262"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "22B38685678A423A"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "01401312C47C0719"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "0703C50D36688659"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				count: 1
+				id: "tconstruct:small_blade"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "02D8242CBA0608C4"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				count: 1
+				id: "tconstruct:broad_blade"
+			}
+			weight: 1.5f
+		}
+		{ id: "4D317770B4501432", item: { components: { "minecraft:custom_data": { Material: "tconstruct:steel" } }, count: 1, id: "tconstruct:hammer_head" } }
+		{
+			id: "59A39326883FE856"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				count: 1
+				id: "tconstruct:tough_handle"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "1944264049E42BBA"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				count: 1
+				id: "tconstruct:bow_limb"
+			}
+			weight: 1.2f
+		}
+		{
+			id: "1F92B8127278BCBA"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:cobalt"
+					}
+				}
+				count: 1
+				id: "tconstruct:small_blade"
+			}
+			weight: 1.2f
+		}
+		{ id: "09423A6D0B63B834", item: { components: { "minecraft:custom_data": { Material: "tconstruct:cobalt" } }, count: 1, id: "tconstruct:broad_axe_head" } }
+		{
+			id: "6BA4FF67FC04862B"
+			item: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:cobalt"
+					}
+				}
+				count: 1
+				id: "tconstruct:tool_handle"
+			}
+			weight: 1.2f
+		}
+		{ id: "1772D0D6D0DDED57", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:sharpness": 4 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{
+			id: "16D97468D8AED542"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:smite": 5
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 0.8f
+		}
+		{ id: "6B9FE38C288DE0CE", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:power": 4 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "31171D98207A21B5", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:protection": 4 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "3B08066D9496BA68", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:unbreaking": 3 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{
+			id: "4D7A8A1E14B720C2"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:looting": 3
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "58EB1CBF969783FC"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:mending": 1
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 0.2f
+		}
+		{
+			count: 3
+			id: "0271B4316C8FAE3E"
+			item: {
+				count: 1
+				id: "tconstruct:manyullyn_nugget"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "389BE6AE03DC9F95"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			weight: 0.6f
+		}
+	]
+}

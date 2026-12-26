@@ -1,0 +1,26 @@
+[mobs]
+	#Alex's Mobs creatures that never drop a carcass, by mob name (for example "kangaroo").
+	disabledMobs = []
+	#Tamed creatures drop carcasses too, like Butchery's wolves and cats.
+	butcherTamedMobs = false
+	#A carcass kill removes the meat, hide and other parts the carcass yields later from the death drops
+	#(raw or cooked). Rare and special drops are kept.
+	#false: the creature keeps all its ordinary drops as well as dropping the carcass.
+	replaceMobDrops = true
+
+[carcasses]
+	#What qualifying carcass kills create. SPECIES_DEFAULT preserves the legacy table;
+	#PLACED_BLOCK makes every supported species prefer a block at its loaded resting place.
+	#Representation does not change hookability, blood amount, weight or trophy size. Takes effect on world load.
+	#Allowed Values: SPECIES_DEFAULT, PLACED_BLOCK
+	deathSpawnMode = "SPECIES_DEFAULT"
+	#Per-species exceptions, using actual Alex's Mobs entity registry IDs and ITEM or PLACED_BLOCK.
+	#Explicit entries override deathSpawnMode. The Cave Centipede ID is alexsmobs:centipede_head.
+	#Large-game placement preset: ["alexsmobs:moose=PLACED_BLOCK", "alexsmobs:bison=PLACED_BLOCK",
+	#"alexsmobs:rhinoceros=PLACED_BLOCK"]. Empty preserves legacy behavior. Takes effect on world load.
+	deathSpawnOverrides = []
+	#Additional species allowed to begin or resume bleeding while lying on the ground, by actual entity ID.
+	#This is independent of death placement. For full large-game convenience, list alexsmobs:moose,
+	#alexsmobs:bison and alexsmobs:rhinoceros here as well. Empty preserves hang-first progression.
+	#Takes effect on world load.
+	groundBleedingMobs = []

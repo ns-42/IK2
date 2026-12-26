@@ -1,0 +1,101 @@
+{
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/cr_merchant.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "1082CC17574634C3"
+	loot_size: 2
+	order_index: 8
+	rewards: [
+		{
+			count: 8
+			id: "0181491FF9335D33"
+			item: {
+				count: 1
+				id: "numismatics:spur"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "6411D2EC079DF025"
+			item: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "441FCD70AC700C12"
+			item: {
+				count: 1
+				id: "numismatics:sprocket"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "44CF70860FDA9D60"
+			item: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+		}
+		{
+			count: 8
+			id: "1A9E4418E4D6594C"
+			item: {
+				count: 1
+				id: "minecraft:paper"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "70AF755FFF6B4030"
+			item: {
+				count: 1
+				id: "create:cardboard"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "0E9E8C55C15FAA3A"
+			item: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "665D208AB55F8571"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{ id: "46B59274A37849D9", item: { count: 1, id: "supplementaries:sack" } }
+		{ id: "40FDAAD11FCB9C43", item: { count: 1, id: "minecraft:bundle" } }
+		{ id: "74E0BC6308D941E6", item: { count: 1, id: "sophisticatedbackpacks:backpack" } }
+		{
+			id: "75D9243D248264B1"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "55C8F69AD591B694"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			weight: 0.3f
+		}
+	]
+}

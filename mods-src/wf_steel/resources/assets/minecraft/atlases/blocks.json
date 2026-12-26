@@ -1,0 +1,43 @@
+{
+ "sources": [
+  {
+   "type": "minecraft:paletted_permutations",
+   "textures": [
+    "dndecor:block/bolts/industrial",
+    "dndecor:block/catwalks/industrial_catwalk",
+    "dndecor:block/catwalks/industrial_catwalk_connected",
+    "dndecor:block/catwalks/industrial_catwalk_bottom",
+    "dndecor:block/catwalks/industrial_catwalk_bottom_connected",
+    "dndecor:block/catwalks/industrial_catwalk_inner",
+    "dndecor:block/catwalks/industrial_catwalk_inner_connected",
+    "dndecor:block/catwalks/industrial_catwalk_side",
+    "dndecor:block/frontlight/industrial",
+    "dndecor:block/industrial_floor",
+    "dndecor:block/lamps/industrial",
+    "dndecor:block/lamps/industrial_lit",
+    "dndecor:block/large_chains/industrial",
+    "dndecor:block/sheet_metals/industrial",
+    "dndecor:block/sheet_metals/industrial_connected",
+    "dndecor:block/sheet_metals/industrial_top",
+    "dndecor:block/sheet_metals/industrial_top_connected",
+    "dndecor:block/text_plates/industrial",
+    "dndecor:block/industrial_cogwheel",
+    "dndecor:block/large_industrial_cogwheel",
+    "bits_n_bobs:block/industrial_grating",
+    "bits_n_bobs:block/industrial_grating_connected",
+    "bits_n_bobs:block/industrial_grating_panel_side",
+    "bits_n_bobs:block/industrial_truss",
+    "bits_n_bobs:block/industrial_iron_encased_cogwheel_side",
+    "bits_n_bobs:block/industrial_iron_encased_cogwheel_side_connected",
+    "create:block/palettes/industrial_iron_window",
+    "create:block/palettes/industrial_iron_window_connected",
+    "create:block/palettes/industrial_iron_window_end",
+    "create:block/palettes/industrial_iron_window_pane_top"
+   ],
+   "palette_key": "wf_steel:palette/iron",
+   "permutations": {
+    "steel": "wf_steel:palette/steel"
+   }
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+	id: "5F2CADA0A4D6038E"
+	loot_crate: {
+		color: 15251747
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		item_name: "Royal Cache"
+		string_id: "end_goal_crown"
+	}
+	loot_size: 4
+	order_index: 13
+	rewards: [
+		{
+			count: 6
+			id: "0F7DB2368DD91D19"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			weight: 3.0f
+		}
+		{ id: "03EC230B1AF9B27D", item: { count: 1, id: "numismatics:crown" } }
+		{
+			id: "4B2DE7FD43A710FF"
+			type: "xp_levels"
+			weight: 3.0f
+			xp_levels: 25
+		}
+		{
+			count: 64
+			id: "292F49299C1763B6"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 12
+			id: "59AEE4487A0CDAB3"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 32
+			id: "1E3B1F674F367DA0"
+			item: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "22976DF0C7379290"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "7FAE4ABDF25EEA9C"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "603E9BCBE837BA4F"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_socketing"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "44880D67B8D71E74"
+			item: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "75C109AC112A0227"
+			item: {
+				count: 1
+				id: "minecraft:end_rod"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "067BCB723BAA1503"
+			item: {
+				count: 1
+				id: "minecraft:crying_obsidian"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 32
+			id: "3480BC15F2E2FC76"
+			item: {
+				count: 1
+				id: "minecraft:gilded_blackstone"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "1AD15AB58B964927"
+			item: {
+				components: {
+					"minecraft:stored_enchantments": {
+						levels: {
+							"minecraft:mending": 1
+						}
+					}
+				}
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
+			weight: 2.0f
+		}
+		{ id: "06926D01DDD008F9", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:fortune": 3 } } }, count: 1, id: "minecraft:enchanted_book" } }
+	]
+}

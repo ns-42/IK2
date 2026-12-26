@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "wf_bronze:bronze_lamp"
+  }
+ ],
+ "result": {
+  "count": 4,
+  "id": "wf_bronze:bronze_frontlight"
+ }
+}

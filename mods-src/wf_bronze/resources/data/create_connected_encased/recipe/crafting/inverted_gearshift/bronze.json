@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "createcasing:bronze_gearshift"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_connected_encased:bronze_inverted_gearshift"
+  }
+}

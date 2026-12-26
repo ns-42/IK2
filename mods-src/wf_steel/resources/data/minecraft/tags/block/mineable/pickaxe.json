@@ -1,0 +1,31 @@
+{
+ "replace": false,
+ "values": [
+  "wf_steel:large_steel_chain",
+  "wf_steel:large_steel_cogwheel",
+  "wf_steel:steel_boiler",
+  "wf_steel:steel_catwalk_encased_glass_pipe",
+  "wf_steel:steel_catwalk_encased_pipe",
+  "wf_steel:steel_catwalk_encased_shaft",
+  "wf_steel:steel_cogwheel",
+  "wf_steel:steel_cross_bolt",
+  "wf_steel:steel_dash_bolt",
+  "wf_steel:steel_dot_bolt",
+  "wf_steel:steel_encased_flanged_cogwheel",
+  "wf_steel:steel_encased_large_flanged_cogwheel",
+  "wf_steel:steel_encased_piston_extension_pole",
+  "wf_steel:steel_flat_bolt",
+  "wf_steel:steel_floor",
+  "wf_steel:steel_frontlight",
+  "wf_steel:steel_grating",
+  "wf_steel:steel_grating_panel",
+  "wf_steel:steel_lamp",
+  "wf_steel:steel_siding",
+  "wf_steel:steel_support_encased_pipe",
+  "wf_steel:steel_support_encased_shaft",
+  "wf_steel:steel_truss",
+  "wf_steel:steel_truss_pipe",
+  "wf_steel:steel_truss_shaft",
+  "wf_steel:steel_walkway"
+ ]
+}

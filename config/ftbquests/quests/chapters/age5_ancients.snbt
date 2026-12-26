@@ -1,0 +1,364 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age5_ancients"
+	group: "02E2774168634D0C"
+	icon: {
+		id: "minecraft:netherite_ingot"
+	}
+	id: "435612DC322B6146"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "443752FA5B0A2943"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.035d
+			x: 0.0d
+			y: -1.1936d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "48BA010FAB2B439D"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.16d
+			x: 1.14d
+			y: -2.28d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "292AE7A22FDD47A5"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 59.9995d
+			width: 1.16d
+			x: 2.85d
+			y: -1.2927d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "71712B1DB141BD48"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.16d
+			x: 4.56d
+			y: -0.3055d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "73E3610B19DB4FA3"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: -135.0d
+			width: 0.85d
+			x: 4.9878d
+			y: -3.2977d
+		}
+		{
+			click_action: "none:"
+			height: 4.0833d
+			id: "583790DD3AA9674D"
+			image: "wf_core:textures/quests/look/ancients_gate.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.0833d
+			x: 9.0d
+			y: -2.5855d
+		}
+		{
+			click_action: "none:"
+			height: 2.1d
+			id: "2D64AB64BDDAB542"
+			image: "wf_core:textures/quests/look/ancients_banner.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.5d
+			x: 3.625d
+			y: -5.8583d
+		}
+		{
+			click_action: "none:"
+			height: 0.75d
+			id: "6A0EB0B560CDB5A4"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 7.7d
+			x: 4.425d
+			y: -5.8583d
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "7684D57C4E5CE301"
+			linked_quest: "51B3C89EE3D5455C"
+			shape: "wf_ancients"
+			size: 1.5d
+			x: 0.0d
+			y: -2.28d
+		}
+		{
+			id: "7B2CCDFF6B118000"
+			linked_quest: "704DF4866981B201"
+			shape: "wf_ancients"
+			size: 1.5d
+			x: 2.28d
+			y: -2.28d
+		}
+		{
+			id: "628F7207001387D7"
+			linked_quest: "696C2B1C7A0FD0DF"
+			shape: "wf_ancients"
+			size: 1.5d
+			x: 3.42d
+			y: -0.3055d
+		}
+		{
+			id: "3BCD442550FBF17B"
+			linked_quest: "58DE9D33E1203483"
+			shape: "wf_ancients"
+			size: 1.5d
+			x: 5.7d
+			y: -0.3055d
+		}
+		{
+			id: "31FA208F163CC534"
+			linked_quest: "2F1C411A8C7D7191"
+			shape: "wf_ancients"
+			size: 1.5d
+			x: 5.7d
+			y: -2.5855d
+		}
+		{
+			id: "50DA73615B1FC0D3"
+			linked_quest: "3BDF7A4A7458BA35"
+			shape: "square"
+			x: 5.7d
+			y: 1.4945d
+		}
+		{
+			id: "6F8CD4BC46AAE300"
+			linked_quest: "178C588E7CC49FF9"
+			shape: "circle"
+			x: 4.4272d
+			y: -3.8583d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["74E8A16D25AA35DD"]
+			icon: {
+				id: "wf_knights:netherite_plate_cuirass"
+			}
+			id: "60A24EAEAAC424ED"
+			rewards: [
+				{
+					count: 4
+					id: "22D12120500B018A"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4C5E6A818177124C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "wf_ancients"
+			size: 1.75d
+			tasks: [{
+				id: "063A3B5742D7C772"
+				item: { count: 1, id: "wf_knights:netherite_plate_cuirass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F1C411A8C7D7191"]
+			icon: {
+				id: "mysticalagriculture:supremium_ingot"
+			}
+			id: "6AF4BB889A53F53A"
+			rewards: [
+				{
+					count: 2
+					id: "35D57210913AA96B"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "53BF141A3C363AE0"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					id: "09FB0014896C75FF"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "2C2A44604088C6F9"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_crown"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "wf_ancients"
+			size: 2.25d
+			tasks: [
+				{
+					id: "6906EE73A9B34E02"
+					item: { count: 1, id: "wf_knights:supremium_barbute" }
+					type: "item"
+				}
+				{
+					id: "68DF912566BBFB07"
+					item: { count: 1, id: "wf_knights:supremium_plate_cuirass" }
+					type: "item"
+				}
+				{
+					id: "7315669A0A59FC76"
+					item: { count: 1, id: "wf_knights:supremium_plate_spaulders" }
+					type: "item"
+				}
+				{
+					id: "35CC041B42D00108"
+					item: { count: 1, id: "wf_knights:supremium_gauntlet" }
+					type: "item"
+				}
+				{
+					id: "751219BC16286ED0"
+					item: { count: 1, id: "wf_knights:supremium_plate_cuisses" }
+					type: "item"
+				}
+				{
+					id: "5F61F5376B18CDA9"
+					item: { count: 1, id: "wf_knights:supremium_sabatons" }
+					type: "item"
+				}
+				{
+					id: "7312E2854BB0C66A"
+					item: { components: { "minecraft:custom_data": { Material: "mysticalagradditions:supremium" } }, count: 1, id: "tconstruct:pick_head" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.5855d
+		}
+		{
+			dependencies: [
+				"6AF4BB889A53F53A"
+				"3809EF8942AC7C6D"
+				"1F34FC87DB47C7DE"
+				"21F3A66E0966A24C"
+				"247C89EA84779153"
+				"6CAD036B527A4877"
+				"185009A7181A2A1E"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_road_dragon_head.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0AB70B5BA44D9EEF"
+			rewards: [
+				{
+					count: 2
+					id: "0FE9588C8878674C"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "3422C1FE50942C10"
+					item: {
+						count: 1
+						id: "minecraft:beacon"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "23E31774BD67D889"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2E4F642D6174DF8F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3DE935C60E808E34"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "4C1958FD14F65E97"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_crown"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "wf_ancients"
+			size: 2.0d
+			tasks: [{
+				id: "1338384F9ECE0C77"
+				stage: "wf_rank_s"
+				type: "gamestage"
+			}]
+			x: 9.0d
+			y: 0.8945d
+		}
+	]
+}

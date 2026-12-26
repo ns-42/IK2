@@ -1,0 +1,122 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel",
+    "uvlock": true,
+    "x": 180
+   },
+   "when": {
+    "facing": "down"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel_side",
+    "x": 180
+   },
+   "when": {
+    "facing": "down"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel",
+    "uvlock": true
+   },
+   "when": {
+    "facing": "up"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel_side"
+   },
+   "when": {
+    "facing": "up"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel",
+    "uvlock": true,
+    "x": 90
+   },
+   "when": {
+    "facing": "north"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel_side",
+    "x": 90
+   },
+   "when": {
+    "facing": "north"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel",
+    "uvlock": true,
+    "x": 90,
+    "y": 180
+   },
+   "when": {
+    "facing": "south"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel_side",
+    "x": 90,
+    "y": 180
+   },
+   "when": {
+    "facing": "south"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel",
+    "uvlock": true,
+    "x": 90,
+    "y": 270
+   },
+   "when": {
+    "facing": "west"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel_side",
+    "x": 90,
+    "y": 270
+   },
+   "when": {
+    "facing": "west"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel",
+    "uvlock": true,
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "east"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_steel:block/steel_grating/panel_side",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "east"
+   }
+  }
+ ]
+}

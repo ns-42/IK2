@@ -1,0 +1,1974 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "seas"
+	group: "53A79C6317ADAF67"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_seas.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "4594637BCC64C886"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "654058F7D92A51E5"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.3889d
+			x: 11.0d
+			y: -9.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "3822596B218D9477"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.0556d
+			x: 11.0d
+			y: -9.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "410842EF196F6C42"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.5741d
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "6CB52FCA95583E65"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.2407d
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "61D64519311270B1"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.1296d
+			x: 5.2d
+			y: 3.65d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "633DC308B28CED1C"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.7963d
+			x: 5.2d
+			y: 3.65d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "226BFA579B27B518"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.8333d
+			x: 2.8d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4183563339E3F66E"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.5d
+			x: 2.8d
+			y: -4.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "735545858933DBDA"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.5d
+			x: 9.3d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "25D99EB065A9D969"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.1667d
+			x: 9.3d
+			y: 4.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "793AD73C98E7DD05"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0185d
+			x: 23.2d
+			y: -3.3d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "749F440E2298D0F9"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.6852d
+			x: 23.2d
+			y: -3.3d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "62DE9C858B41C41D"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.4259d
+			x: 16.75d
+			y: 4.8d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "1A66A0DB19AD3987"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.0926d
+			x: 16.75d
+			y: 4.8d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3884C6BA957EC5E8"
+				"299C5AE89E532A73"
+			]
+			icon: {
+				id: "create:copper_backtank"
+			}
+			id: "10559EE1CB0A2684"
+			rewards: [
+				{
+					count: 12
+					id: "5ED65231D9640C32"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "51E0645D66C727AA"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "52768EEE8244DA68"
+					item: { count: 1, id: "create:copper_backtank" }
+					type: "item"
+				}
+				{
+					id: "53C45C327CB4A955"
+					item: { count: 1, id: "create:copper_diving_helmet" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10559EE1CB0A2684"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:copper_diving_boots"
+			}
+			id: "17DAC0722BA9C82B"
+			rewards: [
+				{
+					id: "77FCEF9E7759483A"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "759EF32C0B36C1C5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "26AA9B9FE7FF3C24"
+				item: { count: 1, id: "create:copper_diving_boots" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["026EB0EF5B6C082C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:netherite_diving_helmet"
+			}
+			id: "1029D1FF38ADAF50"
+			optional: true
+			rewards: [
+				{
+					id: "687EF6E15A032809"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "469CAAC88F6EC717"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "50D222FD7357A59E"
+				item: { count: 1, id: "create:netherite_diving_helmet" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17DAC0722BA9C82B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:diving_chestplate"
+			}
+			id: "1A383CA326A5A5A9"
+			rewards: [
+				{
+					id: "7F0B5F6934176D36"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "19DA9C8BEF8CDBA9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "15EF20A573719624"
+				item: { count: 1, id: "create_submarine:diving_chestplate" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["10559EE1CB0A2684"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:pressure_goggles"
+			}
+			id: "493F3D864B8B4A80"
+			optional: true
+			rewards: [
+				{
+					id: "38BEEEDA21D65F29"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "537D61F5ACBD2BF9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3156456D55BA2D1A"
+				item: { count: 1, id: "create_submarine:pressure_goggles" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"10559EE1CB0A2684"
+				"0CFA32E0BBB8606F"
+			]
+			icon: {
+				id: "create_submarine:ballast_tank"
+			}
+			id: "168AE7EADEC5B32E"
+			rewards: [{
+				id: "59A7D1B5B3F493E6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2F044D387863BD46"
+				item: { count: 1, id: "create_submarine:ballast_tank" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["168AE7EADEC5B32E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:submarine_propeller"
+			}
+			id: "78B035DAF415D9A7"
+			rewards: [
+				{
+					id: "1061119E4D54AE7B"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "4A62D0B6B99B4F50"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6C38F497D3162ECB"
+				item: { count: 1, id: "create_submarine:submarine_propeller" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: -2.5d
+		}
+		{
+			dependencies: ["168AE7EADEC5B32E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:ballast_vent"
+			}
+			id: "157AAB07E88D98CF"
+			rewards: [
+				{
+					id: "4D13564D2C5261D3"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "3E83F950528EF802"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "676D2365356B85B1"
+				item: { count: 1, id: "create_submarine:ballast_vent" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["168AE7EADEC5B32E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:copper_pressurizer"
+			}
+			id: "4EBD9354C7CA10D1"
+			rewards: [
+				{
+					id: "561F156D748D65F5"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "4A54BDCDED0148C8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "15638C5BFFBB81CF"
+				item: { count: 1, id: "create_submarine:copper_pressurizer" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2154C6BC84CE8429"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:floater"
+			}
+			id: "44CAE7170FE79AB8"
+			optional: true
+			rewards: [
+				{
+					id: "2E3BA1EE852ACDF3"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "17829208B504D322"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2876B5978F88760B"
+				item: { count: 1, id: "create_submarine:floater" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["583ECBEACD7A8004"]
+			hide_dependency_lines: false
+			icon: {
+				id: "sablefloaters:wooden_floater"
+			}
+			id: "2154C6BC84CE8429"
+			optional: true
+			rewards: [
+				{
+					id: "3B3F5A328611E249"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "5049E2EF2ADAA36B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "71D6F169A5925ABF"
+				item: { count: 1, id: "sablefloaters:wooden_floater" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7F86868FE15A6F14"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:oxygene_diffuser"
+			}
+			id: "1ABD1A7AAF26C175"
+			rewards: [
+				{
+					id: "413AB656BCB86ED2"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "1A8A3D64F3A3E03D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "670D407CFE2FC713"
+				item: { count: 1, id: "create_submarine:oxygene_diffuser" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -4.5d
+		}
+		{
+			dependencies: ["168AE7EADEC5B32E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:electrolyzer"
+			}
+			id: "7F86868FE15A6F14"
+			rewards: [
+				{
+					id: "2CD9C81FB8B1D8AF"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "7C1AA2E5F24D5853"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "56259BACB22AD3DA"
+				item: { count: 1, id: "create_submarine:electrolyzer" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1ABD1A7AAF26C175"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:decompression_chamber"
+			}
+			id: "41587AB2DD335486"
+			optional: true
+			rewards: [
+				{
+					id: "43EC241464821C50"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "3790C402232C3B02"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "31CFF8E9C5F656D1"
+				item: { count: 1, id: "create_submarine:decompression_chamber" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"168AE7EADEC5B32E"
+				"2DCB87B07FFABDB8"
+			]
+			icon: {
+				id: "create_submarine:sonar"
+			}
+			id: "1BA82B0CBEB0A0AE"
+			rewards: [
+				{
+					count: 16
+					id: "28D19C57F9A85FCC"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "0407DD06537873EF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6276877CC1889FB3"
+				item: { count: 1, id: "create_submarine:sonar" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BA82B0CBEB0A0AE"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:barometer"
+			}
+			id: "69D6D16E703636CE"
+			rewards: [
+				{
+					id: "03103264BA3C37D4"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "3321038149901EBC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1C55005980116774"
+				item: { count: 1, id: "create_submarine:barometer" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["157AAB07E88D98CF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:pump_controller"
+			}
+			id: "6AB8439CF45E90AF"
+			rewards: [
+				{
+					id: "255E00B82E293DC1"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "70D7D3CAFD20510A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "120534F0042C7F4D"
+				item: { count: 1, id: "create_submarine:pump_controller" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"69D6D16E703636CE"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:industrial_alarm"
+			}
+			id: "1117359943366FDE"
+			optional: true
+			rewards: [
+				{
+					id: "49FDDF893732D528"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "6260C2003D387ECF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "19F4944FAB2CD293"
+				item: { count: 1, id: "create_submarine:industrial_alarm" }
+				type: "item"
+			}]
+			x: 7.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1BA82B0CBEB0A0AE"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:underwater_mine"
+			}
+			id: "570B46F4020ED988"
+			optional: true
+			rewards: [
+				{
+					id: "66E76B303B6FAB4F"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "31A98F33B2A3D5D3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "112835945A7550B5"
+				item: { count: 1, id: "create_submarine:underwater_mine" }
+				type: "item"
+			}]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1BA82B0CBEB0A0AE"]
+			icon: {
+				id: "hybrid_aquatic:raw_fish_meat"
+			}
+			id: "43609F5BA8331E7C"
+			rewards: [
+				{
+					id: "4B138788A77DC8EB"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "075B6802BC172C55"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2494A07A250A8260"
+				item: { count: 1, id: "hybrid_aquatic:raw_fish_meat" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F5F47C53817656F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "naturalist:anglerfish"
+			}
+			id: "2D67F7B43BCDA8CC"
+			rewards: [
+				{
+					id: "20D5F74F22868334"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "1A054E4279C06CA9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6CF103C854E08FAF"
+				item: { count: 1, id: "naturalist:anglerfish" }
+				type: "item"
+			}]
+			x: 20.75d
+			y: -1.6d
+		}
+		{
+			dependencies: ["50375793D805A464"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:coelacanth"
+			}
+			id: "5F5F47C53817656F"
+			rewards: [
+				{
+					id: "08D0C4C55B3C5EE3"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "504EAC65BEB0F363"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "53B1E5E782E4E273"
+				item: { count: 1, id: "hybrid_aquatic:coelacanth" }
+				type: "item"
+			}]
+			x: 18.75d
+			y: -1.6d
+		}
+		{
+			dependencies: ["2FD6AD349FD33C8F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:oarfish"
+			}
+			id: "50375793D805A464"
+			rewards: [
+				{
+					id: "15E264D3B856A379"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "0F22A4077509E5EB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2A3FC2AED5F71FDE"
+				item: { count: 1, id: "hybrid_aquatic:oarfish" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: -1.6d
+		}
+		{
+			dependencies: ["4AEC255575303C08"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:moray_eel"
+			}
+			id: "169A8D787019385F"
+			rewards: [
+				{
+					id: "6CB27CD50A59F934"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "4E2D34B34FB21AB3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5A50A747821C7E28"
+				item: { count: 1, id: "hybrid_aquatic:moray_eel" }
+				type: "item"
+			}]
+			x: 18.75d
+			y: -3.2d
+		}
+		{
+			dependencies: ["098ABE8F2445ECED"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:lionfish"
+			}
+			id: "4AEC255575303C08"
+			rewards: [
+				{
+					id: "56DC748A1724FCA0"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2D0A4AF359685CD4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3AA05A8E7DB6BE1A"
+				item: { count: 1, id: "hybrid_aquatic:lionfish" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: -3.2d
+		}
+		{
+			dependencies: ["43609F5BA8331E7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:flying_fish"
+			}
+			id: "098ABE8F2445ECED"
+			rewards: [
+				{
+					id: "0D6B092ADBC26519"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "3528EEA28C907CBE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "792311D411E32415"
+				item: { count: 1, id: "hybrid_aquatic:flying_fish" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: -3.2d
+		}
+		{
+			dependencies: ["43609F5BA8331E7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:shark_tooth"
+			}
+			id: "2FD6AD349FD33C8F"
+			rewards: [
+				{
+					id: "6DC5556755AEBEFD"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "3DEE14CB62AFC079"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "777DC7ABC3BFF088"
+				item: { count: 1, id: "hybrid_aquatic:shark_tooth" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: -1.6d
+		}
+		{
+			dependencies: ["43609F5BA8331E7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:lobster_claw"
+			}
+			id: "42EE8C139312A246"
+			rewards: [
+				{
+					id: "772768BABBED21B5"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2D4C5BC1CE6A6F61"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0AF5F0666030946B"
+				item: { count: 1, id: "hybrid_aquatic:lobster_claw" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 1.7d
+		}
+		{
+			dependencies: ["43609F5BA8331E7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:starfish"
+			}
+			id: "5AB0AFA6010DCC5B"
+			rewards: [
+				{
+					id: "7FE600D9B7272CFA"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "7D405EDF6D48B482"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "113B197AC228A8D9"
+				item: { count: 1, id: "hybrid_aquatic:starfish" }
+				type: "item"
+			}]
+			x: 14.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5AB0AFA6010DCC5B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:pearl"
+			}
+			id: "44516552C66DAB8E"
+			rewards: [
+				{
+					id: "63DC62BC011B15A0"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "257705D6F27CFE06"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6A4D0C14699762E6"
+				item: { count: 1, id: "hybrid_aquatic:pearl" }
+				type: "item"
+			}]
+			x: 16.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["44516552C66DAB8E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:black_pearl"
+			}
+			id: "65BACFB27D2776CE"
+			rewards: [
+				{
+					id: "4001F010ADC00575"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "0EA8DAAB7F75CCD1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2CD817EA2786D45E"
+				item: { count: 1, id: "hybrid_aquatic:black_pearl" }
+				type: "item"
+			}]
+			x: 18.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["583ECBEACD7A8004"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:buoy"
+			}
+			id: "52ECADFD0961E1B9"
+			rewards: [
+				{
+					id: "7E43797718EF73CB"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2E7CF43F335BDEA1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "48FB67A508C78455"
+				item: { count: 1, id: "hybrid_aquatic:buoy" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0CFA32E0BBB8606F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_high_seas:white_sail"
+			}
+			id: "583ECBEACD7A8004"
+			rewards: [
+				{
+					id: "2BE88721CA91E379"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "1C23EA9003DDD5A4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "778DE86314EFDACD"
+				item: { count: 1, id: "create_high_seas:white_sail" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["583ECBEACD7A8004"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_high_seas:rudder"
+			}
+			id: "2157253BA00A620E"
+			rewards: [
+				{
+					id: "594018435FD6C195"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2E9090366CD1C5FA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5F058ECD5F3608E8"
+				item: { count: 1, id: "create_high_seas:rudder" }
+				type: "item"
+			}]
+			x: 13.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["583ECBEACD7A8004"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_high_seas:anchor"
+			}
+			id: "55611C16A10C49D8"
+			optional: true
+			rewards: [
+				{
+					id: "31704A2F9EAF8CEE"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2958AC3F2FA17AF9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "43D1B191A11CA70C"
+				item: { count: 1, id: "create_high_seas:anchor" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2157253BA00A620E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_high_seas:boat_engine"
+			}
+			id: "655DA2251A448B0F"
+			rewards: [
+				{
+					id: "6327705024DB3DA7"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "0364F8FC4E240FDB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0D2D3112F390ACFF"
+				item: { count: 1, id: "create_high_seas:boat_engine" }
+				type: "item"
+			}]
+			x: 15.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["10559EE1CB0A2684"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_high_seas:seaglide"
+			}
+			id: "5C6C1F4D2BDAA38F"
+			rewards: [
+				{
+					id: "1E7F731CD9BBE37B"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "12DF500555CBEFF2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "407020D28272DB79"
+				item: { count: 1, id: "create_high_seas:seaglide" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["583ECBEACD7A8004"]
+			hide_dependency_lines: false
+			icon: {
+				id: "ballastmod:ballast_stones"
+			}
+			id: "70C71F6416E5A4C3"
+			optional: true
+			rewards: [
+				{
+					id: "7791761212D8206F"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "493D2A073509BC50"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				count: 8L
+				id: "3095EFC4F9FD5124"
+				item: { count: 1, id: "ballastmod:ballast_stones" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.2d
+		}
+		{
+			dependencies: ["55CD333DD05094D3"]
+			icon: {
+				id: "hybrid_aquatic:ominous_hook"
+			}
+			id: "217907F58354CF33"
+			rewards: [
+				{
+					count: 6
+					id: "2D36076F85CF8D16"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "569DA94999B05F87"
+					item: {
+						count: 1
+						id: "minecraft:nautilus_shell"
+					}
+					type: "item"
+				}
+				{
+					id: "4D098551CF093C9F"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6AD1DF1086A5672A"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "25D25817B060C793"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_industrial"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "hybrid_aquatic:kill_karkinos"
+				criterion: ""
+				id: "418D339DD2DABF4E"
+				type: "advancement"
+			}]
+			x: 19.75d
+			y: 1.7d
+		}
+		{
+			dependencies: ["1A383CA326A5A5A9"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create_submarine:diving_leggings"
+			}
+			id: "5F0403A0AC45386E"
+			rewards: [
+				{
+					id: "06F90DD306341BDD"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "40EA34722FFCA07A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3CEEA13B9B9DE0FA"
+				item: { count: 1, id: "create_submarine:diving_leggings" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["17DAC0722BA9C82B"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createfisheryindustry:copper_diving_leggings"
+			}
+			id: "14AFC0821900B141"
+			rewards: [
+				{
+					id: "59D1A42210CDF647"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "5CDA762DD15E9CD3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "43BCDCED35A07861"
+				item: { count: 1, id: "createfisheryindustry:copper_diving_leggings" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.25d
+		}
+		{
+			dependencies: [
+				"10559EE1CB0A2684"
+				"74E8A16D25AA35DD"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:netherite_backtank"
+			}
+			id: "026EB0EF5B6C082C"
+			optional: true
+			rewards: [
+				{
+					id: "592B3D9FEAE6EAD9"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2FEE0D233CB8A608"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "59739CE27ED11305"
+				item: { count: 1, id: "create:netherite_backtank" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1029D1FF38ADAF50"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createfisheryindustry:netherite_diving_leggings"
+			}
+			id: "370050BC0FA5F64A"
+			optional: true
+			rewards: [
+				{
+					id: "60DF7A379CA926E2"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "12A95CA10BB77AAF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5B9D7F7556C69904"
+				item: { count: 1, id: "createfisheryindustry:netherite_diving_leggings" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["370050BC0FA5F64A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "create:netherite_diving_boots"
+			}
+			id: "462EAC4BA9F6BBDD"
+			optional: true
+			rewards: [
+				{
+					id: "5FFEC97A31A195B6"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "12BBDDE009BAFB60"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "319B73B00DCBB402"
+				item: { count: 1, id: "create:netherite_diving_boots" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42EE8C139312A246"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:coconut_crab_claw"
+			}
+			id: "55CD333DD05094D3"
+			rewards: [
+				{
+					id: "13EA9A2585060C56"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "2F6EDE26A24F3AB4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5DAB4533CEF2A8FB"
+					item: { count: 1, id: "hybrid_aquatic:coconut_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "7A7077BE2FFABF3E"
+					item: { count: 1, id: "hybrid_aquatic:ghost_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "26E472430F6E1DBB"
+					item: { count: 1, id: "hybrid_aquatic:dungeness_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "3F623F9B7B875188"
+					item: { count: 1, id: "hybrid_aquatic:lightfoot_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "16E37AC8A7735387"
+					item: { count: 1, id: "hybrid_aquatic:fiddler_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "1B69D558C15ED648"
+					item: { count: 1, id: "hybrid_aquatic:flower_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "3747242DF001E6FF"
+					item: { count: 1, id: "hybrid_aquatic:vampire_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "065EAAB5A4630C7C"
+					item: { count: 1, id: "hybrid_aquatic:spider_crab_claw" }
+					type: "item"
+				}
+				{
+					id: "0F0595B93EEAE3D9"
+					item: { count: 1, id: "hybrid_aquatic:yeti_crab_claw" }
+					type: "item"
+				}
+			]
+			x: 16.9d
+			y: 1.7d
+		}
+		{
+			dependencies: ["43609F5BA8331E7C"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:golden_dorado"
+			}
+			id: "7321DA678E43E191"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7B15046CE302CF3D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "52B3516E03FA5DB2"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "5CA1CD9B83D92A2C"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "05B7F9F6EA69F5B0"
+					item: { count: 1, id: "hybrid_aquatic:carp" }
+					type: "item"
+				}
+				{
+					id: "24D76E03849A4BEB"
+					item: { count: 1, id: "hybrid_aquatic:trout" }
+					type: "item"
+				}
+				{
+					id: "3168CAE1ECAAA33A"
+					item: { count: 1, id: "hybrid_aquatic:sunfish" }
+					type: "item"
+				}
+				{
+					id: "09B1D25CE8A582E2"
+					item: { count: 1, id: "hybrid_aquatic:goldfish" }
+					type: "item"
+				}
+				{
+					id: "7AC80A7145DB373D"
+					item: { count: 1, id: "hybrid_aquatic:pleco" }
+					type: "item"
+				}
+				{
+					id: "04FF8F95A0B0F389"
+					item: { count: 1, id: "naturalist:piranha" }
+					type: "item"
+				}
+				{
+					id: "239915C9716B04A1"
+					item: { count: 1, id: "hybrid_aquatic:tiger_barb" }
+					type: "item"
+				}
+				{
+					id: "72AE7704B6618AB2"
+					item: { count: 1, id: "hybrid_aquatic:cichlid" }
+					type: "item"
+				}
+				{
+					id: "5DC6248E6BCD0DD4"
+					item: { count: 1, id: "hybrid_aquatic:discus" }
+					type: "item"
+				}
+				{
+					id: "21B044E5B2B4ED8D"
+					item: { count: 1, id: "hybrid_aquatic:gourami" }
+					type: "item"
+				}
+				{
+					id: "5A2686978084B73C"
+					item: { count: 1, id: "hybrid_aquatic:betta" }
+					type: "item"
+				}
+				{
+					id: "3B56D05B2F7081C2"
+					item: { count: 1, id: "hybrid_aquatic:danio" }
+					type: "item"
+				}
+				{
+					id: "6DC01B238132F665"
+					item: { count: 1, id: "hybrid_aquatic:tetra" }
+					type: "item"
+				}
+				{
+					id: "4E462A593A4FB4F4"
+					item: { count: 1, id: "hybrid_aquatic:african_butterflyfish" }
+					type: "item"
+				}
+				{
+					id: "2CDF37C7247B59E7"
+					item: { count: 1, id: "hybrid_aquatic:golden_dorado" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["169A8D787019385F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:clownfish"
+			}
+			id: "5BFD8BDE072D0149"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4B26360EF56F225E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0DEA313C33E2D641"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "1E235CBC08E866CF"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "57B393F3662A76CA"
+					item: { count: 1, id: "hybrid_aquatic:clownfish" }
+					type: "item"
+				}
+				{
+					id: "2FC2A7C0B21F60F7"
+					item: { count: 1, id: "hybrid_aquatic:surgeonfish" }
+					type: "item"
+				}
+				{
+					id: "075BB34483288FAC"
+					item: { count: 1, id: "hybrid_aquatic:damselfish" }
+					type: "item"
+				}
+				{
+					id: "4909DE528F95CC9F"
+					item: { count: 1, id: "hybrid_aquatic:boxfish" }
+					type: "item"
+				}
+				{
+					id: "13175E933DDFA957"
+					item: { count: 1, id: "hybrid_aquatic:blowfish" }
+					type: "item"
+				}
+				{
+					id: "62DFEA9DABB5DF5D"
+					item: { count: 1, id: "hybrid_aquatic:seahorse" }
+					type: "item"
+				}
+				{
+					id: "3ABEE2A2C8EBD168"
+					item: { count: 1, id: "hybrid_aquatic:flying_fish" }
+					type: "item"
+				}
+				{
+					id: "38A9916BCCB41032"
+					item: { count: 1, id: "hybrid_aquatic:flashlight_fish" }
+					type: "item"
+				}
+				{
+					id: "171C3B9F2E20BAE5"
+					item: { count: 1, id: "hybrid_aquatic:squirrelfish" }
+					type: "item"
+				}
+				{
+					id: "4B2EF764EA3B5722"
+					item: { count: 1, id: "hybrid_aquatic:pearlfish" }
+					type: "item"
+				}
+				{
+					id: "20BD1D7C584F75F6"
+					item: { count: 1, id: "hybrid_aquatic:lionfish" }
+					type: "item"
+				}
+				{
+					id: "21FB58AB8A53EBB8"
+					item: { count: 1, id: "starcatcher:stonefish" }
+					type: "item"
+				}
+				{
+					id: "2FD4D6B0D54FF50D"
+					item: { count: 1, id: "hybrid_aquatic:moray_eel" }
+					type: "item"
+				}
+				{
+					id: "6FB369435C813295"
+					item: { count: 1, id: "hybrid_aquatic:triggerfish" }
+					type: "item"
+				}
+				{
+					id: "49DA722C7F0BD06D"
+					item: { count: 1, id: "hybrid_aquatic:trevally" }
+					type: "item"
+				}
+				{
+					id: "6938048ADAC1EBC9"
+					item: { count: 1, id: "hybrid_aquatic:parrotfish" }
+					type: "item"
+				}
+				{
+					id: "5ACEA9B6676CA32C"
+					item: { count: 1, id: "hybrid_aquatic:sheepshead_wrasse" }
+					type: "item"
+				}
+				{
+					id: "52F098E24DE330DF"
+					item: { count: 1, id: "hybrid_aquatic:stingray" }
+					type: "item"
+				}
+				{
+					id: "1EFF674FBD8B0D5B"
+					item: { count: 1, id: "hybrid_aquatic:needlefish" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["2D67F7B43BCDA8CC"]
+			hide_dependency_lines: false
+			icon: {
+				id: "hybrid_aquatic:opah"
+			}
+			id: "00EE46455925C08D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "6070E0B60DDC8FCC"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1588C68E2407C04E"
+					table_id: 2222564127827783983L
+					type: "random"
+				}
+				{
+					id: "76929D90584BD55E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4109C503DA7CCF00"
+					item: { count: 1, id: "hybrid_aquatic:mackerel" }
+					type: "item"
+				}
+				{
+					id: "0FC88CC6BC21DB45"
+					item: { count: 1, id: "hybrid_aquatic:herring" }
+					type: "item"
+				}
+				{
+					id: "13491E9040E0B868"
+					item: { count: 1, id: "hybrid_aquatic:john_dory" }
+					type: "item"
+				}
+				{
+					id: "42113B50BA023C1D"
+					item: { count: 1, id: "hybrid_aquatic:rockfish" }
+					type: "item"
+				}
+				{
+					id: "010B8ABB285C5AF7"
+					item: { count: 1, id: "starcatcher:sea_bass" }
+					type: "item"
+				}
+				{
+					id: "515199B50842B56B"
+					item: { count: 1, id: "hybrid_aquatic:tuna" }
+					type: "item"
+				}
+				{
+					id: "2734EBF676F8DC14"
+					item: { count: 1, id: "hybrid_aquatic:mahi" }
+					type: "item"
+				}
+				{
+					id: "089AB512DEBC8247"
+					item: { count: 1, id: "hybrid_aquatic:opah" }
+					type: "item"
+				}
+				{
+					id: "1D899F1B126D388F"
+					item: { count: 1, id: "hybrid_aquatic:ocean_sunfish" }
+					type: "item"
+				}
+				{
+					id: "412D037B4318BCE6"
+					item: { count: 1, id: "hybrid_aquatic:oarfish" }
+					type: "item"
+				}
+				{
+					id: "6A43EB06266B4971"
+					item: { count: 1, id: "hybrid_aquatic:coelacanth" }
+					type: "item"
+				}
+				{
+					id: "6FC6A4646A112BC8"
+					item: { count: 1, id: "hybrid_aquatic:ratfish" }
+					type: "item"
+				}
+				{
+					id: "168EB08FEE27B424"
+					item: { count: 1, id: "hybrid_aquatic:hagfish" }
+					type: "item"
+				}
+				{
+					id: "098B203A9681971A"
+					item: { count: 1, id: "hybrid_aquatic:dragonfish" }
+					type: "item"
+				}
+				{
+					id: "0ECB2226B96E06F5"
+					item: { count: 1, id: "hybrid_aquatic:snailfish" }
+					type: "item"
+				}
+				{
+					id: "55E42C16254AB185"
+					item: { count: 1, id: "hybrid_aquatic:barreleye" }
+					type: "item"
+				}
+				{
+					id: "5BE4C678FB403354"
+					item: { count: 1, id: "naturalist:anglerfish" }
+					type: "item"
+				}
+				{
+					id: "29CDD1934E40F7CD"
+					item: { count: 1, id: "naturalist:blobfish" }
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: -1.6d
+		}
+	]
+}

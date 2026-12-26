@@ -1,0 +1,19 @@
+{
+  "block.wf_steel_storage.steel_barrel": "%s%sSteel Barrel",
+  "block.wf_steel_storage.steel_chest": "%s%sSteel Chest",
+  "block.wf_steel_storage.steel_shulker_box": "Steel Shulker Box",
+  "item.wf_steel_storage.steel_shulker_box": "Steel Shulker Box",
+  "block.wf_steel_storage.steel_tank": "Steel Tank",
+  "item.wf_steel_storage.steel_backpack": "Steel Backpack",
+  "block.wf_steel_storage.steel_backpack": "Steel Backpack",
+  "block.wf_steel_storage.limited_steel_barrel_1": "Limited %s%sSteel Barrel I",
+  "block.wf_steel_storage.limited_steel_barrel_2": "Limited %s%sSteel Barrel II",
+  "block.wf_steel_storage.limited_steel_barrel_3": "Limited %s%sSteel Barrel III",
+  "block.wf_steel_storage.limited_steel_barrel_4": "Limited %s%sSteel Barrel IV",
+  "item.wf_steel_storage.basic_to_steel_tier_upgrade": "Basic to Steel Tier Upgrade",
+  "item.wf_steel_storage.copper_to_steel_tier_upgrade": "Copper to Steel Tier Upgrade",
+  "item.wf_steel_storage.iron_to_steel_tier_upgrade": "Iron to Steel Tier Upgrade",
+  "item.wf_steel_storage.gold_to_steel_tier_upgrade": "Gold to Steel Tier Upgrade",
+  "item.wf_steel_storage.steel_to_diamond_tier_upgrade": "Steel to Diamond Tier Upgrade",
+  "item.wf_steel_storage.steel_to_netherite_tier_upgrade": "Steel to Netherite Tier Upgrade"
+}

@@ -1,0 +1,144 @@
+{
+	icon: {
+		id: "aether:ambrosium_shard"
+	}
+	id: "17BFE8A29CFFA796"
+	loot_crate: {
+		color: 8374271
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Skyfarer's Coffer"
+		string_id: "skyfarer"
+	}
+	loot_size: 2
+	order_index: 15
+	rewards: [
+		{
+			count: 8
+			id: "2CDCFC06D777CCC0"
+			item: {
+				count: 1
+				id: "aether:ambrosium_shard"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 16
+			id: "5D233194B9DBBE9E"
+			item: {
+				count: 1
+				id: "aether:skyroot_log"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 16
+			id: "3938FCD213584AB5"
+			item: {
+				count: 1
+				id: "aether:ambrosium_torch"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 8
+			id: "337D6A065C7997CE"
+			item: {
+				count: 1
+				id: "aether:cold_aercloud"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "6E88E3C2C53E0B7E"
+			item: {
+				count: 1
+				id: "aether:enchanted_berry"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 6
+			id: "57E5E4C493A1373C"
+			item: {
+				count: 1
+				id: "aether:golden_amber"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "3E5AD39421B76DFF"
+			item: {
+				count: 1
+				id: "aether:swet_ball"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "3C5150455132A547"
+			item: {
+				count: 1
+				id: "aether:gingerbread_man"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 8
+			id: "3588CB6B18EA7851"
+			item: {
+				count: 1
+				id: "aether:quicksoil_glass"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "09A19E09DC1C487F"
+			item: {
+				count: 1
+				id: "aether:healing_stone"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 3
+			id: "3C8CEEE907BA233A"
+			item: {
+				count: 1
+				id: "aether:zanite_gemstone"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 4
+			id: "77ED57F58CEE9C58"
+			item: {
+				count: 1
+				id: "aether:blue_aercloud"
+			}
+			weight: 1.5f
+		}
+		{
+			count: 2
+			id: "2620AE34C8820FBE"
+			item: {
+				count: 1
+				id: "aether:white_apple"
+			}
+		}
+		{
+			id: "0D4C450F5949AB11"
+			item: {
+				count: 1
+				id: "deep_aether:skyjade"
+			}
+			weight: 0.7f
+		}
+	]
+}

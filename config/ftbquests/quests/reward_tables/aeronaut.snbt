@@ -1,0 +1,125 @@
+{
+	icon: {
+		id: "aeronautics:aviators_goggles"
+	}
+	id: "1C5EE8220C9A04E1"
+	loot_crate: {
+		color: 14722633
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Aeronaut's Locker"
+		string_id: "aeronaut"
+	}
+	loot_size: 2
+	order_index: 17
+	rewards: [
+		{
+			count: 16
+			id: "7B1E6936D866909F"
+			item: {
+				count: 1
+				id: "aeronautics:white_envelope"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "729A77F56970278C"
+			item: {
+				count: 1
+				id: "create:white_sail"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 16
+			id: "4C1EE5D0BB5CE7BC"
+			item: {
+				count: 1
+				id: "creativeengineering:coal_coke"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "7C23788099786F90"
+			item: {
+				count: 1
+				id: "create:propeller"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "672BC497A20C85A6"
+			item: {
+				count: 1
+				id: "simulated:rope_coupling"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 4
+			id: "469D22B65262EE81"
+			item: {
+				count: 1
+				id: "simulated:spring"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 8
+			id: "3D45E197218E23F9"
+			item: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "46F008560ED42A19"
+			item: {
+				count: 1
+				id: "aeronautics:andesite_propeller"
+			}
+			weight: 1.5f
+		}
+		{ id: "32B57311F8504906", item: { count: 1, id: "simulated:honey_glue" } }
+		{ id: "308C39A20F203AE1", item: { count: 1, id: "simulated:swivel_bearing" } }
+		{
+			id: "54F4FB5CA70B2130"
+			item: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "42BB662398FEFE90"
+			item: {
+				count: 1
+				id: "aeronautics:adjustable_burner"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "3514050959F215FA"
+			item: {
+				count: 1
+				id: "simulated:gyroscopic_mechanism"
+			}
+			weight: 0.7f
+		}
+		{
+			id: "7CE16BF4F3763BCC"
+			item: {
+				count: 1
+				id: "aeronautics:aviators_goggles"
+			}
+			weight: 0.5f
+		}
+	]
+}

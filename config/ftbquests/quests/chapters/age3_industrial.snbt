@@ -1,0 +1,787 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "age3_industrial"
+	group: "02E2774168634D0C"
+	icon: {
+		id: "alloyed:steel_ingot"
+	}
+	id: "755DC312D822E6D4"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "4D55A4560B34A385"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 116.565d
+			width: 1.16d
+			x: 1.71d
+			y: 3.1145d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "6045AA503C785527"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 60.0008d
+			width: 1.1601d
+			x: 1.71d
+			y: 5.2418d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "19A4F87DD1D9B678"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.16d
+			x: 3.42d
+			y: 6.2291d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "1F0B209FE85E6870"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.51d
+			x: 5.85d
+			y: 6.2291d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "488000A5D2E59E0D"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: -85.1145d
+			width: 1.0692d
+			x: 7.2338d
+			y: 5.132d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "30E3C4A95ED78FAD"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: -135.0d
+			width: 0.85d
+			x: 6.4278d
+			y: 5.5169d
+		}
+		{
+			click_action: "none:"
+			height: 0.35d
+			id: "37579D7175B97767"
+			image: "wf_core:textures/quests/look/trail_1.png"
+			order: -4
+			position_locked: 1b
+			rotation: -34.886d
+			width: 1.0693d
+			x: 8.0432d
+			y: 5.5993d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "48233791D5463786"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.4259d
+			x: 2.8165d
+			y: -1.8d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "3EE58770C6D34230"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.0926d
+			x: 2.8165d
+			y: -1.8d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "321AFB4CE324A183"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0556d
+			x: 7.3093d
+			y: 3.1632d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "4F3351B62E2BF155"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.7222d
+			x: 7.3093d
+			y: 3.1632d
+		}
+		{
+			click_action: "none:"
+			height: 4.0833d
+			id: "5B87FB607FFBD6BA"
+			image: "wf_core:textures/quests/look/industrial_gate.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.0833d
+			x: 6.18d
+			y: 0.0d
+		}
+		{
+			click_action: "none:"
+			height: 0.375d
+			id: "26EB551907DEAA5A"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.0667d
+			x: 6.18d
+			y: 1.95d
+		}
+		{
+			click_action: "none:"
+			height: 2.1d
+			id: "46EF7634D1A5AB35"
+			image: "wf_core:textures/quests/look/industrial_banner.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.5d
+			x: 3.1563d
+			y: -3.8d
+		}
+		{
+			click_action: "none:"
+			height: 0.75d
+			id: "78FDBB4D03761B18"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 7.7d
+			x: 3.9563d
+			y: -3.8d
+		}
+	]
+	order_index: 2
+	quest_links: [{
+		id: "4D64926C1D14AC51"
+		linked_quest: "2B4BFED536166CB6"
+		shape: "wf_industrial"
+		size: 1.5d
+		x: 1.14d
+		y: 4.2545d
+	}]
+	quests: [
+		{
+			dependencies: ["76CE51D58A58D79E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Material: "tconstruct:steel"
+					}
+				}
+				id: "tconstruct:pick_head"
+			}
+			id: "2E81483E94515F73"
+			rewards: [
+				{
+					count: 32
+					id: "37EAF851BDC70E3A"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "218040A90550A85F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "wf_industrial"
+			size: 1.75d
+			tasks: [{
+				id: "3B60E609B9648F20"
+				item: { components: { "minecraft:custom_data": { Material: "tconstruct:steel" } }, count: 1, id: "tconstruct:pick_head" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E81483E94515F73"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "7C3FD8665E6D9E1B"
+			rewards: [
+				{
+					count: 8
+					id: "1A05A6231AC28CD1"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "62E9152A9A58E490"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "wf_industrial"
+			size: 1.5d
+			tasks: [{
+				count: 2L
+				id: "11B06AF133069C45"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 2.28d
+			y: 1.9745d
+		}
+		{
+			dependencies: [
+				"76CE51D58A58D79E"
+				"3CBE30D3B3408D19"
+			]
+			icon: {
+				id: "kubejs:darkened_steel_ingot"
+			}
+			id: "2CBF3E98B0FF911E"
+			rewards: [
+				{
+					count: 2
+					id: "105969BC19E873E8"
+					item: {
+						count: 1
+						id: "alloyed:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3C757242048A553D"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "wf_industrial"
+			size: 1.5d
+			tasks: [{
+				id: "2BC173F51282E1C0"
+				item: { count: 1, id: "kubejs:darkened_steel_ingot" }
+				type: "item"
+			}]
+			x: 2.28d
+			y: 6.2291d
+		}
+		{
+			dependencies: [
+				"76CE51D58A58D79E"
+				"740C01F26DA66D1B"
+			]
+			icon: {
+				id: "kubejs:gilded_steel_ingot"
+			}
+			id: "65DD91B0C58BA884"
+			rewards: [
+				{
+					id: "6E3F741D4E1CFACB"
+					table_id: 4649958317007585471L
+					type: "random"
+				}
+				{
+					id: "11632051D770A266"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "wf_industrial"
+			size: 1.5d
+			tasks: [{
+				id: "5B5B6C9B94610928"
+				item: { count: 1, id: "kubejs:gilded_steel_ingot" }
+				type: "item"
+			}]
+			x: 4.56d
+			y: 6.2291d
+		}
+		{
+			dependencies: ["76CE51D58A58D79E"]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "50E9E3B33A3A2FFC"
+			rewards: [
+				{
+					count: 4
+					id: "091EDB46A0362C9A"
+					item: {
+						count: 1
+						id: "create:chute"
+					}
+					type: "item"
+				}
+				{
+					id: "71868795263F23C0"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "wf_industrial"
+			size: 1.5d
+			tasks: [
+				{
+					count: 2L
+					id: "76BF2F86172FBDF8"
+					item: { count: 1, id: "create:belt_connector" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6D4D3C94AD3A1D21"
+					item: { count: 1, id: "create:andesite_funnel" }
+					type: "item"
+				}
+			]
+			x: 7.14d
+			y: 6.2291d
+		}
+		{
+			dependencies: ["2E81483E94515F73"]
+			icon: {
+				id: "createpropulsion:raw_platinum"
+			}
+			id: "4314A689310C9511"
+			rewards: [
+				{
+					count: 32
+					id: "1FC0E90EAA0A1E43"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "22FAB9C39306E793"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "wf_industrial"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "29826A96D70123E0"
+				item: { count: 1, id: "createpropulsion:raw_platinum" }
+				type: "item"
+			}]
+			x: 2.88d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4314A689310C9511"
+				"7C3FD8665E6D9E1B"
+			]
+			icon: {
+				id: "createpropulsion:platinum_ingot"
+			}
+			id: "74720552590ADA1D"
+			rewards: [
+				{
+					count: 6
+					id: "0901D1A825F9F98A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "482C7B65C48EE054"
+					item: {
+						count: 1
+						id: "createpropulsion:platinum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "05CFD65B677A9228"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "wf_industrial"
+			size: 2.25d
+			tasks: [{
+				id: "2A4CFDB74F828558"
+				item: { count: 1, id: "createpropulsion:platinum_ingot" }
+				type: "item"
+			}]
+			x: 6.18d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E81483E94515F73"]
+			icon: {
+				id: "createnuclear:raw_uranium"
+			}
+			id: "59225E8A46B55576"
+			rewards: [
+				{
+					count: 4
+					id: "675F7E0978313E97"
+					item: {
+						count: 1
+						id: "alloyed:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7A18BFEDB19F391F"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "2FF046AB3AB473EF"
+				item: { count: 1, id: "createnuclear:raw_uranium" }
+				type: "item"
+			}]
+			x: 0.8438d
+			y: -1.8d
+		}
+		{
+			dependencies: ["2E81483E94515F73"]
+			icon: {
+				id: "tconstruct:raw_cobalt"
+			}
+			id: "10C24E197600848D"
+			rewards: [
+				{
+					count: 4
+					id: "1A03933842FB2B06"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11D8AE09A29A97FF"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "6FBCBCFCC6F843D5"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "5BF9C85DAA1C6503"
+				item: { count: 1, id: "tconstruct:raw_cobalt" }
+				type: "item"
+			}]
+			x: -0.8437d
+			y: -1.8d
+		}
+		{
+			dependencies: [
+				"1C21B59A84860C87"
+				"424B63FADB23B4EE"
+				"518E0728313B9137"
+				"5E67A7DF348D17ED"
+			]
+			icon: {
+				id: "tconstruct:cobalt_ingot"
+			}
+			id: "450D3FC2336DAE26"
+			rewards: [
+				{
+					id: "4AC4A79643119B72"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "6E063BCCFCB7AAF7"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6AF3C81466FAB2CE"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7E3AF710664942F7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3B64EA78D15E7EE7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4622FC335B8A472A"
+					stage: "wf_rank_d"
+					type: "gamestage"
+				}
+				{
+					id: "6350F63E28DB6F10"
+					item: { count: 1, id: "tconstruct:cobalt_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.3093d
+			y: 4.2484d
+		}
+		{
+			dependencies: [
+				"516A445B433399C6"
+				"76D2155BEDAB49E6"
+			]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "5BB5A84F6006C0CD"
+			rewards: [
+				{
+					count: 32
+					id: "1FC22635801A8761"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					id: "2239637F0F28D62D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2BBB5E2C1ABC0074"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7F3D7F46EC0F0067"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "14386E1B0337945F"
+				item: { count: 1, id: "aeronautics:propeller_bearing" }
+				type: "item"
+			}]
+			x: 5.8672d
+			y: 4.9563d
+		}
+		{
+			dependencies: [
+				"5BB5A84F6006C0CD"
+				"2FC7CA4AC75A4C74"
+			]
+			icon: {
+				id: "createdeliveryrequired:contractor"
+			}
+			id: "1F34FC87DB47C7DE"
+			rewards: [
+				{
+					count: 4
+					id: "50D970EBB4D9C6BE"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6F8835AAA5C13AE3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "508528F70D442933"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1D684241F2D7372C"
+				stage: "wf_trade_captain"
+				type: "gamestage"
+			}]
+			x: 4.5944d
+			y: 3.6835d
+		}
+		{
+			dependencies: [
+				"296A5EAC1B7E5876"
+				"24A9A97EAB3D26EE"
+			]
+			icon: {
+				id: "mysticalagriculture:iron_seeds"
+			}
+			id: "21F3A66E0966A24C"
+			rewards: [
+				{
+					count: 32
+					id: "5CFC171A5107B486"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "036A100DEB1C5C8A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7F445C9B55EE7541"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2F7C0E2B95274922"
+				item: { count: 1, id: "mysticalagriculture:iron_seeds" }
+				type: "item"
+			}]
+			x: 8.7707d
+			y: 5.0921d
+		}
+		{
+			dependencies: ["7C3FD8665E6D9E1B"]
+			icon: {
+				id: "createaddition:diamond_grit"
+			}
+			id: "6C2CCE2B9E149803"
+			rewards: [
+				{
+					count: 2
+					id: "3F6D843C7DEEDF67"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3A7F700E36F3162A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0FEB737213E4513F"
+					item: { count: 1, id: "wf_core:steel_press" }
+					type: "item"
+				}
+				{
+					id: "44D33D01CD1A0E28"
+					item: { count: 1, id: "createaddition:diamond_grit" }
+					type: "item"
+				}
+			]
+			x: 0.3d
+			y: 1.9745d
+		}
+	]
+}

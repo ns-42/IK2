@@ -1,0 +1,7 @@
+{
+ "parent": "dndecor:block/boilers/base_boiler",
+ "textures": {
+  "0": "wf_steel:block/boiler/steel",
+  "particle": "wf_steel:block/boiler/steel"
+ }
+}

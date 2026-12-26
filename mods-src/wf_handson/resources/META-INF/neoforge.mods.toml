@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All rights reserved"
+
+[[mods]]
+modId="wf_handson"
+version="1.0.4"
+displayName="WF Hands-On"
+authors="WarFactions"
+description='''
+Lets Hands-On Vanilla (by Pocky) work at the pack's crafting station and at Apothic Enchanting's table, with Eterna, Quanta, Arcana and every clue written in the book. The crafting station keeps its own window beside a chest, and sneaking opens the own window of either. Also shows every rod blank of Hands-On Fishing in JEI, and lets Starcatcher's tackle box hold and rig its rod. Also lets Quark's furnaces be worked by hand while Continuity is installed, and repairs the item rows at Hands-On Alchemy's cauldron. Remove this jar to get the old behaviour back.
+'''
+
+[[mixins]]
+config="wf_handson.mixins.json"
+
+[[dependencies.wf_handson]]
+modId="handson_vanilla"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.wf_handson]]
+modId="diegesis"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.wf_handson]]
+modId="apothic_enchanting"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.wf_handson]]
+modId="craftingstation"
+type="optional"
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"

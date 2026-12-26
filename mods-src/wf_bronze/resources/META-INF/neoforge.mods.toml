@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+[[mods]]
+modId = "wf_bronze"
+version = "1.0.0"
+displayName = "Bronze Works"
+authors = "ns-42"
+description = '''Bronze versions of the industrial iron blocks of Create, Bits 'n' Bobs and Design n' Decor. Design n' Decor's own bronze pictures are used where it has them; the rest are built by the game from the mods' industrial iron pictures through a bronze palette. None are included here. Parts of the truss pipe code follow Bits 'n' Bobs (MIT, Cake and contributors).'''
+[[dependencies.wf_bronze]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wf_bronze]]
+modId = "dndecor"
+type = "required"
+versionRange = "[2.2,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wf_bronze]]
+modId = "bits_n_bobs"
+type = "required"
+versionRange = "[2.3,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wf_bronze]]
+modId = "alloyed"
+type = "required"
+versionRange = "[3.0,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wf_bronze]]
+modId = "createdeco"
+type = "optional"
+versionRange = "[2.2,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wf_bronze]]
+modId = "wf_core"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

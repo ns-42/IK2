@@ -1,0 +1,180 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "wf_core:block/steel_support",
+    "x": 90,
+    "y": 180
+   },
+   "when": {
+    "facing": "north"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window",
+    "x": 90
+   },
+   "when": {
+    "facing": "north",
+    "window": "true"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:block/axis_pipe",
+    "x": 90
+   },
+   "when": {
+    "facing": "north",
+    "window": "false"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_core:block/steel_support",
+    "x": 90,
+    "y": 270
+   },
+   "when": {
+    "facing": "east"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "east",
+    "window": "true"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:block/axis_pipe",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "east",
+    "window": "false"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_core:block/steel_support",
+    "x": 90
+   },
+   "when": {
+    "facing": "south"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window",
+    "x": 90
+   },
+   "when": {
+    "facing": "south",
+    "window": "true"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:block/axis_pipe",
+    "x": 90
+   },
+   "when": {
+    "facing": "south",
+    "window": "false"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_core:block/steel_support",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "west"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "west",
+    "window": "true"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:block/axis_pipe",
+    "x": 90,
+    "y": 90
+   },
+   "when": {
+    "facing": "west",
+    "window": "false"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_core:block/steel_support"
+   },
+   "when": {
+    "facing": "up"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window"
+   },
+   "when": {
+    "facing": "up",
+    "window": "true"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:block/axis_pipe"
+   },
+   "when": {
+    "facing": "up",
+    "window": "false"
+   }
+  },
+  {
+   "apply": {
+    "model": "wf_core:block/steel_support",
+    "x": 180
+   },
+   "when": {
+    "facing": "down"
+   }
+  },
+  {
+   "apply": {
+    "model": "create:block/fluid_pipe/window"
+   },
+   "when": {
+    "facing": "down",
+    "window": "true"
+   }
+  },
+  {
+   "apply": {
+    "model": "createdeco:block/axis_pipe"
+   },
+   "when": {
+    "facing": "down",
+    "window": "false"
+   }
+  }
+ ]
+}

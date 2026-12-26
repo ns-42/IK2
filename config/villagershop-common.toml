@@ -1,0 +1,35 @@
+#Z jakiej odleglosci (w blokach) od kasy moga przychodzic villagerzy.
+# Default: 96
+# Range: 16 ~ 256
+villagerSearchRadius = 96
+#Mnoznik czestotliwosci klientow. Przy 1.0 (domyslnie) klienci przychodza srednio:
+#1-2 villagerow w poblizu = ok. co 10 min, 3 = co 5 min, 10 = co 2,5 min, 20 = co 1 min,
+#a kazde kolejne 20 villagerow dodaje 1 klienta na minute. Odstepy sa losowe (nierowne).
+#2.0 = dwa razy wiecej klientow, 0.5 = o polowe mniej.
+# Default: 1.0
+# Range: 0.01 ~ 50.0
+customerRateMultiplier = 1.0
+#Ile sekund klient czeka w kolejce do kasy, zanim sie wkurzy i odlozy towar.
+# Default: 180
+# Range: 10 ~ 3600
+queuePatienceSeconds = 180
+#Ile sekund villager moze isc do sklepu/regalu/kasy, zanim zrezygnuje (np. gdy nie da sie dojsc).
+# Default: 180
+# Range: 20 ~ 3600
+maxTravelSeconds = 180
+#Dniowka pracownika (w emeraldach) za jeden dzien Minecrafta.
+# Default: 5
+# Range: 0 ~ 64
+employeeDailyWage = 5
+#Ilu klientow naraz moze robic zakupy na jedna kase.
+# Default: 3
+# Range: 1 ~ 8
+maxCustomersPerRegister = 3
+#W jakiej odleglosci od kasy regaly naleza do sklepu.
+# Default: 24
+# Range: 4 ~ 64
+shelfRadius = 24
+#Maksymalna liczba emeraldow, jaka klient moze wydac podczas jednej wizyty.
+# Default: 32
+# Range: 1 ~ 640
+customerMaxBudget = 32

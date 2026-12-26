@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "wf_steel_storage:steel_to_diamond_tier_upgrade"
+    },
+    {
+      "tag": "c:ingots/netherite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "wf_steel_storage:steel_to_netherite_tier_upgrade"
+  }
+}

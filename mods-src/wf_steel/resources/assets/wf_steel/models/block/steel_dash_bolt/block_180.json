@@ -1,0 +1,7 @@
+{
+ "parent": "dndecor:block/bolt_base/dash/bolt_180",
+ "textures": {
+  "0": "dndecor:block/bolts/industrial_steel",
+  "particle": "dndecor:block/bolts/industrial_steel"
+ }
+}

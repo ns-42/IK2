@@ -1,0 +1,1599 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ruins"
+	group: "5F3DEAE801C4950B"
+	icon: {
+		components: {
+			"ftbquests:icon": "wf_core:textures/quests/icons/ch_ruins.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "6AD572B688233FE2"
+	images: [
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1DE77EE2E33D34EE"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.1667d
+			x: -2.2d
+			y: -9.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "7DE14F5B0BC67F0F"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8333d
+			x: -2.2d
+			y: -9.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "69611126F7AC4250"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7593d
+			x: 0.0d
+			y: -9.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "59A04C12B86ADEDC"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.4259d
+			x: 0.0d
+			y: -9.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "3513A2EA72B76BD0"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.537d
+			x: 3.0d
+			y: -5.3d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "2DAD7902AC52FA11"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.2037d
+			x: 3.0d
+			y: -5.3d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2AADD0EBB7B279BE"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.7593d
+			x: 6.0d
+			y: -5.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "2B25912781CAA7D1"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.4259d
+			x: 6.0d
+			y: -5.4d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "0493F7FD061450EC"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9444d
+			x: 7.9d
+			y: -7.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5CE2931CDCA706DA"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.6111d
+			x: 7.9d
+			y: -7.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "2FD6A22998843532"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.3519d
+			x: 10.3d
+			y: -7.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "5C1BF0C1C8C2C3A4"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.0185d
+			x: 10.3d
+			y: -7.35d
+		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "17B9BAF496ACD1B6"
+			image: "wf_core:textures/quests/look/sign_2.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.2407d
+			x: 16.5d
+			y: 5.1d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "22A5DE68C4C68A7E"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.9074d
+			x: 16.5d
+			y: 5.1d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"65CFCD47E1866A97"
+				"299C5AE89E532A73"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_filled_map.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "64F6DD3FF0C44283"
+			rewards: [
+				{
+					count: 2
+					id: "38998E8B19CD6013"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "58E7EFECAB3937EC"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "349765C3992DE613"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64F6DD3FF0C44283"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "115CC06241BFFCB0"
+			rewards: [{
+				count: 8
+				id: "33D3A203FF40DD62"
+				item: {
+					count: 1
+					id: "minecraft:cooked_beef"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2D86659606CEE5F1"
+				structure: "idas:bearclaw_inn"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["115CC06241BFFCB0"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:jungle_log"
+			}
+			id: "18814827BFF778E0"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "4442A9F19D44DCE2"
+				item: {
+					count: 1
+					id: "minecraft:cooked_porkchop"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3B995AFCFE73AEC2"
+				structure: "idas:treetop_tavern"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["18814827BFF778E0"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:oak_planks"
+			}
+			id: "17F08540CBD6B6F6"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "0393CDBBB6685C7F"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6D8AFBABB6F0D9ED"
+				structure: "dungeons_arise:greenwood_pub"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: -6.25d
+		}
+		{
+			dependencies: ["17F08540CBD6B6F6"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:red_banner"
+			}
+			id: "13CAC40F7655B56C"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "6A32F6C180AFA682"
+				item: {
+					count: 1
+					id: "apotheosis:gem_dust"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "306018501129E1B0"
+				structure: "idas:redhorn_guild"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["64F6DD3FF0C44283"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "61BF6D6A753ED5CD"
+			rewards: [{
+				id: "428ECC23DD87D3A0"
+				item: {
+					count: 1
+					id: "minecraft:spyglass"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "349078FC5577D12F"
+				structure: "dungeons_arise:lighthouse"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["53A76F4E97150B03"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:spruce_boat"
+			}
+			id: "136FF9D20120B40E"
+			rewards: [
+				{
+					count: 8
+					id: "6B427227682B3F8C"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5AC7FA32BD40FF62"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2A44E70CCB4BB8B2"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3D40780194620F30"
+				structure: "integrated_seven_seas:unicorn_galleon"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -6.25d
+		}
+		{
+			dependencies: ["61BF6D6A753ED5CD"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:dark_oak_boat"
+			}
+			id: "53A76F4E97150B03"
+			rewards: [
+				{
+					count: 4
+					id: "10FE202513C6C768"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "1059BAEFCD17ABD4"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "53A340C1B602548C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "085CD96D8CC7A914"
+				structure: "integrated_seven_seas:corsair_corvette"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["53A76F4E97150B03"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:bamboo_raft"
+			}
+			id: "259203C0475BB129"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "175A7EA842CDFCC3"
+				item: {
+					count: 1
+					id: "apotheosis:gem_dust"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "32C80DBB928D79E0"
+				structure: "integrated_seven_seas:pirate_junk"
+				type: "structure"
+			}]
+			x: 1.7d
+			y: -6.5d
+		}
+		{
+			dependencies: ["136FF9D20120B40E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "6017F346CBA52E6D"
+			rewards: [
+				{
+					id: "1D5F2C04E8FE1A96"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B9425945433EF18"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "1EE3EFD1E8CA1BED"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1766D152B112D807"
+				structure: "dungeons_arise:typhon"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["64F6DD3FF0C44283"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_mossy_cobblestone.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1124FF729E8E818A"
+			rewards: [
+				{
+					id: "5357BD6372294E86"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3D8BD5250CC3CD51"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "6E5CA8FEA803A112"
+				structure: "idas:ruined_fort"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1124FF729E8E818A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "tconstruct:smeltery_controller"
+			}
+			id: "11BADF8FEC6C901A"
+			rewards: [{
+				count: 32
+				id: "086C81C4AE88D30F"
+				item: {
+					count: 1
+					id: "tconstruct:seared_brick"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "217C49DDD616E08A"
+				structure: "idas:tinkers_workshop"
+				type: "structure"
+			}]
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["11BADF8FEC6C901A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "tconstruct:seared_bricks"
+			}
+			id: "10544EBDB0896E16"
+			rewards: [
+				{
+					count: 4
+					id: "77DF28EBAC684C0C"
+					item: {
+						count: 1
+						id: "tconstruct:cobalt_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "2147C4463770E27D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "17197F11BC9A8FC9"
+				structure: "idas:tinkers_citadel"
+				type: "structure"
+			}]
+			x: 2.25d
+			y: -4.25d
+		}
+		{
+			dependencies: ["47993E050F48AB15"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "1FEB6F377740F79E"
+			rewards: [{
+				count: 8
+				id: "38CCF188AD6C933C"
+				item: {
+					count: 1
+					id: "irons_spellbooks:arcane_essence"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4F295741938918CF"
+				structure: "idas:wizard_tower"
+				type: "structure"
+			}]
+			x: 3.75d
+			y: -4.25d
+		}
+		{
+			dependencies: ["1124FF729E8E818A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+			}
+			id: "47993E050F48AB15"
+			rewards: [
+				{
+					id: "63BD7B74904C37B8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "4C087AE134FC58A8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "71626E22C4DE840E"
+				structure: "idas:enchantingtower"
+				type: "structure"
+			}]
+			x: 3.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1124FF729E8E818A"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:item_frame"
+			}
+			id: "6819A500523C3EEC"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "5FB97DC3DE2E8324"
+				item: {
+					count: 1
+					id: "apotheosis:gem_dust"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "5A634BB209D691B3"
+				structure: "idas:collectors_museum"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1124FF729E8E818A"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_crossbow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "42FDDB008D07EE1F"
+			rewards: [
+				{
+					id: "231C63A24C23FFEE"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7D38BF6AC5AF4093"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7F4D880E2E824992"
+				structure: "dungeons_arise:bandit_towers"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42FDDB008D07EE1F"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:rail"
+			}
+			id: "1BC46ED6734F0561"
+			rewards: [
+				{
+					count: 32
+					id: "44C8EB778A2995CE"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "43BD365CCF870DBF"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "73441FC8D7A95384"
+				structure: "dungeons_arise:mining_complex"
+				type: "structure"
+			}]
+			x: 5.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["4EFFEDBF6FD0E35E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "5F939C24191BAF1B"
+			rewards: [
+				{
+					count: 5
+					id: "4AAB5B412351A3EB"
+					item: {
+						count: 1
+						id: "alloyed:steel_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "38827E9C96BC9AE3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "16C78EE965B9C59D"
+				structure: "dungeons_arise:foundry"
+				type: "structure"
+			}]
+			x: 6.75d
+			y: -4.25d
+		}
+		{
+			dependencies: ["1BC46ED6734F0561"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:deepslate"
+			}
+			id: "358CFD886A6838AD"
+			rewards: [{
+				count: 8
+				id: "61F4F1D0239FB24A"
+				item: {
+					count: 1
+					id: "minecraft:raw_gold"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "17CE9FEF3330D6F7"
+				structure: "idas:ancient_mines"
+				type: "structure"
+			}]
+			x: 5.25d
+			y: -4.25d
+		}
+		{
+			dependencies: [
+				"42FDDB008D07EE1F"
+				"4C8F0421E3228D75"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "4EFFEDBF6FD0E35E"
+			rewards: [
+				{
+					count: 8
+					id: "6829409650098B6A"
+					item: {
+						count: 1
+						id: "minecraft:magma_cream"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2F57B5691E5E51EB"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "585D3BE9A14B0691"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "42BF465ED95C0E2D"
+				structure: "dungeons_arise:scorched_mines"
+				type: "structure"
+			}]
+			x: 6.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["42FDDB008D07EE1F"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_stone_bricks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "628567BA1FB88BF1"
+			rewards: [
+				{
+					count: 2
+					id: "5E1D375EC57BE3A4"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "528A4FFEA308E194"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "7ABCEA7318658016"
+				structure: "idas:castle"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["366DCE78C625318E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:infested_stone"
+			}
+			id: "45067C4D460CFDA2"
+			rewards: [
+				{
+					count: 32
+					id: "45C72C6D236008F9"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "42DDEE898471C8C7"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "4B1FB5088F8FA7D1"
+				structure: "dungeons_arise:infested_temple"
+				type: "structure"
+			}]
+			x: 8.25d
+			y: -4.25d
+		}
+		{
+			dependencies: ["628567BA1FB88BF1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "366DCE78C625318E"
+			rewards: [
+				{
+					count: 8
+					id: "26ECDC9AE106DEEB"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "10D56338F6CDD39D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1B33B5D0B30B2EA2"
+				structure: "#wf_guild:desert_pyramid"
+				type: "structure"
+			}]
+			x: 8.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["45067C4D460CFDA2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:bamboo"
+			}
+			id: "60667CC87F2B7A03"
+			rewards: [
+				{
+					count: 2
+					id: "6192109D34D2E9A6"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "7F13545DC3E48A6F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3175835366AC08B3"
+				structure: "dungeons_arise:kisegi_sanctuary"
+				type: "structure"
+			}]
+			x: 8.25d
+			y: -6.25d
+		}
+		{
+			dependencies: ["628567BA1FB88BF1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:jack_o_lantern"
+			}
+			id: "7904E21F891B6BE8"
+			rewards: [
+				{
+					count: 32
+					id: "6AC8460C81DAD5EA"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "4A501F60C6760B2B"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5703A06DD563E04A"
+				structure: "idas:haunted_manor"
+				type: "structure"
+			}]
+			x: 9.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["7904E21F891B6BE8"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "126134B79DDFE1EA"
+			rewards: [
+				{
+					count: 2
+					id: "034D5985425A9D2E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "42340F29B04A772B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "6174A16BE8B53594"
+				structure: "idas:frozen_crypt"
+				type: "structure"
+			}]
+			x: 9.75d
+			y: -4.25d
+		}
+		{
+			dependencies: ["126134B79DDFE1EA"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:sweet_berries"
+			}
+			id: "45E776D41379A239"
+			rewards: [
+				{
+					count: 2
+					id: "28A1D5E8423A5D50"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "46102492AD48DAD1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1758C0CAA122B1A8"
+				structure: "dungeons_arise:thornborn_towers"
+				type: "structure"
+			}]
+			x: 9.75d
+			y: -6.25d
+		}
+		{
+			dependencies: ["628567BA1FB88BF1"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_white_banner.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1D160594039C114D"
+			rewards: [
+				{
+					count: 2
+					id: "2383CC966C0709F6"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "46A8EA3E4D8924FC"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "18B5603DD3AC3624"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "2F18C42E3BB50F47"
+				structure: "idas:pillager_fortress"
+				type: "structure"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D160594039C114D"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_deepslate_bricks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "06CA03DA1614A0EB"
+			rewards: [
+				{
+					count: 3
+					id: "7A7C84FC760642BE"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "5E7215367EDA8746"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "5C5FBDC0ECA3C00C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "512C050D7F3A35A1"
+				structure: "dungeons_arise:keep_kayra"
+				type: "structure"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06CA03DA1614A0EB"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "784451BA98365D9C"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "15E2B1AAEAD87B6A"
+				item: {
+					count: 1
+					id: "minecraft:phantom_membrane"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0D33C85FD156E877"
+				structure: "dungeons_arise:small_blimp"
+				type: "structure"
+			}]
+			x: 14.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"06CA03DA1614A0EB"
+				"4943F999EAD55C9A"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "6F8D16AB117B7D77"
+			rewards: [
+				{
+					count: 2
+					id: "07243AD54F37BA66"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "70F62E0730FB9834"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1F3F61FA4F9E212C"
+				structure: "dungeons_arise:heavenly_rider"
+				type: "structure"
+			}]
+			x: 14.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F8D16AB117B7D77"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "2E655839A9D87756"
+			rewards: [
+				{
+					count: 3
+					id: "641D2C4E498B22E0"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "27C333A244398F9D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2CF7238FB0D9242B"
+				structure: "dungeons_arise:heavenly_challenger"
+				type: "structure"
+			}]
+			x: 16.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06CA03DA1614A0EB"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_chiseled_stone_bricks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3B84E05C47880BEA"
+			rewards: [
+				{
+					count: 64
+					id: "0B5A5BCE085648B1"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "148882A06469E136"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 12
+					id: "03D9F52BDFF3CB2A"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "7321908DC356A95E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5997D91F623102F6"
+				structure: "idas:labyrinth"
+				type: "structure"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3B84E05C47880BEA"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_fermented_spider_eye.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1F30A335A727837E"
+			rewards: [
+				{
+					count: 2
+					id: "4F487DD71BC4584C"
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "23AE845418FE3B9F"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "3FC4C45123D484D9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "1A3A5D6897B6BF54"
+				structure: "dungeons_arise:plague_asylum"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1F30A335A727837E"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_prismarine_bricks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4EC3D7CC7313A178"
+			rewards: [
+				{
+					count: 64
+					id: "2CAE29C7411F88B9"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1FCE5B78F1CEFB4A"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "68B947F44C2DC476"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "229250DC1313E6B7"
+				structure: "idas:ruins_of_the_deep"
+				type: "structure"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2E655839A9D87756"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_phantom_membrane.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "107C9891E7DF7F8D"
+			rewards: [
+				{
+					count: 4
+					id: "3A68A326EC74B094"
+					item: {
+						count: 1
+						id: "minecraft:phantom_membrane"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "38B65CE87B1FBFC0"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5419CCD343A7AF92"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "537465B8CF220755"
+				structure: "dungeons_arise:heavenly_conqueror"
+				type: "structure"
+			}]
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"4EC3D7CC7313A178"
+				"4C8F0421E3228D75"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_wither_skeleton_skull.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1668C99E5F6C88F7"
+			rewards: [
+				{
+					id: "6AD03F7AC4FCDC30"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1FD26EE9B98E2774"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "5D27F0F6216742E6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "48FDF6FDD18C556A"
+				structure: "idas:necromancers_spire"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1668C99E5F6C88F7"]
+			icon: {
+				components: {
+					"ftbquests:icon": "wf_core:textures/quests/icons/m_ruins_crying_obsidian.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "53797445839E5AE1"
+			rewards: [
+				{
+					id: "68FFC27EAA8BEA1F"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_enhancement"
+					}
+					type: "item"
+				}
+				{
+					id: "1E3185702F7A3497"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4B3A2E076062DE4C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "44CEA610A1E39268"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0442A7260E6E9EDF"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "end_goal_bronze"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "6B586CEF8C20C61B"
+				structure: "idas:nexus"
+				type: "structure"
+			}]
+			x: -0.75d
+			y: 4.0d
+		}
+	]
+}

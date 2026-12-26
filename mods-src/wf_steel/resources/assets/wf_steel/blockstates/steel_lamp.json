@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "lit=false,powered=false": {
+   "model": "wf_steel:block/steel_lamp"
+  },
+  "lit=false,powered=true": {
+   "model": "wf_steel:block/steel_lamp"
+  },
+  "lit=true,powered=false": {
+   "model": "wf_steel:block/steel_lamp_lit"
+  },
+  "lit=true,powered=true": {
+   "model": "wf_steel:block/steel_lamp_lit"
+  }
+ }
+}
