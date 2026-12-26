@@ -14,7 +14,8 @@
     "PlainFurnaceMixin",
     "CauldronRowsMixin",
     "ChopAxeMixin",
-    "ChopRowMixin"
+    "ChopRowMixin",
+    "ChopTipMixin"
   ],
   "injectors": {
     "defaultRequire": 0
