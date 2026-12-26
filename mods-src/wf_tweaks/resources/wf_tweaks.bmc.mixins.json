@@ -4,8 +4,8 @@
   "package": "wf.tweaks.mixin.bmc",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "McaOneSwingMixin",
-    "KnightOneSwingMixin"
+    "BmcSwingMixin",
+    "BmcAttackMixin"
   ],
   "injectors": {
     "defaultRequire": 0
