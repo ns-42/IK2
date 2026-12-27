@@ -1,0 +1,139 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Pocky-l/diegesis/main/docs/schema/scene.schema.json",
+  "$comment": "Iron's Spells' arcane anvil, after Hands-On Vanilla's anvil scene (Pocky, MIT). left takes the scroll, book, weapon or armour, right the ink, scroll, orb or stone; the result hovers over the face; a click on it brings the hammer, which strikes left, and the result is taken at the first blow.",
+  "work_plane": 16,
+  "idle_visible": false,
+  "camera": {
+    "position": [
+      8,
+      39,
+      -15
+    ],
+    "target": [
+      8,
+      17,
+      8
+    ],
+    "fov": 40,
+    "interactive_at": 0.6
+  },
+  "interface": {
+    "hide_player": true,
+    "inventory_panel": false,
+    "sounds": false,
+    "carry_lift": 1.5,
+    "highlight_color": "#26FFFFFF",
+    "hover_outline": false
+  },
+  "inventory_drawer": {
+    "layout": "hotbar",
+    "always_open": true,
+    "carry_size": 2.6
+  },
+  "player": {
+    "$comment": "The hammer is only there while it strikes: the hand is on the end of its grip from the moment it comes in until it is gone.",
+    "grips": {
+      "hammer": {
+        "at": [
+          1.2,
+          0,
+          0
+        ],
+        "when": "shown"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "left",
+      "pos": [
+        10.6,
+        16.02,
+        8
+      ],
+      "slot": {
+        "slot": "inputs[0]",
+        "ghost": [
+          "irons_spellbooks:scroll",
+          "irons_spellbooks:iron_spell_book",
+          "minecraft:iron_sword",
+          "minecraft:iron_chestplate"
+        ],
+        "size": 4.8,
+        "item_size": 4.4,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "right",
+      "pos": [
+        5.4,
+        16.02,
+        8
+      ],
+      "slot": {
+        "slot": "inputs[1]",
+        "ghost": [
+          "irons_spellbooks:common_ink",
+          "irons_spellbooks:scroll",
+          "irons_spellbooks:mana_upgrade_orb",
+          "irons_spellbooks:shriving_stone"
+        ],
+        "size": 4.8,
+        "item_size": 4.4,
+        "count_facing": "camera",
+        "idle_highlight": 0.55
+      }
+    },
+    {
+      "id": "forged",
+      "pos": [
+        10.6,
+        16.02,
+        8
+      ],
+      "hidden": true,
+      "pickable": false
+    },
+    {
+      "id": "result",
+      "pos": [
+        8,
+        18.4,
+        9.5
+      ],
+      "collider": {
+        "from": [
+          -2.4,
+          -0.4,
+          -2.4
+        ],
+        "to": [
+          2.4,
+          5.2,
+          2.4
+        ]
+      }
+    },
+    {
+      "id": "hammer",
+      "pos": [
+        5.1,
+        19.1,
+        8
+      ],
+      "hidden": true,
+      "pickable": false,
+      "visual": {
+        "model": "handson_vanilla:diegesis/smithing_hammer",
+        "anchor": [
+          0,
+          7.5,
+          7.5
+        ],
+        "lit_as_block": true
+      }
+    }
+  ]
+}

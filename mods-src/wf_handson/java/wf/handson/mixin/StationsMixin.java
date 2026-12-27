@@ -22,6 +22,7 @@ abstract class StationsMixin {
     @Inject(method = "init", at = @At("TAIL"), remap = false)
     private static void wfhandson$looks(CallbackInfo ci) {
         if (WfHandson.apoth()) wf.handson.TableLook.add();
+        if (net.neoforged.fml.ModList.get().isLoaded("irons_spellbooks")) wf.handson.ArcaneAnvil.add();
     }
 
     @ModifyArg(method = "init", remap = false, at = @At(value = "INVOKE", remap = false,

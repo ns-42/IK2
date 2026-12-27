@@ -4,7 +4,6 @@ import dev.shadowsoffire.apothic_enchanting.payloads.CluePayload;
 import dev.shadowsoffire.apothic_enchanting.payloads.StatsPayload;
 import dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu;
 import dev.shadowsoffire.apothic_enchanting.table.EnchantmentTableStats;
-import dev.shadowsoffire.apothic_enchanting.table.RavenEnchantmentMenu;
 import dev.shadowsoffire.apothic_enchanting.table.infusion.InfusionRecipe;
 import java.util.ArrayList;
 import java.util.List;
@@ -12,7 +11,6 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.Enchantment;
@@ -75,26 +73,16 @@ public final class ApothView {
                 && InfusionRecipe.findItemMatch(Minecraft.getInstance().level, stack.copyWithCount(1)) != null;
     }
 
-    /** Eterna, Quanta and Arcana as they are now, or null while nothing lies on the table. */
-    public static MutableComponent[] foot() {
-        LocalPlayer player = Minecraft.getInstance().player;
-        if (player == null || !open()) return null;
-        // The Raven's table always tells: its three are what the player set, and at nought it offers nothing.
-        if (player.containerMenu instanceof RavenEnchantmentMenu raven) {
-            return new MutableComponent[] {line("eterna", String.valueOf(raven.getRavenStats().eterna())),
-                    line("quanta", raven.getRavenStats().quanta() + "%"), line("arcana", raven.getRavenStats().arcana() + "%")};
+    /** What the server told of the open table, or null while nothing that could be enchanted lies on it. */
+    static EnchantmentTableStats told() {
+        return stats == EnchantmentTableStats.INVALID || stats.quanta() <= 0.0F && stats.eterna() <= 0.0F && stats.arcana() <= 0.0F ? null : stats;
+    }
+
+    static void forget() {
+        stats = EnchantmentTableStats.INVALID;
+        for (int i = 0; i < 3; i++) {
+            CLUES.set(i, List.of());
+            ALL[i] = false;
         }
-        float eterna = stats.eterna(player);
-        if (eterna <= 0.0F && stats.quanta() <= 0.0F && stats.arcana() <= 0.0F) return null;
-        return new MutableComponent[] {line("eterna", number(eterna)), line("quanta", number(stats.quanta()) + "%"),
-                line("arcana", number(stats.arcana()) + "%")};
-    }
-
-    private static MutableComponent line(String stat, String value) {
-        return Component.translatable("gui.apothic_enchanting.enchant." + stat).append(" " + value);
-    }
-
-    private static String number(float value) {
-        return value == Math.round(value) ? String.valueOf(Math.round(value)) : String.format(java.util.Locale.ROOT, "%.1f", value);
     }
 }
