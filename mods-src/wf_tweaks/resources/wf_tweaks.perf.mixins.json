@@ -1,0 +1,21 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.perf",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InjectorBiomeSourceMixin",
+    "ClimateSamplerMixin",
+    "LandEdgeMixin",
+    "DriveByWireEdgeMixin",
+    "ChunkWaitMixin",
+    "HotBathMeltMixin",
+    "SableLevelMixin",
+    "SableEdgeMixin",
+    "SableBlockChangeMixin",
+    "FluidEdgeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

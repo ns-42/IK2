@@ -1,0 +1,106 @@
+package wf.tweaks.perf;
+
+import java.io.IOException;
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardOpenOption;
+import java.time.LocalTime;
+import java.time.temporal.ChronoUnit;
+import java.util.Locale;
+import java.util.Properties;
+import net.neoforged.fml.loading.FMLPaths;
+
+/**
+ * Switches and measuring for the speed fixes. config/wf_perf.properties is read again every few seconds, so a fix can
+ * be turned off and on while the game runs to compare. log=true writes one line every ten seconds to logs/wf_perf.log.
+ */
+public final class WfPerf {
+    public static volatile boolean log = false;
+    public static volatile boolean biomeCache = true;
+    public static volatile boolean landEdge = true;
+    /** Test only: every 32nd remembered lookup is worked out again and compared. */
+    public static volatile boolean verify = false;
+
+    private static volatile long nextRead;
+    private static volatile long stamp = Long.MIN_VALUE;
+
+    private WfPerf() {
+    }
+
+    /** Cheap; called from the tick and frame events. */
+    public static void refresh() {
+        long now = System.nanoTime();
+        if (nextRead != 0 && now - nextRead < 0) {
+            return;
+        }
+        nextRead = now + 5_000_000_000L;
+        try {
+            Path f = FMLPaths.CONFIGDIR.get().resolve("wf_perf.properties");
+            if (!Files.exists(f)) {
+                if (stamp == Long.MIN_VALUE) {
+                    stamp = 0;
+                    Files.writeString(f, "# WarFactions speed fixes. Read again every 5 seconds.\n"
+                        + "# biomeCache: remember biome lookups while land is made (same land, less work)\n"
+                        + "biomeCache=true\n"
+                        + "# landEdge: a player waits at the edge of land that is not made yet, instead of the whole server\n"
+                        + "landEdge=true\n"
+                        + "# log: write numbers to logs/wf_perf.log every 10 seconds\n"
+                        + "log=false\n");
+                }
+                return;
+            }
+            long m = Files.getLastModifiedTime(f).toMillis();
+            if (m == stamp) {
+                return;
+            }
+            stamp = m;
+            Properties p = new Properties();
+            try (Reader r = Files.newBufferedReader(f, StandardCharsets.UTF_8)) {
+                p.load(r);
+            }
+            biomeCache = !"false".equalsIgnoreCase(p.getProperty("biomeCache", "true").trim());
+            landEdge = !"false".equalsIgnoreCase(p.getProperty("landEdge", "true").trim());
+            verify = "true".equalsIgnoreCase(p.getProperty("verify", "false").trim());
+            log = "true".equalsIgnoreCase(p.getProperty("log", "false").trim());
+            write("settings: biomeCache=" + biomeCache + " landEdge=" + landEdge + " log=" + log + " verify=" + verify);
+        } catch (Exception e) {
+            // keep the last settings
+        }
+    }
+
+    public static void write(String line) {
+        if (!log) {
+            return;
+        }
+        try {
+            Files.writeString(FMLPaths.GAMEDIR.get().resolve("logs").resolve("wf_perf.log"),
+                LocalTime.now().truncatedTo(ChronoUnit.SECONDS) + " " + line + "\n",
+                StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+        } catch (IOException e) {
+            log = false;
+        }
+    }
+
+    /** Names the caller that made the server wait for a chunk: the first frames outside Minecraft's own chunk code. */
+    public static void waited(long nanos) {
+        StringBuilder b = new StringBuilder("SERVER waited ").append(ms(nanos)).append(" ms for a chunk:");
+        int n = 0;
+        for (StackTraceElement e : new Throwable().getStackTrace()) {
+            String c = e.getClassName();
+            if (c.startsWith("wf.tweaks.perf") || c.startsWith("com.llamalad7") || c.contains("ServerChunkCache") || c.contains("BlockableEventLoop")) {
+                continue;
+            }
+            b.append(n == 0 ? " " : " < ").append(c.substring(c.lastIndexOf('.') + 1)).append('.').append(e.getMethodName());
+            if (++n >= 60) {
+                break;
+            }
+        }
+        write(b.toString());
+    }
+
+    public static String ms(long nanos) {
+        return String.format(Locale.ROOT, "%.1f", nanos / 1e6);
+    }
+}
