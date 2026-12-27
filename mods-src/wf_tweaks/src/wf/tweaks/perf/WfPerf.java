@@ -22,6 +22,12 @@ public final class WfPerf {
     public static volatile boolean landEdge = true;
     /** Test only: every 32nd remembered lookup is worked out again and compared. */
     public static volatile boolean verify = false;
+    /** Test only: notes what slow frames were doing, to logs/wf_frames.log. */
+    public static volatile boolean frames = false;
+    /** Drops KubeJS's method lists of item and block classes once a minute (they are rebuilt when needed). */
+    public static volatile boolean rhinoTrim = true;
+    private static volatile long nextTrim;
+    private static String histo;
 
     private static volatile long nextRead;
     private static volatile long stamp = Long.MIN_VALUE;
@@ -36,6 +42,17 @@ public final class WfPerf {
             return;
         }
         nextRead = now + 5_000_000_000L;
+        if (rhinoTrim && (nextTrim == 0 || now - nextTrim >= 0)) {
+            nextTrim = now + 60_000_000_000L;
+            try {
+                int n = WfRhino.trim();
+                if (n > 0) {
+                    write("kubejs: dropped the method lists of " + n + " item and block classes");
+                }
+            } catch (Throwable t) {
+                rhinoTrim = false;
+            }
+        }
         try {
             Path f = FMLPaths.CONFIGDIR.get().resolve("wf_perf.properties");
             if (!Files.exists(f)) {
@@ -64,6 +81,13 @@ public final class WfPerf {
             landEdge = !"false".equalsIgnoreCase(p.getProperty("landEdge", "true").trim());
             verify = "true".equalsIgnoreCase(p.getProperty("verify", "false").trim());
             log = "true".equalsIgnoreCase(p.getProperty("log", "false").trim());
+            frames = "true".equalsIgnoreCase(p.getProperty("frames", "false").trim());
+            rhinoTrim = !"false".equalsIgnoreCase(p.getProperty("rhinoTrim", "true").trim());
+            String h = p.getProperty("histo", "").trim();
+            if (histo != null && !h.isEmpty() && !h.equals(histo)) {
+                WfHisto.dump(h);
+            }
+            histo = h;
             write("settings: biomeCache=" + biomeCache + " landEdge=" + landEdge + " log=" + log + " verify=" + verify);
         } catch (Exception e) {
             // keep the last settings

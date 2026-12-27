@@ -25,6 +25,7 @@ public final class WfPerfClient {
         if (!WfPerf.log || Minecraft.getInstance().level == null) {
             last = 0;
             n = 0;
+            WfFrameWatch.stop();
             return;
         }
         long now = System.nanoTime();
@@ -35,6 +36,7 @@ public final class WfPerfClient {
         }
         long d = now - last;
         last = now;
+        WfFrameWatch.frame(now, d);
         if (n < FRAMES.length) {
             FRAMES[n++] = d;
         }
