@@ -159,7 +159,6 @@
 	image.0569541E110EF960.title: "Seared Stone"
 	image.05A51641F3264B6B.title: "Moving Walkways"
 	image.072DE0010DBD17DE.title: "Capitals"
-	image.0749DAD5D74C74E6.title: "Garden and Bath"
 	image.076DFE5CEC0F12F9.title: "Attachments"
 	image.08B7D6E259073832.title: "Fish Suppers"
 	image.09581E84A7968635.title: "Fan Workshop"
@@ -219,7 +218,6 @@
 	image.24949CB4B3CB9320.title: "Reading the Numbers"
 	image.24CADFF3C36C9EE0.title: "Mystical Harness"
 	image.25D99EB065A9D969.title: "The Bridge"
-	image.26404F18239C349B.title: "Living Room"
 	image.2669A9505F7C979B.title: "Light Weapons"
 	image.26EB551907DEAA5A.title: "Opens the Gilded Age"
 	image.2716BFE76E5D7959.title: "Metal Seeds"
@@ -552,7 +550,7 @@
 	quest.2024AE42A1948575.quest_desc: ["Even more slots, for one netherite ingot on top of the steel upgrade."]
 	quest.2024AE42A1948575.title: "Netherite Tier"
 	quest.0762DFB2F05FC77E.title: "Pumpkin Milkshake"
-	quest.077670E19FBC014C.quest_desc: ["&eMrCrayfish's Furniture: Refurbished&r, &eAnother Furniture&r, &eLucky's Cozy Home&r and &eInteriors&r furnish a house properly. Some of it even works: fridges, stoves, sinks, doorbells."]
+	quest.077670E19FBC014C.quest_desc: ["&eMrCrayfish's Furniture: Refurbished&r and &eInteriors&r furnish a house properly. Some of it even works: fridges, stoves, sinks, doorbells."]
 	quest.077670E19FBC014C.quest_subtitle: "Tables, chairs and the kitchen sink"
 	quest.077670E19FBC014C.title: "Furnishing"
 	quest.07984BDB3FA072EA.quest_desc: ["Encases pipes and shafts."]
@@ -2631,7 +2629,7 @@
 	quest.709769E2296CC4CD.title: "Legs and Gears"
 	quest.70C71F6416E5A4C3.quest_desc: ["Seven cobblestones make four. They stack in layers, up to eight in a block, and every layer makes the block heavier. Use them to trim a ship that leans."]
 	quest.70C71F6416E5A4C3.title: "Ballast Stones"
-	quest.70E21D404D36EC82.quest_desc: ["Want a new look? Right-click a &6needle and thread&r to change your clothes, or a &6comb&r to change your hairstyle.", "", "To redo your whole character, right-click any &6wall mirror&r, or type &e/mca editor&r."]
+	quest.70E21D404D36EC82.quest_desc: ["Want a new look? Right-click a &6needle and thread&r to change your clothes, or a &6comb&r to change your hairstyle.", "", "To redo your whole character, sneak and right-click a &6bathroom basin&r with an empty hand, or type &e/mca editor&r."]
 	quest.70E21D404D36EC82.title: "A New Look"
 	quest.3BC26DBF34740209.quest_desc: [
 		"Requests and deliveries earn &emerchant XP&r, which climbs the ranks: &eRookie, Apprentice, Reliable, Express, Veteran, Elite, Master&r. Higher ranks unlock better requests, pay a little more on deliveries and add a bigger bonus when you bring goods to villagers for their &equests&r."
@@ -5118,8 +5116,6 @@ quest.7C1F823EF81F7C33.quest_desc: ["Nine metals from the pack's veins have a cr
 image.1B2D072738822006.title: "Fish by Water"
 	image.1E0B66DC5743884E.title: "Plumbing"
 	image.234B5885C58545B4.title: "Modern Furniture"
-	image.2F364300F0408F39.title: "Bits and Bobs"
-	image.3F0D8CFD37419F80.title: "Kitchen"
 	image.49372706C09D3C80.title: "Trophies"
 	image.587147EC0DD87CA7.title: "House Power"
 	image.6F681DC85F7E5091.title: "Outdoors"
@@ -5135,12 +5131,10 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.07FA9DAD94688E8D.title: "Combs of Essence"
 	quest.09BC593A2F97021B.quest_desc: ["Six planks. A place for paperwork."]
 	quest.09BC593A2F97021B.title: "Desk"
-	quest.0D32AFA1157CF2B9.quest_desc: ["Three white wool, a torch and a stick make three lamps."]
+	quest.0D32AFA1157CF2B9.quest_desc: ["Two planks, four redstone, four glowstone dust, a white wool and a dye. It runs on the house power."]
 	quest.0D32AFA1157CF2B9.title: "Table Lamp"
 	quest.0D802F93ED2701FA.quest_desc: ["The first trophy. The water starts to offer it after &e25 fish&r."]
 	quest.0D802F93ED2701FA.title: "The Copper Trophy"
-	quest.0E2B32339E39505D.quest_desc: ["One block of stone bricks and an iron nugget."]
-	quest.0E2B32339E39505D.title: "Washbasin"
 	quest.111F2D673124CA1A.quest_desc: ["One of every field crop: wheat, carrot, potato, beetroot, cabbage, tomato, onion, rice, corn, bell pepper, broccoli, cauliflower, garlic, sweet potato, turnip and zucchini."]
 	quest.111F2D673124CA1A.title: "A Full Larder"
 	quest.1340C9F67E42C224.quest_desc: ["The same again with imperium essence. Inferium crops give another half more on it."]
@@ -5151,10 +5145,6 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.150F3D32E6A64009.title: "Television"
 	quest.1512CDB3742484F3.quest_desc: ["Eight skin templates that come up on the line: bamboo, humble, iceborn, naturalist, slimed, obsidian, boner and magmaforged. The last two come out of Nether lava."]
 	quest.1512CDB3742484F3.title: "Skins from the Water"
-	quest.192EFBE375A2C4AD.quest_desc: ["Four white wool and two sticks make three. Other wool gives the other fifteen colours."]
-	quest.192EFBE375A2C4AD.title: "Curtains"
-	quest.1ADC379D57079854.quest_desc: ["Two stone brick blocks and an iron nugget. It can be built from many other stones, and from iron or gold."]
-	quest.1ADC379D57079854.title: "Bathtub"
 	quest.1D894B206FDC4F55.quest_desc: ["Nine iron, three copper and four redstone. It has a freezer as well, and the freezer needs power."]
 	quest.1D894B206FDC4F55.title: "Fridge"
 	quest.1E0B625B71943877.quest_desc: ["Four stone, four tertium essence and a gemstone of the same tier make three. Works up to 27 blocks below the crop."]
@@ -5163,7 +5153,7 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.20E63E5ED0EA292F.title: "Imperium Ingot"
 	quest.221868ED678ED3B5.quest_desc: ["The same again with tertium essence. Inferium crops give another half more on it."]
 	quest.221868ED678ED3B5.title: "Tertium Farmland"
-	quest.22740CCE4E5FE79A.quest_desc: ["A tall seat for the counter: two planks, five sticks and a white wool make three."]
+	quest.22740CCE4E5FE79A.quest_desc: ["A seat for the counter: three planks, eight wheat, a white wool and a dye."]
 	quest.22740CCE4E5FE79A.title: "Bar Stool"
 	quest.2392E50865E58CFE.quest_desc: ["One of everything a modern kitchen has: storage cabinet, stove, range hood, microwave and toaster, to go with the cabinetry, sink and fridge."]
 	quest.2392E50865E58CFE.title: "The Fitted Kitchen"
@@ -5193,8 +5183,6 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.3666DE973EEFA690.title: "Every Bobber"
 	quest.3769265E9CF87816.quest_desc: ["Four stone, four prudentium essence and a gemstone of the same tier make three. Works up to 18 blocks below the crop."]
 	quest.3769265E9CF87816.title: "Prudentium Accelerator"
-	quest.37E6FBDAAB389A88.quest_desc: ["Three brick blocks and five planks make three counters."]
-	quest.37E6FBDAAB389A88.title: "Kitchen Counter"
 	quest.3A9434EEC79F7C7B.quest_desc: ["A prosperity ingot and two tertium essence."]
 	quest.3A9434EEC79F7C7B.title: "Tertium Ingot"
 	quest.3C7B539D2132587B.quest_desc: ["&e500 fish&r, with ten different golden ones among them."]
@@ -5222,25 +5210,15 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.46CB3688783180B9.title: "Imperium Accelerator"
 	quest.48B8D7061BDE3FF8.quest_desc: ["Chipped has seven tables, and each one makes variants of its own blocks. Build the other six. The alchemy bench is the dear one: it takes a brewing stand and an enchanting table."]
 	quest.48B8D7061BDE3FF8.title: "Every Chipped Table"
-	quest.49965A4F949E081A.quest_desc: ["Two slabs and four stripped logs."]
-	quest.49965A4F949E081A.title: "Coffee Table"
-	quest.4C9274341E8FAE9D.quest_desc: ["Four slabs around a clock make three of them."]
-	quest.4C9274341E8FAE9D.title: "Wall Clock"
-	quest.4CC321A4BEA3C7F5.quest_desc: ["Two iron trapdoors, two screws and a chest. Right-click it to open."]
-	quest.4CC321A4BEA3C7F5.title: "Toolbox"
 	quest.4F11F274DD0C7594.quest_desc: ["The End has no water. These 9 are caught in the void itself."]
 	quest.4F11F274DD0C7594.title: "Fish from the Void"
 	quest.4FF664F944164786.quest_desc: ["The &eStarcatcher Guide&r lists every species and marks the ones you have caught. The quests around it sort them by water. Bring in one of each."]
 	quest.4FF664F944164786.quest_subtitle: "Every fish in the realm"
 	quest.4FF664F944164786.title: "The Fish Log"
-	quest.50348CE291BEE153.quest_desc: ["Eight planks around an amethyst shard make three."]
-	quest.50348CE291BEE153.title: "Wall Mirror"
 	quest.5113264CBC54AC70.quest_desc: ["Sixteen hooks. Most are the plain hook with something worked around it: stone, moss, chain, gold. The echoing hook takes echo shards, the shiny one diamonds."]
 	quest.5113264CBC54AC70.title: "Every Hook"
 	quest.51478155DE2A198A.quest_desc: ["A prosperity ingot and two supremium essence."]
 	quest.51478155DE2A198A.title: "Supremium Ingot"
-	quest.51AC64A2F49A7EEE.quest_desc: ["The same counter built around a cauldron."]
-	quest.51AC64A2F49A7EEE.title: "Sink Counter"
 	quest.526A838187088079.quest_desc: ["Eight baits, each bone meal and one other thing: moss, pink petals, dripstone, lily pads, gunpowder, sculk, a heart of the sea or a golden apple."]
 	quest.526A838187088079.title: "Every Bait"
 	quest.5455B0297D24AB34.quest_desc: ["Modern furniture is built at its own workbench: a stonecutter, a redstone block, an iron ingot, planks and slabs. Pick a piece from the list and it takes the materials from your inventory, its own storage or the chests beside it."]
@@ -5252,17 +5230,13 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.559193986FABA7E8.title: "The Emerald Trophy"
 	quest.55AC6FD2C97B1611.quest_desc: ["Every bee that nests wild in the overworld. Find it and look straight at it: that counts, no cage needed.", "", "Wood nests hold carpenter, blue banded and resin bees; stone holds mason and digger bees; sand, gravel and coarse dirt hold miners and leafcutters; snow holds sweat bees, sugar cane reed bees and the plains bumble bees."]
 	quest.55AC6FD2C97B1611.title: "Twelve Wild Bees"
-	quest.55F963C87101A09F.quest_desc: ["Eight blocks of wool and a screw each: light grey for the cat, brown for the cow, pink for the pig. Collect all three."]
-	quest.55F963C87101A09F.title: "Plush Friends"
 	quest.569F5F6CC4940D74.quest_desc: ["The best soil there is, one tier above supremium."]
 	quest.569F5F6CC4940D74.title: "Insanium Farmland"
-	quest.58DEB9441E8EC221.quest_desc: ["Five stone brick blocks make six pieces, and three more make four spouts."]
-	quest.58DEB9441E8EC221.title: "Garden Fountain"
 	quest.58E840B505A929CC.quest_desc: ["Eight planks and a white dye at the workbench. The painted kinds take the dye of their colour."]
 	quest.58E840B505A929CC.title: "Kitchen Cabinetry"
 	quest.5B55D0CB9D96105E.quest_desc: ["Four iron ingots, a bowl and bone meal. Right-click water to fill it, then hold it over the crops."]
 	quest.5B55D0CB9D96105E.title: "Watering Can"
-	quest.5C8966811C65CEDB.quest_desc: ["Four white wool over two slabs. The heart of a living room."]
+	quest.5C8966811C65CEDB.quest_desc: ["Six planks, sixteen wheat, two white wool and a dye at the workbench. The heart of a living room."]
 	quest.5C8966811C65CEDB.title: "Sofa"
 	quest.5D81DB7EC8CF7F67.quest_desc: ["Toilet, bath and basin, all built with quartz, planks, iron and copper at the workbench."]
 	quest.5D81DB7EC8CF7F67.title: "A Modern Bathroom"
@@ -5284,33 +5258,18 @@ image.1B2D072738822006.title: "Fish by Water"
 	quest.6A527F6F83C73910.title: "Awakened Accelerator"
 	quest.6C689D924D4E2AE5.quest_desc: ["The first tier: right-click plain farmland with inferium essence."]
 	quest.6C689D924D4E2AE5.title: "Inferium Farmland"
-	quest.6E02A1D6100A94D1.quest_desc: ["No special workbench needed: this branch is made in an ordinary crafting table. A bench takes three slabs and three sticks and makes three."]
-	quest.6E02A1D6100A94D1.quest_subtitle: "Planks, wool and a crafting table"
-	quest.6E02A1D6100A94D1.title: "Handmade Furniture"
-	quest.7033FE71E3832775.quest_desc: ["An iron ingot, a redstone lamp and a screw make two. They follow the day by themselves."]
-	quest.7033FE71E3832775.title: "Street Lantern"
 	quest.70C25568F3729999.quest_desc: ["18 fish that care more about the weather, the hour or one special biome than about the water."]
 	quest.70C25568F3729999.title: "Under Open Sky"
-	quest.70E72F5C21003801.quest_desc: ["The same counter built around a chest."]
-	quest.70E72F5C21003801.title: "Storage Counter"
-	quest.7129359C273DC4F3.quest_desc: ["Three iron nuggets make a screw. Lamps, toys and tools in this branch are held together with them."]
-	quest.7129359C273DC4F3.title: "Screws"
-	quest.7486F261E1AE2385.quest_desc: ["One white wool and four string."]
-	quest.7486F261E1AE2385.title: "Cushion"
 	quest.753D44375055004E.quest_desc: ["Everything inferium essence can grow: the four elements, wood, stone, deepslate, dirt, ice and inferium itself."]
 	quest.753D44375055004E.title: "Tier One: Every Seed"
 	quest.76AF26D937F38F7E.quest_desc: ["Bees with a job instead of a comb. Look at one of each.", "", "Lumber, quarry, rancher, farmer and cupid bees are bred, and JEI shows the pairs. A hopper on an ordinary bee makes a collector, a shulker shell on that makes a hoarder, and TNT makes a CreeBee."]
 	quest.76AF26D937F38F7E.title: "Eight Working Bees"
-	quest.7B5F811D5A2B4052.quest_desc: ["A wall clock on two planks makes three. This one ticks."]
-	quest.7B5F811D5A2B4052.title: "Grandfather Clock"
 	quest.7C5CF8FCB9BA60CA.quest_desc: ["All five flavours on one shelf: vanilla, chocolate, strawberry, glowberry and pumpkin."]
 	quest.7C5CF8FCB9BA60CA.title: "The Milkshake Bar"
 	quest.7D48790FB1183213.quest_desc: ["The harvester, the seed reprocessor, the soul extractor, the furnace and the enchanter. Most are built on the same machine frame."]
 	quest.7D48790FB1183213.title: "A Full Machine Room"
 	quest.7D86961C0A9FC173.quest_desc: ["The seventeen tertium seeds that grow metals, alloys and minerals."]
 	quest.7D86961C0A9FC173.title: "Tier Three: Every Resource"
-	quest.7E1D9CFCB44288B0.quest_desc: ["Three bricks and a string. For plants that like the view."]
-	quest.7E1D9CFCB44288B0.title: "Hanging Pot"
 	task.0D94148CCBE3EF25.title: "CreeBee"
 	task.0F1BD9F193E6E84C.title: "Mason Bee"
 	task.0F70688C7C9C87A8.title: "Chocolate Mining Bee"
@@ -5406,24 +5365,9 @@ quest.4E9EA6D1F2D48519.quest_desc: ["Every guide book Tinkers' Construct prints,
 	task.133B903FF8F203F9.title: "Any illumination casing"
 	task.6EC912FCBFEA8CA0.title: "Any walkway steps"
 	task.530E0C7F605464D4.title: "Any swing seat"
-	task.4FB67A909F851672.title: "Any bench"
 	task.4422DE6CA862370E.title: "Any sofa"
-	task.62245A371249297F.title: "Any coffee table"
 	task.64AE46C047C05535.title: "Any table lamp"
-	task.13732CDF5999A0E6.title: "Any curtain"
-	task.3AB5C9D1E272BB7A.title: "Any cushion"
-	task.7569B42A0B6B8605.title: "Any wall clock"
-	task.043CB4E47F344600.title: "Any grandfather clock"
-	task.7D633D66A2DD2BAA.title: "Any kitchen counter"
-	task.2F9946A1491D44F2.title: "Any storage counter"
-	task.05613176CBDCFA9D.title: "Any sink counter"
-	task.127AED1644650468.title: "Any tall stool"
-	task.7DD08AC6B5B587E1.title: "Any bathtub"
-	task.3F8C6050CB6613D5.title: "Any washbasin"
-	task.57DCFE92D3B3F354.title: "Any wall mirror"
-	task.6571523940A3D9D2.title: "Any fountain"
-	task.3686E4FFFCF5FAA5.title: "Any fountain spout"
-	task.7FBF4E0875C07F96.title: "Any hanging pot"
+	task.127AED1644650468.title: "Any stool"
 	task.0598383165D49EFE.title: "Any desk"
 	task.2C3DCFEE0AF37E1C.title: "Any kitchen cabinetry"
 	task.232A7FDFBA196984.title: "Any kitchen drawer"
