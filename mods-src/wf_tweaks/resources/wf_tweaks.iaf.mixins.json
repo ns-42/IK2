@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.iaf",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "SeaSerpentPoseCacheMixin",
+    "TabulaReloadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

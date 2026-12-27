@@ -125,7 +125,7 @@ public final class WfFrameWatch {
         }
         try {
             Path f = FMLPaths.GAMEDIR.get().resolve("logs").resolve("wf_frames.log");
-            Files.writeString(f, sb, StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+            Files.writeString(f, sb, StandardOpenOption.CREATE, written == 0 ? StandardOpenOption.TRUNCATE_EXISTING : StandardOpenOption.APPEND);
             written += sb.length();
         } catch (IOException e) {
             written = Long.MAX_VALUE / 2;

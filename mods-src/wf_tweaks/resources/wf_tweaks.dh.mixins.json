@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.dh",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DhChunkPosMixin",
+    "DhQueueLoopMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

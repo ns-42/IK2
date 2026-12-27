@@ -94,6 +94,7 @@ public final class WfPerfServer {
                 WfBiomeCache.HIT.sumThenReset(), WfBiomeCache.MISS.sumThenReset(), WfBiomeCache.OTHER.sumThenReset(),
                 WfBiomeCache.SAME.sumThenReset(), WfBiomeCache.DIFFERENT.sumThenReset(),
                 WfLandEdge.HELD.sumThenReset(), (r.totalMemory() - r.freeMemory()) >> 20));
+            WfAlloc.log();
             MADE.set(0);
             LOADED.set(0);
             since = now;

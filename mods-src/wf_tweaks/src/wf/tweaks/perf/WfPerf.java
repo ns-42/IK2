@@ -28,6 +28,7 @@ public final class WfPerf {
     public static volatile boolean rhinoTrim = true;
     private static volatile long nextTrim;
     private static String histo;
+    private static String jfr;
 
     private static volatile long nextRead;
     private static volatile long stamp = Long.MIN_VALUE;
@@ -88,6 +89,15 @@ public final class WfPerf {
                 WfHisto.dump(h);
             }
             histo = h;
+            String j = p.getProperty("jfr", "").trim();
+            if (jfr != null && !j.equals(jfr)) {
+                try {
+                    WfJfr.set(j);
+                } catch (Throwable t) {
+                    write("jfr: not available " + t);
+                }
+            }
+            jfr = j;
             write("settings: biomeCache=" + biomeCache + " landEdge=" + landEdge + " log=" + log + " verify=" + verify);
         } catch (Exception e) {
             // keep the last settings

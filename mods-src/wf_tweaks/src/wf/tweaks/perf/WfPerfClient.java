@@ -67,6 +67,7 @@ public final class WfPerfClient {
                 n * 1e9 / sum, worst * 1e9 / ws, WfPerf.ms(f[n / 2]), WfPerf.ms(f[n - 1]), a, b, n));
             n = 0;
             since = now;
+            WfAlloc.log();
         }
     }
 }
