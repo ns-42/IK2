@@ -18,6 +18,9 @@ public final class WfHandson {
     public static final Logger LOG = LoggerFactory.getLogger("wf_handson");
     public static final ResourceLocation STATION = ResourceLocation.fromNamespaceAndPath("craftingstation", "crafting_station");
     private static final ResourceLocation APOTH_TABLE = ResourceLocation.fromNamespaceAndPath("apothic_enchanting", "enchanting_table");
+    /** The Raven's table has a menu of its own: the same slots and offers, its Eterna, Quanta and Arcana set by hand in its window. */
+    private static final ResourceLocation RAVEN_TABLE = ResourceLocation.fromNamespaceAndPath("apothic_enchanting", "raven_enchanting_table");
+    private static final ResourceLocation APOTHIC_TABLE = ResourceLocation.fromNamespaceAndPath("apothic_enchanting", "apothic_enchanting_table");
     private static final String STATION_MENU = "com.leclowndu93150.craftingstationjei.menu.CraftingStationMenu";
     private static Boolean apoth;
 
@@ -31,15 +34,15 @@ public final class WfHandson {
 
     /** The menus a station takes beside vanilla's: the list with Visual Workbench's is the crafting table's, Easy Magic's the enchanting table's. */
     public static ResourceLocation[] menus(ResourceLocation[] names) {
-        ResourceLocation more = null;
+        ResourceLocation[] more = null;
         for (ResourceLocation name : names) {
-            if (name.getNamespace().equals("visualworkbench")) more = STATION;
-            if (name.getNamespace().equals("easymagic")) more = APOTH_TABLE;
+            if (name.getNamespace().equals("visualworkbench")) more = new ResourceLocation[] {STATION};
+            if (name.getNamespace().equals("easymagic")) more = new ResourceLocation[] {APOTH_TABLE, RAVEN_TABLE};
         }
         if (more == null) return names;
-        ResourceLocation[] all = java.util.Arrays.copyOf(names, names.length + 1);
-        all[names.length] = more;
-        LOG.info("[wf_handson] Hands-On takes the menu {}", more);
+        ResourceLocation[] all = java.util.Arrays.copyOf(names, names.length + more.length);
+        System.arraycopy(more, 0, all, names.length, more.length);
+        LOG.info("[wf_handson] Hands-On takes the menus {}", java.util.Arrays.toString(more));
         return all;
     }
 
@@ -51,8 +54,14 @@ public final class WfHandson {
             return id.equals(STATION) && !player.isShiftKeyDown() && !Sides.any(player.level(), pos, player);
         }
         if (id.getNamespace().equals("tconstruct")) return false;
-        if (state.is(Blocks.ENCHANTING_TABLE) && apoth()) return !player.isShiftKeyDown();
+        if (apothTable(state) || state.is(Blocks.ENCHANTING_TABLE) && apoth()) return !player.isShiftKeyDown();
         return true;
+    }
+
+    /** Apothic Enchanting's own two tables beside the plain one. */
+    public static boolean apothTable(BlockState state) {
+        ResourceLocation id = BuiltInRegistries.BLOCK.getKey(state.getBlock());
+        return id.equals(APOTHIC_TABLE) || id.equals(RAVEN_TABLE);
     }
 
     public static boolean station(BlockState state) {

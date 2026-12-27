@@ -4,6 +4,7 @@ import dev.shadowsoffire.apothic_enchanting.payloads.CluePayload;
 import dev.shadowsoffire.apothic_enchanting.payloads.StatsPayload;
 import dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentMenu;
 import dev.shadowsoffire.apothic_enchanting.table.EnchantmentTableStats;
+import dev.shadowsoffire.apothic_enchanting.table.RavenEnchantmentMenu;
 import dev.shadowsoffire.apothic_enchanting.table.infusion.InfusionRecipe;
 import java.util.ArrayList;
 import java.util.List;
@@ -78,6 +79,11 @@ public final class ApothView {
     public static MutableComponent[] foot() {
         LocalPlayer player = Minecraft.getInstance().player;
         if (player == null || !open()) return null;
+        // The Raven's table always tells: its three are what the player set, and at nought it offers nothing.
+        if (player.containerMenu instanceof RavenEnchantmentMenu raven) {
+            return new MutableComponent[] {line("eterna", String.valueOf(raven.getRavenStats().eterna())),
+                    line("quanta", raven.getRavenStats().quanta() + "%"), line("arcana", raven.getRavenStats().arcana() + "%")};
+        }
         float eterna = stats.eterna(player);
         if (eterna <= 0.0F && stats.quanta() <= 0.0F && stats.arcana() <= 0.0F) return null;
         return new MutableComponent[] {line("eterna", number(eterna)), line("quanta", number(stats.quanta()) + "%"),

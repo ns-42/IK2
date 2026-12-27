@@ -5,7 +5,9 @@ import net.minecraft.resources.ResourceLocation;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import wf.handson.WfHandson;
 
 @Pseudo
@@ -15,6 +17,11 @@ abstract class StationsMixin {
             target = "Lcom/pockyl/diegesis/api/station/MenuBinding$Builder;alsoAccepts([Lnet/minecraft/resources/ResourceLocation;)Lcom/pockyl/diegesis/api/station/MenuBinding$Builder;"))
     private static ResourceLocation[] wfhandson$menus(ResourceLocation[] names) {
         return WfHandson.menus(names);
+    }
+
+    @Inject(method = "init", at = @At("TAIL"), remap = false)
+    private static void wfhandson$looks(CallbackInfo ci) {
+        if (WfHandson.apoth()) wf.handson.TableLook.add();
     }
 
     @ModifyArg(method = "init", remap = false, at = @At(value = "INVOKE", remap = false,
