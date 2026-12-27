@@ -56,7 +56,7 @@
 	# Range: 1 ~ 64
 	reconcileChunkReadsPerTick = 4
 	#Structure tags or structure ids treated as generated villages. A leading # is optional.
-	villageStructureTags = ["minecraft:village"]
+	villageStructureTags = ["wf_tweaks:mca_villages"]
 	#Village POIs closer than this, horizontally, belong to one cluster.
 	# Default: 40
 	# Range: 8 ~ 128

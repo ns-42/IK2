@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.kingdoms",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "KingdomsPoiVillagesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
