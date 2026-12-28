@@ -292,6 +292,22 @@
     {
       "id": "naturalist:blobfish",
       "required": false
+    },
+    {
+      "id": "hybrid_aquatic:anglerfish",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:piranha",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:starfish",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:giant_isopod",
+      "required": false
     }
   ]
 }
