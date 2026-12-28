@@ -465,40 +465,59 @@ public final class WfHprof {
             return;
         }
         w.println();
-        w.println("who owns those weak references:");
-        walks = 1;
-        seen[0] = new LongMap(1 << 16);
-        frontier[0] = new LongMap(1 << 12);
-        for (int i = 0; i < weak.keys.length; i++) {
-            if (weak.keys[i] != 0) {
-                seen[0].put(weak.keys[i], 0, weak.cls[i], 0);
-                frontier[0].put(weak.keys[i], 0, weak.cls[i], 0);
+        w.println("who owns those weak references, from OUTSIDE the old world (one walk per kind; holders that are part of the");
+        w.println("old world are not followed, so what is listed here is what live code can still reach and ask):");
+        int nk = Math.min(14, kinds.size());
+        Map<String, Integer> kindIndex = new HashMap<>();
+        String[] wl = new String[nk];
+        walks = nk;
+        seen = new LongMap[nk];
+        frontier = new LongMap[nk];
+        next = new LongMap[nk];
+        for (int k = 0; k < nk; k++) {
+            kindIndex.put(kinds.get(k).getKey(), k);
+            wl[k] = "a WEAK reference of the kind  " + kinds.get(k).getKey();
+            seen[k] = new LongMap(1 << 12);
+            frontier[k] = new LongMap(1 << 12);
+        }
+        for (int i2 = 0; i2 < weak.keys.length; i2++) {
+            if (weak.keys[i2] != 0) {
+                int j2 = closure.find(weak.vals[i2]);
+                Integer k = kindIndex.get(className(weak.cls[i2]) + "  ->  " + (closure.keys[j2] == weak.vals[i2] ? className(closure.cls[j2]) : "?"));
+                if (k != null) {
+                    seen[k].put(weak.keys[i2], 0, weak.cls[i2], 0);
+                    frontier[k].put(weak.keys[i2], 0, weak.cls[i2], 0);
+                }
             }
         }
-        label[0] = "a WEAK reference";
+        skipIsland = closure;
         hits.clear();
         found.clear();
         count.clear();
         printed = 0;
-        for (int pass = 4; pass < 22; pass++) {
-            long looked = frontier[0].size;
-            for (int i = 0; i < frontier[0].keys.length; i++) {
-                long o = frontier[0].keys[i];
-                if (o == 0) {
-                    continue;
+        boolean[] owned = new boolean[nk];
+        for (int pass = 4; pass < 30; pass++) {
+            long looked = 0;
+            for (int k = 0; k < nk; k++) {
+                looked += frontier[k].size;
+                for (int i2 = 0; i2 < frontier[k].keys.length; i2++) {
+                    long o = frontier[k].keys[i2];
+                    if (o == 0) {
+                        continue;
+                    }
+                    if (frameRoots.has(o)) {
+                        long v = frameRoots.get(o);
+                        hits.add(new long[] {1, o, v >>> 32, (int) v, 0, 0, k});
+                    }
+                    if (jniRoots.has(o)) {
+                        hits.add(new long[] {2, o, 0, 0, 0, 0, k});
+                    }
+                    if (otherRoots.has(o)) {
+                        hits.add(new long[] {10 + otherRoots.get(o), o, 0, 0, 0, 0, k});
+                    }
                 }
-                if (frameRoots.has(o)) {
-                    long v = frameRoots.get(o);
-                    hits.add(new long[] {1, o, v >>> 32, (int) v, 0, 0, 0});
-                }
-                if (jniRoots.has(o)) {
-                    hits.add(new long[] {2, o, 0, 0, 0, 0, 0});
-                }
-                if (otherRoots.has(o)) {
-                    hits.add(new long[] {10 + otherRoots.get(o), o, 0, 0, 0, 0, 0});
-                }
+                next[k] = new LongMap(1 << 12);
             }
-            next[0] = new LongMap(1 << 12);
             if (looked == 0) {
                 break;
             }
@@ -507,21 +526,41 @@ public final class WfHprof {
             for (long[] sh : staticHits) {
                 hits.add(new long[] {3, sh[2], 0, 0, sh[0], sh[1], sh[3]});
             }
-            w.println("weak pass " + (pass - 3) + ": looked for holders of " + looked + " objects, found " + next[0].size + " new, " + seen[0].size
+            long fresh = 0;
+            long all = 0;
+            for (int k = 0; k < nk; k++) {
+                fresh += next[k].size;
+                all += seen[k].size;
+                frontier[k] = next[k];
+            }
+            w.println("weak pass " + (pass - 3) + ": looked for holders of " + looked + " objects, found " + fresh + " new, " + all
                 + " in all  (" + (System.currentTimeMillis() - t0) / 1000 + " s)");
-            frontier[0] = next[0];
-            printed = report(w, hits, printed, label, pass, found, count);
-            if (seen[0].size > 3_000_000 || next[0].size > 1_000_000) {
+            for (int n = printed; n < hits.size(); n++) {
+                owned[(int) hits.get(n)[6]] = true;
+            }
+            printed = report(w, hits, printed, wl, pass, found, count);
+            w.flush();
+            if (all > 3_000_000 || fresh > 1_000_000) {
                 w.println("stopping: reached the objects that everything hangs on");
                 break;
             }
         }
+        skipIsland = null;
         w.println();
-        w.println("how many weak references each root owns (directly or not):");
+        w.println("summary, per kind of weak reference:");
+        for (int k = 0; k < nk; k++) {
+            w.println("   " + (owned[k] ? "reachable from outside (see the roots above)" : "owned only by the old world itself       ") + "   "
+                + kinds.get(k).getValue()[0] + "x  " + kinds.get(k).getKey());
+        }
+        w.println();
+        w.println("roots found (how often each was reached):");
         for (Map.Entry<String, int[]> e : count.entrySet()) {
             w.println("   " + e.getValue()[0] + "x  " + e.getKey());
         }
     }
+
+    /** While set, holders that are in this set (the old world) are not followed. */
+    private static LongMap skipIsland;
 
     private static LongMap closure;
     private static LongMap weak;
@@ -767,7 +806,7 @@ public final class WfHprof {
                                 continue;
                             }
                             for (int k = 0; k < walks; k++) {
-                                if (frontier[k].has(v) && !seen[k].has(o) && !weakReferent(c, i)) {
+                                if (frontier[k].has(v) && !seen[k].has(o) && !weakReferent(c, i) && (skipIsland == null || !skipIsland.has(o))) {
                                     seen[k].put(o, v, cid, c.refName[i]);
                                     next[k].put(o, v, cid, c.refName[i]);
                                 }
@@ -793,7 +832,7 @@ public final class WfHprof {
                             continue;
                         }
                         for (int k = 0; k < walks; k++) {
-                            if (frontier[k].has(v) && !seen[k].has(o)) {
+                            if (frontier[k].has(v) && !seen[k].has(o) && (skipIsland == null || !skipIsland.has(o))) {
                                 seen[k].put(o, v, ecid, -1);
                                 next[k].put(o, v, ecid, -1);
                             }
