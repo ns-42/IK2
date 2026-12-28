@@ -284,6 +284,14 @@
     {
       "id": "naturalist:rhino",
       "required": false
+    },
+    {
+      "id": "hybrid_aquatic:blobfish",
+      "required": false
+    },
+    {
+      "id": "naturalist:blobfish",
+      "required": false
     }
   ]
 }
