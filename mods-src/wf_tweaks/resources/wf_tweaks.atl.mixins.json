@@ -3,10 +3,11 @@
   "minVersion": "0.8",
   "package": "wf.tweaks.mixin.atl",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [
-    "AtlTrackingMixin"
-  ],
+  "mixins": [],
   "injectors": {
     "defaultRequire": 0
-  }
+  },
+  "client": [
+    "AtlTrackingMixin"
+  ]
 }
