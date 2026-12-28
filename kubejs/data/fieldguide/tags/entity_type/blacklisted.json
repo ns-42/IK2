@@ -294,6 +294,10 @@
       "required": false
     },
     {
+      "id": "naturalist:great_white_shark",
+      "required": false
+    },
+    {
       "id": "hybrid_aquatic:anglerfish",
       "required": false
     },
