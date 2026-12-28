@@ -344,6 +344,54 @@
     {
       "id": "hybrid_aquatic:otter",
       "required": false
+    },
+    {
+      "id": "naturalist:ray",
+      "required": false
+    },
+    {
+      "id": "minecraft:creeper",
+      "required": false
+    },
+    {
+      "id": "minecraft:phantom",
+      "required": false
+    },
+    {
+      "id": "irons_artifice:illificer",
+      "required": false
+    },
+    {
+      "id": "knightsheraldry:craftman",
+      "required": false
+    },
+    {
+      "id": "supplementaries:plunderer",
+      "required": false
+    },
+    {
+      "id": "quark:forgotten",
+      "required": false
+    },
+    {
+      "id": "quark:stoneling",
+      "required": false
+    },
+    {
+      "id": "quark:toretoise",
+      "required": false
+    },
+    {
+      "id": "quark:wraith",
+      "required": false
+    },
+    {
+      "id": "minecraft:villager",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_villager",
+      "required": false
     }
   ]
 }
