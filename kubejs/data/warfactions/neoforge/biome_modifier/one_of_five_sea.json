@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "entity_types": [
+    "hybrid_aquatic:comb_jelly",
+    "hybrid_aquatic:giant_squid",
+    "hybrid_aquatic:hammerhead_shark",
+    "hybrid_aquatic:frilled_shark",
+    "hybrid_aquatic:orca"
+  ]
+}

@@ -308,6 +308,26 @@
     {
       "id": "hybrid_aquatic:giant_isopod",
       "required": false
+    },
+    {
+      "id": "hybrid_aquatic:comb_jelly",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:giant_squid",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:hammerhead_shark",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:frilled_shark",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:orca",
+      "required": false
     }
   ]
 }

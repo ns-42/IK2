@@ -551,7 +551,7 @@
 			shape: "square"
 			size: 1.0d
 			tasks: [{
-				entity: "hybrid_aquatic:hammerhead_shark"
+				entity: "alexsmobs:hammerhead_shark"
 				entityTypeTag: "warfactions:hunt/hammerhead"
 				id: "16D6C41DB16BB52E"
 				type: "kill"
