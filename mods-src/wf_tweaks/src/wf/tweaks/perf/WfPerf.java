@@ -31,6 +31,7 @@ public final class WfPerf {
     private static String jfr;
     private static String leaks;
     private static String heapwho;
+    private static String entities;
 
     private static volatile long nextRead;
     private static volatile long stamp = Long.MIN_VALUE;
@@ -101,6 +102,11 @@ public final class WfPerf {
                 wf.tweaks.leaks.WfHeapWho.run(hw);
             }
             heapwho = hw;
+            String en = p.getProperty("entities", "").trim();
+            if (entities != null && !en.isEmpty() && !en.equals(entities)) {
+                WfEntities.dump(en);
+            }
+            entities = en;
             String lk = p.getProperty("leaks", "").trim();
             if (leaks != null && !lk.isEmpty() && !lk.equals(leaks)) {
                 wf.tweaks.leaks.WfLeakFinder.run(lk);

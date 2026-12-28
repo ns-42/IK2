@@ -3450,7 +3450,7 @@
 	quest.57CEB62ECF280D46.title: "Rose Gold"
 	quest.57D875A864E75490.quest_desc: ["Puts your own experience into a tank."]
 	quest.57D875A864E75490.title: "Experience Hatch"
-	quest.57D8D54F86CA17BD.quest_desc: ["&eNaturalist&r fills the world with deer, bears, boars, snakes, lions, birds and more, many of them good hunting. &eCritters \\& Companions&r adds otters, ferrets, red pandas, koi and dragonflies. &eHybrid Aquatic&r fills the seas. &eAlex's Mobs&r brings stranger beasts, and its &eAnimal Dictionary&r, which this quest gives you, describes them."]
+	quest.57D8D54F86CA17BD.quest_desc: ["&eNaturalist&r fills the world with deer, bears, boars, snakes, lions, birds and more, many of them good hunting. &eCritters \\& Companions&r adds otters, ferrets, red pandas, koi and dragonflies. &eHybrid Aquatic&r fills the seas. &eAlex's Mobs&r brings stranger beasts. The &eField Guide&r this quest gives you keeps a page for every one of them, whichever of these it comes from."]
 	quest.57D8D54F86CA17BD.quest_subtitle: "Naturalist, Critters \\& Companions"
 	quest.57D8D54F86CA17BD.title: "Beasts of the Land"
 	quest.57E3F1302E40F82E.quest_desc: ["The next step up."]
@@ -6085,8 +6085,8 @@ chapter.14D5A4B50E073036.chapter_subtitle: ["The dead, slimes, goblins, trolls, 
 	quest.4115ACC77D3114B5.title: "A Better Reel"
 	quest.3637187F7B989C84.quest_desc: ["Four string, honeycomb and a stick. It holds the big ones that string would lose."]
 	quest.3637187F7B989C84.title: "Braided Line"
-	quest.6B4B7CCC49F471D0.title: "The Animal Dictionary"
-	quest.6B4B7CCC49F471D0.quest_desc: ["A book on the stranger animals of the world. Craft it from a book, green dye and something an animal left behind: a raccoon tail, a roadrunner feather, a moose antler, bear fur. JEI lists them all.", "", "From here you can learn animals by sight, win a few over, and see what they give."]
+	quest.6B4B7CCC49F471D0.title: "The Field Guide"
+	quest.6B4B7CCC49F471D0.quest_desc: ["One book for every animal, monster and plant in the world. Craft it from a book and a spyglass, then make a second spyglass: two copper ingots under an amethyst shard.", "", "Watch a creature through the spyglass until the scan finishes and its page fills in, with where it lives and what it drops. Bosses only get their page once you have beaten them. Open the book by using it, with the button in your inventory, or with &eB&r.", "", "From here you can learn animals by sight, win a few over, and see what they give."]
 	quest.65446C3988E93E92.title: "The Farmyard"
 	quest.65446C3988E93E92.quest_desc: ["Learn animals by looking at them. Start with the easy four.", "", "Walk up to one, within arm's reach, and look straight at it. That counts; nothing has to be caught or hurt."]
 	quest.248D12B63BDAE3A6.title: "Woods and Hills"
@@ -6254,4 +6254,17 @@ chapter.14D5A4B50E073036.chapter_subtitle: ["The dead, slimes, goblins, trolls, 
 	quest.07F9F272A05051FE.title: "Mechanic's Wrench"
 	quest.5EE89BCDCD6EFC36.quest_desc: ["A driver's seat with five keys of its own: forward, back, left, right and jump. Sneak and right-click it to give each key a Redstone Link frequency, then drive from where you sit."]
 	quest.5EE89BCDCD6EFC36.title: "Racing Bucket Seat"
+	quest.175D784F63F2A4D1.quest_desc: ["Hold a spyglass on any animal or monster for a second, from up to sixty blocks away. When the scan finishes, the creature gets its page in the Field Guide."]
+	quest.175D784F63F2A4D1.title: "First Sighting"
+	quest.77208CA854EDDE32.quest_desc: ["Scan a creature from no more than two blocks away. Start with something that does not bite."]
+	quest.77208CA854EDDE32.title: "Up Close"
+	quest.5B95BA340B8D8499.quest_desc: ["Scan a creature while it is on fire. Zombies and skeletons caught by the sunrise are the cheap way."]
+	quest.5B95BA340B8D8499.title: "Still Burning"
+	quest.6E4BD6EEBD8043C2.quest_desc: ["Scan a creature, then kill it within ten seconds."]
+	quest.6E4BD6EEBD8043C2.title: "Known and Gone"
+	quest.0A7BDDA342D4A630.quest_desc: ["Scan an Enderman. Meeting its eyes through a spyglass still counts as staring, so aim low or wear a carved pumpkin."]
+	quest.0A7BDDA342D4A630.title: "Staring Contest"
+	quest.3C001647CC4D5DBB.quest_desc: ["Scan a creature that is invisible. A Splash Potion of Invisibility thrown at an animal will do, if you remember where it stood."]
+	quest.3C001647CC4D5DBB.title: "Unseen"
+	image.48F1DF1BC30009FE.title: "With a Spyglass"
 }

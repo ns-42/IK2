@@ -272,6 +272,7 @@ The jars are not in this repository. Get each mod from its own page.
 | Faster Ladder Climbing | 0.2.14 | `fasterladderclimbing-0.2.14.jar` |
 | FastLeafDecay | 35 | `fastleafdecay-35.jar` |
 | Ferrite Core | 7.0.3 | `ferritecore-7.0.3-neoforge.jar` |
+| Field Guide | 1.27.6+1.21.1 | `fieldguide-1.27.6-1.21.1-neoforge.jar` |
 | Finally Useful Stonecutter | 1.1 | `finally_useful_stonecutter-1.1.jar` |
 | Flerovium | 1.2.1 | `flerovium-neoforge-1.21.1-1.2.1-all.jar` |
 | flib | 0.2.9 | `flib-1.21.1-0.2.9.jar` |
@@ -322,6 +323,7 @@ The jars are not in this repository. Get each mod from its own page.
 | Iceberg | 1.3.3 | `Iceberg-1.21.1-neoforge-1.3.3.jar` |
 | ImmediatelyFast | 1.6.15+1.21.1 | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` |
 | Immersive Melodies | 0.8.6+1.21.1 | `immersive_melodies-neoforge-0.8.6-1.21.1.jar` |
+| Immersive Overlays | 1.8.10+1.21.1 | `immersiveoverlays-1.8.10-1.21.1-neoforge.jar` |
 | Immersive Painting Blocks | 1.0.1 | `imb-1.0.1.jar` |
 | Immersive Paintings | 0.8.2 | `immersive_paintings-neoforge-1.21.1-0.8.2.jar` |
 | ImprovedPillagerOutpost | 5 | `ImprovedPillagerOutpost-v5.jar` |
@@ -342,6 +344,7 @@ The jars are not in this repository. Get each mod from its own page.
 | Iron's Arms 'n Artifice | 1.21.1-1.2.0 | `irons_artifice-1.21.1-1.2.0.jar` |
 | Iron's Lib | 1.21.1-2.4.0 | `irons_lib-1.21.1-2.4.0.jar` |
 | Iron's Spells 'n Spellbooks | 1.21.1-3.16.4 | `irons_spellbooks-1.21.1-3.16.4.jar` |
+| Item Descriptions | 2.8.0+1.21.1 | `item_descriptions-2.8.0+1.21.1-neoforge.jar` |
 | Item Obliterator | 2.3.0 | `Item-Obliterator-NeoForge-MC1.21.1-2.3.0.jar` |
 | ItemPhysic | 1.8.17 | `ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar` |
 | Ixeris | 4.7.1+1.21.1-neoforge | `Ixeris-4.7.1-1.21.1-neoforge.jar` |
@@ -520,6 +523,7 @@ The jars are not in this repository. Get each mod from its own page.
 | Sound of Rain | 0.6.1 | `soundofrain-0.6.1.jar` |
 | Sound Physics Remastered | 1.21.1-1.5.2 | `sound-physics-remastered-neoforge-1.21.1-1.5.2.jar` |
 | spark | 1.10.124 | `spark-1.10.124-neoforge.jar` |
+| Spell Descriptions | 1.0.0 | `spell_descriptions-1.21.1-1.0.0.jar` |
 | Starcatcher | 6.3.1-NEOFORGE-1.21.1 | `starcatcher-6.3.1-NEOFORGE-1.21.1.jar` |
 | Starcatcher's Delight | 4.0-NEOFORGE-1.21.1 | `starcatcher_delight-4.0-NEOFORGE-1.21.1.jar` |
 | starterkitSophisticatedbackpacks | 1.0.0 | `starterkitsophisticatedbackpacks-1.0.0-neoforge-1.21.1.jar` |

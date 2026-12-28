@@ -4,7 +4,7 @@
 	filename: "animals"
 	group: "372D8EE76C35DB8C"
 	icon: {
-		id: "alexsmobs:animal_dictionary"
+		id: "fieldguide:field_guide"
 	}
 	id: "20909E7F297ED1FC"
 	images: [
@@ -133,6 +133,31 @@
 			x: 8.4d
 			y: -4.95d
 		}
+		{
+			click_action: "none:"
+			height: 0.7233d
+			id: "1590F51E1D1053BD"
+			image: "wf_core:textures/quests/look/sign_3.png"
+			order: -1
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.27d
+			x: 6.4d
+			y: -8.2d
+		}
+		{
+			click_action: "none:"
+			height: 0.3333d
+			id: "48F1DF1BC30009FE"
+			image: "wf_core:textures/quests/title_blank.png"
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.92d
+			x: 6.4d
+			y: -8.2d
+		}
 	]
 	order_index: 5
 	quest_links: [ ]
@@ -141,7 +166,7 @@
 			dependencies: ["3224D0D3704B54B5"]
 			hide_dependency_lines: false
 			icon: {
-				id: "alexsmobs:animal_dictionary"
+				id: "fieldguide:field_guide"
 			}
 			id: "6B4B7CCC49F471D0"
 			rewards: [
@@ -160,7 +185,7 @@
 			size: 1.75d
 			tasks: [{
 				id: "3ED45405DD7C5B4C"
-				item: { count: 1, id: "alexsmobs:animal_dictionary" }
+				item: { count: 1, id: "fieldguide:field_guide" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -3210,6 +3235,209 @@
 			}]
 			x: 10.4d
 			y: 3.6d
+		}
+		{
+			dependencies: ["6B4B7CCC49F471D0"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "175D784F63F2A4D1"
+			rewards: [
+				{
+					id: "79C4CF191B67D3FE"
+					table_id: 3821938937063324196L
+					type: "random"
+				}
+				{
+					id: "50C281D40186D52C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "fieldguide:first_discovery"
+				criterion: ""
+				icon: {
+					id: "minecraft:spyglass"
+				}
+				id: "462A50931DD1132A"
+				type: "advancement"
+			}]
+			x: 3.4d
+			y: -2.6d
+		}
+		{
+			dependencies: ["175D784F63F2A4D1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "77208CA854EDDE32"
+			optional: true
+			rewards: [
+				{
+					id: "6F1E4FD42FBB68F4"
+					table_id: 3821938937063324196L
+					type: "random"
+				}
+				{
+					id: "3488DE23E6FF5BCE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				advancement: "fieldguide:gem_alert"
+				criterion: ""
+				icon: {
+					id: "minecraft:amethyst_shard"
+				}
+				id: "6784ACDD3F0F73F6"
+				type: "advancement"
+			}]
+			x: 3.4d
+			y: -4.6d
+		}
+		{
+			dependencies: ["77208CA854EDDE32"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "5B95BA340B8D8499"
+			optional: true
+			rewards: [
+				{
+					id: "2D15095724FCA07D"
+					table_id: 3821938937063324196L
+					type: "random"
+				}
+				{
+					id: "20401CA78CF7B813"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				advancement: "fieldguide:let_him_cook"
+				criterion: ""
+				icon: {
+					id: "minecraft:flint_and_steel"
+				}
+				id: "0F823C22B9A96685"
+				type: "advancement"
+			}]
+			x: 3.4d
+			y: -6.4d
+		}
+		{
+			dependencies: ["5B95BA340B8D8499"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "6E4BD6EEBD8043C2"
+			optional: true
+			rewards: [
+				{
+					id: "6AC0D4882FE92141"
+					table_id: 3821938937063324196L
+					type: "random"
+				}
+				{
+					id: "2C66209E8633CB79"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				advancement: "fieldguide:quick_review"
+				criterion: ""
+				icon: {
+					id: "minecraft:rotten_flesh"
+				}
+				id: "49C06F45C4F273D5"
+				type: "advancement"
+			}]
+			x: 3.4d
+			y: -8.2d
+		}
+		{
+			dependencies: ["175D784F63F2A4D1"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "0A7BDDA342D4A630"
+			optional: true
+			rewards: [
+				{
+					id: "7E52CECDAB593DE7"
+					table_id: 3821938937063324196L
+					type: "random"
+				}
+				{
+					id: "385F07373B240C49"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				advancement: "fieldguide:enderman_scan"
+				criterion: ""
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "23DBE1B16BF13084"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: -4.6d
+		}
+		{
+			dependencies: ["0A7BDDA342D4A630"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:fermented_spider_eye"
+			}
+			id: "3C001647CC4D5DBB"
+			optional: true
+			rewards: [
+				{
+					id: "16302D3AE25CFED1"
+					table_id: 3821938937063324196L
+					type: "random"
+				}
+				{
+					id: "172B4330B363827B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				advancement: "fieldguide:invisible_scan"
+				criterion: ""
+				icon: {
+					id: "minecraft:fermented_spider_eye"
+				}
+				id: "46CB8D095564B75C"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: -6.4d
 		}
 	]
 }
