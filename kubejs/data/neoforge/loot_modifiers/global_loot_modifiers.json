@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "entries": [
+  "tcompat:ambrogen",
+  "warfactions:meat_elephant",
+  "warfactions:meat_rhino",
+  "warfactions:meat_primate",
+  "warfactions:meat_endergrade",
+  "warfactions:meat_big_cat",
+  "warfactions:meat_bear",
+  "warfactions:meat_wolf",
+  "warfactions:meat_bushmeat",
+  "warfactions:meat_emu",
+  "warfactions:meat_game_bird",
+  "warfactions:meat_shark",
+  "warfactions:meat_tentacles",
+  "warfactions:meat_reptile",
+  "warfactions:meat_turtle",
+  "warfactions:meat_seal",
+  "warfactions:meat_frog",
+  "warfactions:meat_small_fish",
+  "warfactions:meat_whale",
+  "warfactions:meat_bison",
+  "warfactions:meat_bunfungus",
+  "warfactions:meat_gazelle",
+  "warfactions:meat_tusklin",
+  "warfactions:pair_crab_quark",
+  "warfactions:pair_crab_naturalist",
+  "warfactions:pair_dragonfly_naturalist",
+  "warfactions:pair_dragonfly_critters",
+  "warfactions:pair_lobster_claw"
+ ]
+}

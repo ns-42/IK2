@@ -1,0 +1,27 @@
+{
+ "type": "neoforge:add_table",
+ "conditions": [
+  {
+   "condition": "minecraft:any_of",
+   "terms": [
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "alexsmobs:entities/grizzly_bear"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "alexsmobs:entities/sea_bear"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "alexsmobs:entities/dropbear"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "naturalist:entities/bear"
+    }
+   ]
+  }
+ ],
+ "table": "warfactions:meat/bear"
+}

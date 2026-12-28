@@ -328,6 +328,18 @@
     {
       "id": "hybrid_aquatic:orca",
       "required": false
+    },
+    {
+      "id": "hybrid_aquatic:flying_fish",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:lobster",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:otter",
+      "required": false
     }
   ]
 }
