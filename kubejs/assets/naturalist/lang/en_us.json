@@ -41,5 +41,12 @@
   "naturalist.subtitles.entity.blobfish.flop": "Blob Sculpin flops",
   "naturalist.subtitles.entity.blobfish.swim": "Blob Sculpin swims",
   "naturalist.subtitles.entity.blobfish.hurt": "Blob Sculpin hurts",
-  "naturalist.subtitles.entity.blobfish.death": "Blob Sculpin dies"
+  "naturalist.subtitles.entity.blobfish.death": "Blob Sculpin dies",
+  "entity.naturalist.snail": "Small Snail",
+  "item.naturalist.snail": "Small Snail",
+  "item.naturalist.snail_spawn_egg": "Small Snail Spawn Egg",
+  "naturalist.subtitles.entity.snail.ambient": "Small Snail squelches",
+  "naturalist.subtitles.entity.snail.crush": "Small Snail crushes",
+  "naturalist.subtitles.entity.snail.hurt": "Small Snail hurts",
+  "naturalist.subtitles.entity.snail.move": "Small Snail inches"
 }
