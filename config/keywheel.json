@@ -11,9 +11,36 @@
       "active": 0,
       "pages": [
         {
-          "name": "Map \u0026 Tools",
+          "name": "Tools",
+          "icon": "minecraft:iron_pickaxe",
+          "count": 4,
+          "slots": {
+            "0": {
+              "keybind": "oreexcavation.key.shape_toggle",
+              "label": "Excavation|shape",
+              "icon": "minecraft:iron_shovel"
+            },
+            "1": {
+              "keybind": "oreexcavation.key.shape_edit",
+              "label": "Edit dig|shapes",
+              "icon": "minecraft:diamond_shovel"
+            },
+            "2": {
+              "keybind": "keybinds.bettercombat.toggle_mine_with_weapons",
+              "label": "Mine with|weapons",
+              "icon": "minecraft:iron_pickaxe"
+            },
+            "3": {
+              "keybind": "key.togenc.open_menu",
+              "label": "Toggle|enchants",
+              "icon": "minecraft:enchanted_book"
+            }
+          }
+        },
+        {
+          "name": "Xaero's Map",
           "icon": "minecraft:filled_map",
-          "count": 9,
+          "count": 11,
           "slots": {
             "0": {
               "keybind": "gui.xaero_open_map",
@@ -26,39 +53,49 @@
               "icon": "minecraft:white_banner"
             },
             "2": {
+              "keybind": "gui.xaero_instant_waypoint",
+              "label": "Quick|waypoint",
+              "icon": "minecraft:torch"
+            },
+            "3": {
               "keybind": "gui.xaero_waypoints_key",
               "label": "Waypoint|list",
               "icon": "minecraft:book"
             },
-            "3": {
+            "4": {
               "keybind": "gui.xaero_toggle_waypoints",
               "label": "Waypoints|on/off",
               "icon": "minecraft:ender_eye"
             },
-            "4": {
+            "5": {
               "keybind": "gui.xaero_toggle_map",
               "label": "Minimap|on/off",
               "icon": "minecraft:compass"
             },
-            "5": {
-              "keybind": "oreexcavation.key.shape_toggle",
-              "label": "Excavation|shape",
-              "icon": "minecraft:iron_shovel"
-            },
             "6": {
-              "keybind": "oreexcavation.key.shape_edit",
-              "label": "Edit dig|shapes",
-              "icon": "minecraft:diamond_shovel"
+              "keybind": "gui.xaero_toggle_manual_cave_mode",
+              "label": "Cave mode",
+              "icon": "minecraft:stone"
             },
             "7": {
-              "keybind": "keybinds.bettercombat.toggle_mine_with_weapons",
-              "label": "Mine with|weapons",
-              "icon": "minecraft:iron_pickaxe"
+              "keybind": "gui.xaero_toggle_light_overlay",
+              "label": "Light|overlay",
+              "icon": "minecraft:glowstone"
             },
             "8": {
-              "keybind": "key.togenc.open_menu",
-              "label": "Toggle|enchants",
-              "icon": "minecraft:enchanted_book"
+              "keybind": "gui.xaero_toggle_entity_radar",
+              "label": "Mob dots",
+              "icon": "minecraft:zombie_head"
+            },
+            "9": {
+              "keybind": "gui.xaero_minimap_settings",
+              "label": "Minimap|settings",
+              "icon": "minecraft:compass"
+            },
+            "10": {
+              "keybind": "gui.xaero_open_settings",
+              "label": "Map|settings",
+              "icon": "minecraft:filled_map"
             }
           }
         },
@@ -89,7 +126,7 @@
             },
             "4": {
               "keybind": "key.mcaconversations.open_journal",
-              "label": "Friends \u0026|journal",
+              "label": "Friends &|journal",
               "icon": "minecraft:poppy"
             },
             "5": {
@@ -110,9 +147,9 @@
           }
         },
         {
-          "name": "Emotes",
+          "name": "Quark Emotes",
           "icon": "minecraft:cake",
-          "count": 9,
+          "count": 10,
           "slots": {
             "0": {
               "keybind": "quark.emote.wave",
@@ -158,89 +195,52 @@
               "keybind": "quark.emote.shrug",
               "label": "Shrug",
               "icon": "minecraft:gray_dye"
-            }
-          }
-        },
-        {
-          "name": "Gear",
-          "icon": "minecraft:iron_chestplate",
-          "count": 6,
-          "slots": {
-            "1": {
-              "keybind": "key.apotheosis.open_world_tier_select",
-              "label": "World tier",
-              "icon": "minecraft:nether_star"
-            }
-          }
-        },
-        {
-          "name": "View",
-          "icon": "minecraft:spyglass",
-          "count": 5,
-          "slots": {
-            "1": {
+            },
+            "9": {
               "keybind": "quark.keybind.camera_mode",
               "label": "Photo mode",
               "icon": "minecraft:painting"
-            },
+            }
+          }
+        },
+        {
+          "name": "Horses",
+          "icon": "minecraft:saddle",
+          "count": 3,
+          "slots": {
             "0": {
               "keybind": "key.callhorse.desc",
               "icon": "minecraft:diamond_horse_armor"
             },
-            "4": {
+            "1": {
               "keybind": "key.sethorse.desc",
               "icon": "minecraft:iron_horse_armor"
             },
-            "3": {
+            "2": {
               "keybind": "key.showstats.desc",
               "icon": "minecraft:golden_horse_armor"
             }
           }
         },
         {
-          "name": "Settings",
+          "name": "Misc",
           "icon": "minecraft:redstone",
-          "count": 8,
+          "count": 3,
           "slots": {
             "0": {
-              "keybind": "gui.xaero_minimap_settings",
-              "label": "Minimap",
-              "icon": "minecraft:compass"
+              "keybind": "key.apotheosis.open_world_tier_select",
+              "label": "World tier",
+              "icon": "minecraft:nether_star"
             },
             "1": {
-              "keybind": "gui.xaero_open_settings",
-              "label": "World map",
-              "icon": "minecraft:filled_map"
-            },
-            "2": {
               "keybind": "key.parcool.openSetting",
-              "label": "ParCool",
+              "label": "ParCool|settings",
               "icon": "minecraft:rabbit_foot"
             },
-            "3": {
+            "2": {
               "keybind": "key.weaponsequipment.open_config",
               "label": "Tool Display",
               "icon": "knightsheraldry:sword"
-            },
-            "4": {
-              "keybind": "gui.xaero_instant_waypoint",
-              "label": "Quick|waypoint",
-              "icon": "minecraft:torch"
-            },
-            "5": {
-              "keybind": "gui.xaero_toggle_manual_cave_mode",
-              "label": "Cave mode",
-              "icon": "minecraft:stone"
-            },
-            "6": {
-              "keybind": "gui.xaero_toggle_light_overlay",
-              "label": "Light|overlay",
-              "icon": "minecraft:glowstone"
-            },
-            "7": {
-              "keybind": "gui.xaero_toggle_entity_radar",
-              "label": "Mob dots",
-              "icon": "minecraft:zombie_head"
             }
           }
         }
@@ -250,9 +250,36 @@
   "active": 0,
   "pages": [
     {
-      "name": "Map \u0026 Tools",
+      "name": "Tools",
+      "icon": "minecraft:iron_pickaxe",
+      "count": 4,
+      "slots": {
+        "0": {
+          "keybind": "oreexcavation.key.shape_toggle",
+          "label": "Excavation|shape",
+          "icon": "minecraft:iron_shovel"
+        },
+        "1": {
+          "keybind": "oreexcavation.key.shape_edit",
+          "label": "Edit dig|shapes",
+          "icon": "minecraft:diamond_shovel"
+        },
+        "2": {
+          "keybind": "keybinds.bettercombat.toggle_mine_with_weapons",
+          "label": "Mine with|weapons",
+          "icon": "minecraft:iron_pickaxe"
+        },
+        "3": {
+          "keybind": "key.togenc.open_menu",
+          "label": "Toggle|enchants",
+          "icon": "minecraft:enchanted_book"
+        }
+      }
+    },
+    {
+      "name": "Xaero's Map",
       "icon": "minecraft:filled_map",
-      "count": 9,
+      "count": 11,
       "slots": {
         "0": {
           "keybind": "gui.xaero_open_map",
@@ -265,39 +292,49 @@
           "icon": "minecraft:white_banner"
         },
         "2": {
+          "keybind": "gui.xaero_instant_waypoint",
+          "label": "Quick|waypoint",
+          "icon": "minecraft:torch"
+        },
+        "3": {
           "keybind": "gui.xaero_waypoints_key",
           "label": "Waypoint|list",
           "icon": "minecraft:book"
         },
-        "3": {
+        "4": {
           "keybind": "gui.xaero_toggle_waypoints",
           "label": "Waypoints|on/off",
           "icon": "minecraft:ender_eye"
         },
-        "4": {
+        "5": {
           "keybind": "gui.xaero_toggle_map",
           "label": "Minimap|on/off",
           "icon": "minecraft:compass"
         },
-        "5": {
-          "keybind": "oreexcavation.key.shape_toggle",
-          "label": "Excavation|shape",
-          "icon": "minecraft:iron_shovel"
-        },
         "6": {
-          "keybind": "oreexcavation.key.shape_edit",
-          "label": "Edit dig|shapes",
-          "icon": "minecraft:diamond_shovel"
+          "keybind": "gui.xaero_toggle_manual_cave_mode",
+          "label": "Cave mode",
+          "icon": "minecraft:stone"
         },
         "7": {
-          "keybind": "keybinds.bettercombat.toggle_mine_with_weapons",
-          "label": "Mine with|weapons",
-          "icon": "minecraft:iron_pickaxe"
+          "keybind": "gui.xaero_toggle_light_overlay",
+          "label": "Light|overlay",
+          "icon": "minecraft:glowstone"
         },
         "8": {
-          "keybind": "key.togenc.open_menu",
-          "label": "Toggle|enchants",
-          "icon": "minecraft:enchanted_book"
+          "keybind": "gui.xaero_toggle_entity_radar",
+          "label": "Mob dots",
+          "icon": "minecraft:zombie_head"
+        },
+        "9": {
+          "keybind": "gui.xaero_minimap_settings",
+          "label": "Minimap|settings",
+          "icon": "minecraft:compass"
+        },
+        "10": {
+          "keybind": "gui.xaero_open_settings",
+          "label": "Map|settings",
+          "icon": "minecraft:filled_map"
         }
       }
     },
@@ -328,7 +365,7 @@
         },
         "4": {
           "keybind": "key.mcaconversations.open_journal",
-          "label": "Friends \u0026|journal",
+          "label": "Friends &|journal",
           "icon": "minecraft:poppy"
         },
         "5": {
@@ -349,9 +386,9 @@
       }
     },
     {
-      "name": "Emotes",
+      "name": "Quark Emotes",
       "icon": "minecraft:cake",
-      "count": 9,
+      "count": 10,
       "slots": {
         "0": {
           "keybind": "quark.emote.wave",
@@ -397,89 +434,52 @@
           "keybind": "quark.emote.shrug",
           "label": "Shrug",
           "icon": "minecraft:gray_dye"
-        }
-      }
-    },
-    {
-      "name": "Gear",
-      "icon": "minecraft:iron_chestplate",
-      "count": 6,
-      "slots": {
-        "1": {
-          "keybind": "key.apotheosis.open_world_tier_select",
-          "label": "World tier",
-          "icon": "minecraft:nether_star"
-        }
-      }
-    },
-    {
-      "name": "View",
-      "icon": "minecraft:spyglass",
-      "count": 5,
-      "slots": {
-        "1": {
+        },
+        "9": {
           "keybind": "quark.keybind.camera_mode",
           "label": "Photo mode",
           "icon": "minecraft:painting"
-        },
+        }
+      }
+    },
+    {
+      "name": "Horses",
+      "icon": "minecraft:saddle",
+      "count": 3,
+      "slots": {
         "0": {
           "keybind": "key.callhorse.desc",
           "icon": "minecraft:diamond_horse_armor"
         },
-        "4": {
+        "1": {
           "keybind": "key.sethorse.desc",
           "icon": "minecraft:iron_horse_armor"
         },
-        "3": {
+        "2": {
           "keybind": "key.showstats.desc",
           "icon": "minecraft:golden_horse_armor"
         }
       }
     },
     {
-      "name": "Settings",
+      "name": "Misc",
       "icon": "minecraft:redstone",
-      "count": 8,
+      "count": 3,
       "slots": {
         "0": {
-          "keybind": "gui.xaero_minimap_settings",
-          "label": "Minimap",
-          "icon": "minecraft:compass"
+          "keybind": "key.apotheosis.open_world_tier_select",
+          "label": "World tier",
+          "icon": "minecraft:nether_star"
         },
         "1": {
-          "keybind": "gui.xaero_open_settings",
-          "label": "World map",
-          "icon": "minecraft:filled_map"
-        },
-        "2": {
           "keybind": "key.parcool.openSetting",
-          "label": "ParCool",
+          "label": "ParCool|settings",
           "icon": "minecraft:rabbit_foot"
         },
-        "3": {
+        "2": {
           "keybind": "key.weaponsequipment.open_config",
           "label": "Tool Display",
           "icon": "knightsheraldry:sword"
-        },
-        "4": {
-          "keybind": "gui.xaero_instant_waypoint",
-          "label": "Quick|waypoint",
-          "icon": "minecraft:torch"
-        },
-        "5": {
-          "keybind": "gui.xaero_toggle_manual_cave_mode",
-          "label": "Cave mode",
-          "icon": "minecraft:stone"
-        },
-        "6": {
-          "keybind": "gui.xaero_toggle_light_overlay",
-          "label": "Light|overlay",
-          "icon": "minecraft:glowstone"
-        },
-        "7": {
-          "keybind": "gui.xaero_toggle_entity_radar",
-          "label": "Mob dots",
-          "icon": "minecraft:zombie_head"
         }
       }
     }

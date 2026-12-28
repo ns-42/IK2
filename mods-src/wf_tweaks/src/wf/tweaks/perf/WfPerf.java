@@ -91,6 +91,11 @@ public final class WfPerf {
             verify = "true".equalsIgnoreCase(p.getProperty("verify", "false").trim());
             log = "true".equalsIgnoreCase(p.getProperty("log", "false").trim());
             frames = "true".equalsIgnoreCase(p.getProperty("frames", "false").trim());
+            try {
+                WfFrameWatch.limit = Math.max(8, Integer.parseInt(p.getProperty("frameMs", "25").trim())) * 1_000_000L;
+            } catch (NumberFormatException e) {
+                WfFrameWatch.limit = 25_000_000L;
+            }
             rhinoTrim = !"false".equalsIgnoreCase(p.getProperty("rhinoTrim", "true").trim());
             String h = p.getProperty("histo", "").trim();
             if (histo != null && !h.isEmpty() && !h.equals(histo)) {

@@ -18,6 +18,8 @@ import net.neoforged.fml.loading.FMLPaths;
  */
 public final class WfFrameWatch {
     private static final long START = 22_000_000L;
+    /** frames longer than this many nanoseconds are written out; frameMs in wf_perf.properties (default 25, least 8) */
+    public static volatile long limit = 25_000_000L;
     private static final Object LOCK = new Object();
     private static volatile long frameStart;
     private static volatile Thread render;
@@ -51,7 +53,7 @@ public final class WfFrameWatch {
             }
             frameStart = now;
         }
-        if (mine != null && d > 25_000_000L) {
+        if (mine != null && d > limit) {
             flush(d, mine);
         }
     }
@@ -71,7 +73,7 @@ public final class WfFrameWatch {
                     continue;
                 }
                 long age = System.nanoTime() - fs;
-                if (age < START) {
+                if (age < Math.min(START, limit / 2)) {
                     continue;
                 }
                 int have;
