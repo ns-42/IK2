@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/fin_off_the_shore",
+  "weight": 6,
+  "category": "combat",
+  "difficulty": "hard",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 48000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:fisherman"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_fin_off_the_shore.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_fin_off_the_shore.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_fin_off_the_shore.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_fin_off_the_shore.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_fin_off_the_shore.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_fin_off_the_shore.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_fin_off_the_shore.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "tag": "warfactions:hunt/sharks",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 34
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 10
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "any_of": [
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_ocean"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_beach"
+          }
+        ]
+      }
+    ]
+  }
+}

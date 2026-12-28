@@ -1,0 +1,80 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/scaled_leather",
+  "weight": 7,
+  "category": "combat",
+  "difficulty": "hard",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 48000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:leatherworker"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_scaled_leather.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_scaled_leather.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_scaled_leather.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_scaled_leather.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_scaled_leather.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_scaled_leather.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_scaled_leather.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "tag": "warfactions:hunt/crocodilians",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 30
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 8
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "any_of": [
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_swamp"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_river"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_jungle"
+          }
+        ]
+      }
+    ]
+  }
+}

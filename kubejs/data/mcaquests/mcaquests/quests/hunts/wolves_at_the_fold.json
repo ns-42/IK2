@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/wolves_at_the_fold",
+  "weight": 10,
+  "category": "combat",
+  "difficulty": "medium",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 24000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:shepherd"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_wolves_at_the_fold.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_wolves_at_the_fold.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_wolves_at_the_fold.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_wolves_at_the_fold.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_wolves_at_the_fold.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_wolves_at_the_fold.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_wolves_at_the_fold.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "minecraft:wolf",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 22
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 6
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "any_of": [
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_forest"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_taiga"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/venison",
+  "weight": 10,
+  "category": "combat",
+  "difficulty": "easy",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 24000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:butcher"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_venison.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_venison.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_venison.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_venison.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_venison.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_venison.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_venison.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "naturalist:deer",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 18
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 5
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "type": "mcaquests:biome",
+        "tag": "c:is_forest"
+      }
+    ]
+  }
+}

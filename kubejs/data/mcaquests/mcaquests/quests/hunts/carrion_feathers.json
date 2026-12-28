@@ -1,0 +1,80 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/carrion_feathers",
+  "weight": 9,
+  "category": "combat",
+  "difficulty": "medium",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 24000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:fletcher"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_carrion_feathers.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_carrion_feathers.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_carrion_feathers.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_carrion_feathers.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_carrion_feathers.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_carrion_feathers.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_carrion_feathers.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "naturalist:vulture",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 22
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 6
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "any_of": [
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_savanna"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_badlands"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_desert"
+          }
+        ]
+      }
+    ]
+  }
+}

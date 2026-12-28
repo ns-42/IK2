@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/venom_for_the_cabinet",
+  "weight": 9,
+  "category": "combat",
+  "difficulty": "medium",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 24000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:cleric"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_venom_for_the_cabinet.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "tag": "warfactions:hunt/snakes",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 22
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 6
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "any_of": [
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_forest"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_plains"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_swamp"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_desert"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_savanna"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_jungle"
+          }
+        ]
+      }
+    ]
+  }
+}

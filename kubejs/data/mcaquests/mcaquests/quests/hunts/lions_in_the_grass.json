@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/lions_in_the_grass",
+  "weight": 7,
+  "category": "combat",
+  "difficulty": "hard",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 48000
+  },
+  "giver": {
+    "professions": [
+      "mca:guard"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_lions_in_the_grass.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_lions_in_the_grass.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_lions_in_the_grass.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_lions_in_the_grass.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_lions_in_the_grass.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_lions_in_the_grass.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_lions_in_the_grass.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "naturalist:lion",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 34
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 10
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "type": "mcaquests:biome",
+        "tag": "c:is_savanna"
+      }
+    ]
+  }
+}

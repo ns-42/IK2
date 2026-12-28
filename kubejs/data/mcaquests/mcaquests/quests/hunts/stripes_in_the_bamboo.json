@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/stripes_in_the_bamboo",
+  "weight": 6,
+  "category": "combat",
+  "difficulty": "hard",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 48000
+  },
+  "giver": {
+    "professions": [
+      "mca:guard"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_stripes_in_the_bamboo.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "alexsmobs:tiger",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 36
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 11
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "type": "mcaquests:biome",
+        "tag": "c:is_jungle"
+      }
+    ]
+  }
+}

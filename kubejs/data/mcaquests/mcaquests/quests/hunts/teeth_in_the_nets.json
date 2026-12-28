@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/teeth_in_the_nets",
+  "weight": 9,
+  "category": "combat",
+  "difficulty": "medium",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 24000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:fisherman"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_teeth_in_the_nets.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_teeth_in_the_nets.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_teeth_in_the_nets.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_teeth_in_the_nets.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_teeth_in_the_nets.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_teeth_in_the_nets.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_teeth_in_the_nets.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "naturalist:piranha",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 22
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 6
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "type": "mcaquests:biome",
+        "tag": "c:is_jungle"
+      }
+    ]
+  }
+}

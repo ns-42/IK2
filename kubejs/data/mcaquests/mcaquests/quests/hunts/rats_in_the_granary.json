@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "id": "mcaquests:hunts/rats_in_the_granary",
+  "weight": 10,
+  "category": "combat",
+  "difficulty": "easy",
+  "repeat": {
+    "type": "cooldown",
+    "cooldown_ticks": 24000
+  },
+  "giver": {
+    "professions": [
+      "minecraft:farmer"
+    ],
+    "adult_only": true
+  },
+  "title": {
+    "translate": "mcaquests.quest.hunt_rats_in_the_granary.title"
+  },
+  "dialogue": {
+    "offer": {
+      "translate": "mcaquests.quest.hunt_rats_in_the_granary.dialogue.offer"
+    },
+    "accept": {
+      "translate": "mcaquests.quest.hunt_rats_in_the_granary.dialogue.accept"
+    },
+    "decline": {
+      "translate": "mcaquests.quest.hunt_rats_in_the_granary.dialogue.decline"
+    },
+    "in_progress": {
+      "translate": "mcaquests.quest.hunt_rats_in_the_granary.dialogue.in_progress"
+    },
+    "ready": {
+      "translate": "mcaquests.quest.hunt_rats_in_the_granary.dialogue.ready"
+    },
+    "complete": {
+      "translate": "mcaquests.quest.hunt_rats_in_the_granary.dialogue.complete"
+    }
+  },
+  "objectives": [
+    {
+      "type": "mcaquests:kill_entity",
+      "entity": "naturalist:rat",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "mcaquests:currency"
+    },
+    {
+      "type": "mcaquests:xp",
+      "amount": 14
+    },
+    {
+      "type": "mcaquests:hearts",
+      "amount": 4
+    }
+  ],
+  "conditions": {
+    "all_of": [
+      {
+        "any_of": [
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_forest"
+          },
+          {
+            "type": "mcaquests:biome",
+            "tag": "c:is_plains"
+          }
+        ]
+      }
+    ]
+  }
+}
