@@ -529,17 +529,6 @@
 				}
 				{
 					icon: {
-						id: "naturalist:elephant_spawn_egg"
-					}
-					id: "130A7CA8A8545B6A"
-					observation_type: "entity_type"
-					observe_type: 5
-					timer: 0L
-					to_observe: "naturalist:elephant"
-					type: "observation"
-				}
-				{
-					icon: {
 						id: "alexsmobs:spawn_egg_gazelle"
 					}
 					id: "4AC96290ED84042A"

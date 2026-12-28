@@ -2200,7 +2200,7 @@
 			size: 1.0d
 			tasks: [{
 				custom_name: "Alpha Rhino"
-				entity: "naturalist:rhino"
+				entity: "alexsmobs:rhinoceros"
 				entityTypeTag: "warfactions:hunt/rhino"
 				id: "6EEE60F753FF0095"
 				type: "kill"
@@ -2240,7 +2240,7 @@
 			size: 1.0d
 			tasks: [{
 				custom_name: "Alpha Elephant"
-				entity: "naturalist:elephant"
+				entity: "alexsmobs:elephant"
 				entityTypeTag: "warfactions:hunt/elephant"
 				id: "66857FBB863CD766"
 				type: "kill"
