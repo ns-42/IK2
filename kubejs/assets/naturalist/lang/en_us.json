@@ -48,5 +48,13 @@
   "naturalist.subtitles.entity.snail.ambient": "Small Snail squelches",
   "naturalist.subtitles.entity.snail.crush": "Small Snail crushes",
   "naturalist.subtitles.entity.snail.hurt": "Small Snail hurts",
-  "naturalist.subtitles.entity.snail.move": "Small Snail inches"
+  "naturalist.subtitles.entity.snail.move": "Small Snail inches",
+  "entity.naturalist.lizard": "Salamander",
+  "entity.naturalist.lizard_tail": "Salamander Tail",
+  "item.naturalist.lizard_tail": "Salamander Tail",
+  "item.naturalist.cooked_lizard_tail": "Cooked Salamander Tail",
+  "item.naturalist.lizard_spawn_egg": "Salamander Spawn Egg",
+  "naturalist.subtitles.entity.lizard.ambient": "Salamander chirps",
+  "naturalist.subtitles.entity.lizard.death": "Salamander dies",
+  "naturalist.subtitles.entity.lizard.hurt": "Salamander hurts"
 }
