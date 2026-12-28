@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.start",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientExtensionsTwiceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

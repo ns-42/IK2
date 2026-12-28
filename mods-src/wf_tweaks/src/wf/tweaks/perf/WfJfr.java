@@ -34,7 +34,7 @@ public final class WfJfr {
             Recording r = new Recording();
             if (clean.startsWith("old")) {
                 // what stays in memory: a sample of long-lived objects, where they were made and what holds them
-                r.enable("jdk.OldObjectSample").withStackTrace().with("cutoff", "30 s");
+                r.enable("jdk.OldObjectSample").withStackTrace().with("cutoff", "180 s");
             } else {
                 r.enable("jdk.ObjectAllocationSample").with("throttle", "1000/s").withStackTrace();
                 r.enable("jdk.ThreadAllocationStatistics").withPeriod(Duration.ofSeconds(10));

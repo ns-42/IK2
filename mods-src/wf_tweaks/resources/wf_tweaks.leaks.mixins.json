@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.leaks",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PetrolparkJeiHelpersMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

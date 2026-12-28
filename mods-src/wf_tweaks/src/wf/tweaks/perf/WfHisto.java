@@ -55,11 +55,26 @@ public final class WfHisto {
                 String s = String.valueOf(r);
                 String[] lines = s.split("\n");
                 StringBuilder b = new StringBuilder();
+                b.append("old world objects still in memory (weakly watched): ").append(wf.tweaks.leaks.WfLeaks.oldWorlds()).append('\n');
                 b.append("heap before ").append(before).append(" MB, after ").append((rt.totalMemory() - rt.freeMemory()) >> 20)
                     .append(" MB, max ").append(rt.maxMemory() >> 20).append(" MB, classes ").append(lines.length).append('\n');
                 for (int i = 0; i < lines.length; i++) {
                     if (i < 1500 || i >= lines.length - 2) {
                         b.append(lines[i].stripTrailing()).append('\n');
+                    }
+                }
+                // one-of-a-kind objects: if there are more of these than there should be, an old world is still held
+                java.util.regex.Pattern watch = java.util.regex.Pattern.compile("\\.(ClientLevel|ClientPacketListener|IntegratedServer"
+                    + "|ServerLevel|RecipeManager|JeiRuntime|JeiStarter|LevelRenderer|ClientChunkCache|ReloadableServerResources"
+                    + "|ServerScriptManager|ClientScriptManager|RecipeMap|IngredientFilter|LocalPlayer|ServerPlayer|ClientRecipeBook"
+                    + "|ServerChunkCache|ChunkMap|RecipeManagerInternal|IngredientManager|ClientAdvancements|ServerAdvancementManager"
+                    + "|LootDataManager|TagManager|MultiPlayerGameMode|RenderSectionManager|ClientWorld|DhClientLevel|DhClientServerLevel"
+                    + "|KubeJSContext|RecipesKubeEvent|ParticleEngine|WorldMapSession|MinimapSession|AuxRecipeManager)( \\(|$)");
+                b.append("\nwatched classes (anywhere in the list):\n");
+                for (String line : lines) {
+                    String row = line.stripTrailing();
+                    if (watch.matcher(row).find()) {
+                        b.append(row).append('\n');
                     }
                 }
                 out = b.toString();

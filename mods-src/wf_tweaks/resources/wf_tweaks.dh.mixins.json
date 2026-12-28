@@ -5,7 +5,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "DhChunkPosMixin",
-    "DhQueueLoopMixin"
+    "DhQueueLoopMixin",
+    "DhBeaconCacheCloseMixin"
   ],
   "injectors": {
     "defaultRequire": 0

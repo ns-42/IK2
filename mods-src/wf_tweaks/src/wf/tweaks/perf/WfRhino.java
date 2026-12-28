@@ -89,6 +89,37 @@ public final class WfRhino {
         return n;
     }
 
+    /**
+     * Empties the script contexts of a server that has stopped. A context sits in a thread-local of every thread that
+     * ran server scripts (the render thread in singleplayer) and points at the old script manager, so it would stay
+     * for as long as that thread lives. Call only when no server is running. Returns how many were emptied.
+     */
+    public static int dropServerContexts() {
+        int n = 0;
+        for (Map.Entry<Object, String> e : contexts()) {
+            Object cx = e.getKey();
+            if (!cx.getClass().getName().endsWith("KubeJSServerContext")) {
+                continue;
+            }
+            try {
+                for (Class<?> c = cx.getClass(); c != null && c != Object.class; c = c.getSuperclass()) {
+                    for (Field f : c.getDeclaredFields()) {
+                        if (java.lang.reflect.Modifier.isStatic(f.getModifiers()) || f.getType().isPrimitive()) {
+                            continue;
+                        }
+                        f.setAccessible(true);
+                        f.set(cx, null);
+                    }
+                }
+                n++;
+            } catch (Throwable ex) {
+                // leave this one as it is
+            }
+            CONTEXTS.remove(cx);
+        }
+        return n;
+    }
+
     public static String report() {
         StringBuilder b = new StringBuilder("KubeJS class lists (one set per thread that ran scripts):\n");
         for (Map.Entry<Object, String> e : contexts()) {

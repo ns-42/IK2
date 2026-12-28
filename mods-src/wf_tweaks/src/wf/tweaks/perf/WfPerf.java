@@ -29,6 +29,8 @@ public final class WfPerf {
     private static volatile long nextTrim;
     private static String histo;
     private static String jfr;
+    private static String leaks;
+    private static String heapwho;
 
     private static volatile long nextRead;
     private static volatile long stamp = Long.MIN_VALUE;
@@ -43,6 +45,11 @@ public final class WfPerf {
             return;
         }
         nextRead = now + 5_000_000_000L;
+        try {
+            wf.tweaks.leaks.WfLeaks.watch();
+        } catch (Throwable t) {
+            // test help only
+        }
         if (rhinoTrim && (nextTrim == 0 || now - nextTrim >= 0)) {
             nextTrim = now + 60_000_000_000L;
             try {
@@ -89,6 +96,16 @@ public final class WfPerf {
                 WfHisto.dump(h);
             }
             histo = h;
+            String hw = p.getProperty("heapwho", "").trim();
+            if (heapwho != null && !hw.isEmpty() && !hw.equals(heapwho)) {
+                wf.tweaks.leaks.WfHeapWho.run(hw);
+            }
+            heapwho = hw;
+            String lk = p.getProperty("leaks", "").trim();
+            if (leaks != null && !lk.isEmpty() && !lk.equals(leaks)) {
+                wf.tweaks.leaks.WfLeakFinder.run(lk);
+            }
+            leaks = lk;
             String j = p.getProperty("jfr", "").trim();
             if (jfr != null && !j.equals(jfr)) {
                 try {
