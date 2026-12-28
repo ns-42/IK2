@@ -146,7 +146,7 @@
 			rotation: 0.0d
 			width: 3.2407d
 			x: 8.0d
-			y: 5.6d
+			y: 11.6d
 		}
 		{
 			click_action: "none:"
@@ -159,7 +159,7 @@
 			text_shadow: 1b
 			width: 2.9074d
 			x: 8.0d
-			y: 5.6d
+			y: 11.6d
 		}
 		{
 			click_action: "none:"
@@ -1869,6 +1869,129 @@
 			}]
 			x: 12.75d
 			y: 5.6d
+		}
+		{
+			dependencies: ["7D3BB9C52592F531"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:v4_engine"
+			}
+			id: "60FB28F66932BD9E"
+			optional: true
+			rewards: [
+				{
+					id: "209EF6C9078F7FAB"
+					table_id: 6457475459472946614L
+					type: "random"
+				}
+				{
+					id: "36E0C2F497A1F93B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2A86C6CE3CEC16CA"
+				item: { count: 1, id: "createcompactengines:v4_engine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.3d
+		}
+		{
+			dependencies: ["60FB28F66932BD9E"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:v8_engine"
+			}
+			id: "6A6E30FE7B989C84"
+			optional: true
+			rewards: [
+				{
+					id: "06BB53CC55D68A48"
+					table_id: 6457475459472946614L
+					type: "random"
+				}
+				{
+					id: "27F348FAA502DE67"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "27AD2AE113D91A52"
+				item: { count: 1, id: "createcompactengines:v8_engine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["6A6E30FE7B989C84"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:v16_engine"
+			}
+			id: "2398CA29E8306464"
+			optional: true
+			rewards: [
+				{
+					id: "369AE0B618277BD7"
+					table_id: 6457475459472946614L
+					type: "random"
+				}
+				{
+					id: "2CA9CC688FBA096D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4629DF860B0DD4F0"
+				item: { count: 1, id: "createcompactengines:v16_engine" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.3d
+		}
+		{
+			dependencies: [
+				"60FB28F66932BD9E"
+				"74E8A16D25AA35DD"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:intercooler"
+			}
+			id: "3F9EAF4C25149A9D"
+			optional: true
+			rewards: [
+				{
+					id: "7332EC41C80A79F4"
+					table_id: 6457475459472946614L
+					type: "random"
+				}
+				{
+					id: "4788F208ABD71F33"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "070E7965CCEB9E7C"
+				item: { count: 1, id: "createcompactengines:intercooler" }
+				type: "item"
+			}]
+			x: 9.8d
+			y: 7.1d
 		}
 	]
 }

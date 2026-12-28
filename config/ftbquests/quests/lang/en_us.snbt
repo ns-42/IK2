@@ -6240,4 +6240,18 @@ chapter.14D5A4B50E073036.chapter_subtitle: ["The dead, slimes, goblins, trolls, 
 	quest.079FC6B32304E808.quest_desc: ["Eleven fish that look like somebody built them. Rivers, beaches, warm lakes and the open ocean each hide a few, the eel dynamo waits in deep cave pools, and the cogtopus over the deep ocean. Brassgill and drive pike swim in Nether lava, so bring an &eamethyst hook&r."]
 	quest.6ECDA5AE1876BB10.title: "Fantastic Fish"
 	quest.6ECDA5AE1876BB10.quest_desc: ["Six strange ones, and all of them bite.", "", "Morsels turn up in every ocean and frigid vessels in the frozen ones. Fungills keep to the mushroom islands, plunderer's hoops to the trenches. Porous shells and blood eels come from the sulfuric caves under the sea."]
+	quest.60FB28F66932BD9E.quest_desc: ["Four Huge Diesel Engines and four Brass Fluid Tanks in Mechanical Crafters make one flat engine, three blocks by three and one deep. It burns what the other diesel engines burn. Right-click it with an empty hand to see its fuel."]
+	quest.60FB28F66932BD9E.title: "Compact V4 Engine"
+	quest.6A6E30FE7B989C84.quest_desc: ["Two V4 engines crafted together. Twice the speed and four times the power of a V4, on less than twice the fuel."]
+	quest.6A6E30FE7B989C84.title: "Compact V8 Engine"
+	quest.2398CA29E8306464.quest_desc: ["Two V8 engines crafted together. Three times the speed and nine times the power of a V4, on two and a half times the fuel."]
+	quest.2398CA29E8306464.title: "Compact V16 Engine"
+	quest.3F9EAF4C25149A9D.quest_desc: ["Goes in the slot of a compact engine: a quarter more speed, a quarter more strength, and almost a third less fuel. It takes Netherite to make."]
+	quest.3F9EAF4C25149A9D.title: "Intercooler"
+	quest.377476D26C9EB18D.quest_desc: ["A double wishbone for looks. Right-click it with a tyre to fit the wheel, and with an empty hand to take it off again. For a wheel that really grips the ground, use a Wheel Mount."]
+	quest.377476D26C9EB18D.title: "Buggy Suspension"
+	quest.07F9F272A05051FE.quest_desc: ["Does what Create's Wrench does, opens a compact engine, and turns the wheel on a Buggy Suspension round when you click the suspension's front."]
+	quest.07F9F272A05051FE.title: "Mechanic's Wrench"
+	quest.5EE89BCDCD6EFC36.quest_desc: ["A driver's seat with five keys of its own: forward, back, left, right and jump. Sneak and right-click it to give each key a Redstone Link frequency, then drive from where you sit."]
+	quest.5EE89BCDCD6EFC36.title: "Racing Bucket Seat"
 }

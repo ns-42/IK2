@@ -1235,5 +1235,98 @@
 			x: 2.75d
 			y: -7.0d
 		}
+		{
+			dependencies: ["73FC1C50CA5C67E2"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:buggy_suspension"
+			}
+			id: "377476D26C9EB18D"
+			optional: true
+			rewards: [
+				{
+					id: "733481FD4345E653"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "775DEC9C472E44A0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3399B2BDB64CB6AE"
+				item: { count: 1, id: "createcompactengines:buggy_suspension" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"377476D26C9EB18D"
+				"2B3F92F87C55B622"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:mechanic_wrench"
+			}
+			id: "07F9F272A05051FE"
+			optional: true
+			rewards: [
+				{
+					id: "4877B8AF2505C2EB"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "2EDE296656C00C2D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "6C6D963F43D84E8C"
+				item: { count: 1, id: "createcompactengines:mechanic_wrench" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["23247082E4FFCE55"]
+			hide_dependency_lines: false
+			icon: {
+				id: "createcompactengines:racing_bucket_seat"
+			}
+			id: "5EE89BCDCD6EFC36"
+			optional: true
+			rewards: [
+				{
+					id: "31D0189A3E4A87F5"
+					table_id: 9044047047631545284L
+					type: "random"
+				}
+				{
+					id: "623BE75C7363ECAF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3FB2FD14E8C1A789"
+				item: { count: 1, id: "createcompactengines:racing_bucket_seat" }
+				type: "item"
+			}]
+			x: -1.3d
+			y: -1.4d
+		}
 	]
 }

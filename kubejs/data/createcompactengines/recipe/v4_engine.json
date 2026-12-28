@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": true,
+  "key": {
+    "E": {
+      "item": "createdieselgenerators:huge_diesel_engine"
+    },
+    "T": {
+      "item": "createcasing:brass_fluid_tank"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "  E  ",
+    " PTP ",
+    "ETSTE",
+    " PTP ",
+    "  E  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "createcompactengines:v4_engine"
+  }
+}

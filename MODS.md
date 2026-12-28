@@ -115,6 +115,7 @@ The jars are not in this repository. Get each mod from its own page.
 | Create Aeronautics: Transmission & Linkage | 0.2.9 | `create_aeronautics_transmission_linkage-0.2.9.jar` |
 | Create Bits 'n' Bobs | 2.3.5 | `bits_n_bobs-2.3.5.jar` |
 | Create Cobblestone | 1.5.1+neoforge-1.21.1-160 | `createcobblestone-1.5.1+neoforge-1.21.1-160.jar` |
+| Create Compact Engines | 1.0.0-fixed15-sable19 | `createcompactengines-1.0.0-fixed15-sable19.jar` |
 | Create Compact Flap | 1.0.4 | `compactflap-neoforge-1.21.1-1.0.4.1.jar` |
 | Create Connected: Encased | 1.1.0 | `create_connected_encased-1.1.0.jar` |
 | Create Crafts & Additions | 1.7.2 | `createaddition-1.7.2.jar` |

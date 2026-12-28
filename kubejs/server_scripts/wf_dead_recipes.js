@@ -35,7 +35,10 @@
     'starcatcher_delight:kaleidoscope/sludge_stew',
     'kaleidoscope_world_liquor:barrel/dassai',
     'kaleidoscope_world_liquor:barrel/maotai',
-    'kaleidoscope_cookery:tomato_platter'
+    'kaleidoscope_cookery:tomato_platter',
+    // 12-28 (user): Create Compact Engines' own brass tank is hidden (Item Obliterator); Create Encased's brass fluid tank is the
+    // one kept, and the V4 engine is crafted with it (kubejs/data/createcompactengines/recipe/v4_engine.json)
+    'createcompactengines:brass_fluid_tank'
   ];
   ['sign', 'fence', 'slab', 'pressure_plate', 'stairs', 'trapdoor', 'door', 'button', 'fence_gate'].forEach(function (s) {
     DEAD.push('create:cutting/runtime_generated/compat/vinery/dark_cherry_planks_to_dark_cherry_' + s);

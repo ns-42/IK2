@@ -1,6 +1,8 @@
 {
   "configVersion": 2,
   "blacklisted_items": [
+    // IK2 2026-12-28 (user): Create Compact Engines' brass tank; Create Encased's brass fluid tank is the one kept
+    "createcompactengines:brass_fluid_tank",
     // WF6 2026-12-22 (user): Iron's Spells Twilight Gale removed
     "irons_spellbooks:twilight_gale",
     // WF6 2026-12-22: diamond sheets (diamond dust instead), Tinkers' crafting station (craftingstation:crafting_station instead), Mystical Agriculture sickles and scythes (Tinkers' kama and scythe + Field Reaper)

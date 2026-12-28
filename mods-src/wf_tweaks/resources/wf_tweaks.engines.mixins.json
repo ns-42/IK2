@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.engines",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CompactEngineFuelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
