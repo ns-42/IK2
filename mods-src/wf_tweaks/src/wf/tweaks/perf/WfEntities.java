@@ -81,8 +81,48 @@ public final class WfEntities {
             Path p = Path.of("logs", "wf_entities_" + clean + ".txt");
             Files.write(p, out);
             WfPerf.write("entities: " + (out.size() - 1) + " kinds written to " + p);
+            plants(clean);
         } catch (Throwable t) {
             WfPerf.write("entities: failed " + t);
+        }
+    }
+
+    /**
+     * The Field Guide's Plants pages, asked from the mod itself (by reflection, so nothing breaks without it): one line per page
+     * with the language key its text is read from and whether any text exists for it yet. Written to logs/wf_plants_NAME.txt.
+     */
+    private static void plants(String clean) {
+        try {
+            Class<?> reg = Class.forName("com.evandev.fieldguide.api.AutoPopulateRegistry");
+            java.lang.reflect.Method get = reg.getMethod("getEntries", String.class, ResourceLocation.class);
+            java.lang.reflect.Method key = reg.getMethod("getEntryKey", Object.class);
+            ResourceLocation cat = ResourceLocation.fromNamespaceAndPath("fieldguide", "plants");
+            net.minecraft.locale.Language lang = net.minecraft.locale.Language.getInstance();
+            List<String> out = new ArrayList<>();
+            out.add("# kind\tlanguage key\tname\ttext");
+            for (String strat : new String[] {"plants", "trees"}) {
+                for (Object o : (List<?>) get.invoke(null, strat, cat)) {
+                    String k = String.valueOf(key.invoke(null, o));
+                    int c = k.indexOf(':');
+                    int sl = k.indexOf('/');
+                    if (c < 0 || sl < 0) {
+                        out.add(strat + "\t" + k + "\t?\t?");
+                        continue;
+                    }
+                    String type = k.substring(0, c);
+                    String ns = k.substring(c + 1, sl);
+                    String path = k.substring(sl + 1);
+                    String own = "fieldguide." + type + "." + ns + "." + path.replace('/', '.') + ".description";
+                    String name = o instanceof net.minecraft.world.level.block.Block b ? b.getName().getString() : "";
+                    String text = lang.has(own) ? "own" : lang.has("lore." + ns + "." + path) ? "lore" : "-";
+                    out.add(strat + "\t" + own + "\t" + name + "\t" + text);
+                }
+            }
+            Path p = Path.of("logs", "wf_plants_" + clean + ".txt");
+            Files.write(p, out);
+            WfPerf.write("plants: " + (out.size() - 1) + " pages written to " + p);
+        } catch (Throwable t) {
+            WfPerf.write("plants: failed " + t);
         }
     }
 }
