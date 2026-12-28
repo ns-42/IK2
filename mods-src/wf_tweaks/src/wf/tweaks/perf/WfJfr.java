@@ -8,6 +8,7 @@ import net.neoforged.fml.loading.FMLPaths;
 /**
  * Test only: a Java Flight Recorder recording of who makes how much garbage (and where the processor time goes).
  * jfr=NAME in wf_perf.properties starts one, jfr=off stops it and writes logs/wf_NAME.jfr.
+ * A name that starts with "old" records instead what stays in memory and who holds it.
  */
 public final class WfJfr {
     private static Recording rec;
@@ -31,11 +32,16 @@ public final class WfJfr {
                 return;
             }
             Recording r = new Recording();
-            r.enable("jdk.ObjectAllocationSample").with("throttle", "1000/s").withStackTrace();
-            r.enable("jdk.ThreadAllocationStatistics").withPeriod(Duration.ofSeconds(10));
-            r.enable("jdk.ExecutionSample").withPeriod(Duration.ofMillis(20));
-            r.enable("jdk.GarbageCollection");
-            r.enable("jdk.ZAllocationStall").withStackTrace();
+            if (clean.startsWith("old")) {
+                // what stays in memory: a sample of long-lived objects, where they were made and what holds them
+                r.enable("jdk.OldObjectSample").withStackTrace().with("cutoff", "30 s");
+            } else {
+                r.enable("jdk.ObjectAllocationSample").with("throttle", "1000/s").withStackTrace();
+                r.enable("jdk.ThreadAllocationStatistics").withPeriod(Duration.ofSeconds(10));
+                r.enable("jdk.ExecutionSample").withPeriod(Duration.ofMillis(20));
+                r.enable("jdk.GarbageCollection");
+                r.enable("jdk.ZAllocationStall").withStackTrace();
+            }
             r.setMaxSize(350L << 20);
             r.start();
             rec = r;
