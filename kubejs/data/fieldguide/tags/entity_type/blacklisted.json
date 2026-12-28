@@ -354,10 +354,6 @@
       "required": false
     },
     {
-      "id": "minecraft:phantom",
-      "required": false
-    },
-    {
       "id": "irons_artifice:illificer",
       "required": false
     },
