@@ -1,0 +1,265 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mysticalagriculture:blizz_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blitz_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:basalz_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:signalum_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:lumium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:enderium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:flux_infused_ingot_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:flux_infused_gem_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:hop_graphite_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:grains_of_infinity_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:copper_alloy_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:redstone_alloy_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:conductive_alloy_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:soularium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:dark_steel_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:pulsating_alloy_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:energetic_alloy_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:vibrant_alloy_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:end_steel_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:mystical_flower_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:manasteel_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:elementium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:terrasteel_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:osmium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fluorite_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:refined_glowstone_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:refined_obsidian_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:marble_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:basalt_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:steeleaf_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ironwood_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:knightmetal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fiery_ingot_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:menril_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:aquamarine_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:starmetal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:rock_crystal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:compressed_iron_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:draconium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:yellorium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:cyanite_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sky_stone_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:certus_quartz_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:fluix_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:quartz_enriched_iron_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:energized_steel_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:blazing_crystal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:niotic_crystal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:spirited_crystal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:uraninite_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:gaia_spirit_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:awakened_draconium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:neutronium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nitro_crystal_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:silicon_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:aluminum_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:graphite_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:nickel_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:constantan_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:invar_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:iridium_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:apatite_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:ruby_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:sapphire_crop",
+      "required": false
+    },
+    {
+      "id": "mysticalagriculture:peridot_crop",
+      "required": false
+    }
+  ]
+}
