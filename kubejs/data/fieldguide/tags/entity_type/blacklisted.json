@@ -350,10 +350,6 @@
       "required": false
     },
     {
-      "id": "minecraft:creeper",
-      "required": false
-    },
-    {
       "id": "irons_artifice:illificer",
       "required": false
     },
@@ -366,19 +362,7 @@
       "required": false
     },
     {
-      "id": "quark:forgotten",
-      "required": false
-    },
-    {
       "id": "quark:stoneling",
-      "required": false
-    },
-    {
-      "id": "quark:toretoise",
-      "required": false
-    },
-    {
-      "id": "quark:wraith",
       "required": false
     },
     {
