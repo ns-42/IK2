@@ -65,8 +65,9 @@ public class WfBronze {
         part("encased flanged cogwheels", () -> Cogs.flanged());
         part("encased piston pole", () -> Cogs.pole());
         part("Design n' Decor pieces", () -> Decor.register());
-        part("Create Deco encasings", () -> Encasing.register());
+        part("Create Deco encasings", () -> Encasing.register(bus));
         REG.registerEventListeners(bus);
+        bus.addListener(Encasing::shiftOut);
         bus.addListener(WfBronze::blockEntities);
         bus.addListener(WfBronze::tabs);
     }

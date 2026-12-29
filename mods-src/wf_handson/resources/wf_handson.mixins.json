@@ -18,7 +18,8 @@
     "ChopAxeMixin",
     "ChopRowMixin",
     "ChopTipMixin",
-    "MoreSwitchesMixin"
+    "MoreSwitchesMixin",
+    "DoorsMixin"
   ],
   "injectors": {
     "defaultRequire": 0

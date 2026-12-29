@@ -3,7 +3,7 @@ loaderVersion = "[4,)"
 license = "MIT"
 [[mods]]
 modId = "wf_bronze"
-version = "1.0.0"
+version = "1.0.1"
 displayName = "Bronze Works"
 authors = "ns-42"
 description = '''Bronze versions of the industrial iron blocks of Create, Bits 'n' Bobs and Design n' Decor. Design n' Decor's own bronze pictures are used where it has them; the rest are built by the game from the mods' industrial iron pictures through a bronze palette. None are included here. Parts of the truss pipe code follow Bits 'n' Bobs (MIT, Cake and contributors).'''
