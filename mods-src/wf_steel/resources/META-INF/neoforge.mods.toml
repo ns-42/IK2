@@ -3,7 +3,7 @@ loaderVersion = "[4,)"
 license = "MIT"
 [[mods]]
 modId = "wf_steel"
-version = "1.1.1"
+version = "1.1.2"
 displayName = "Steel Works"
 authors = "ns-42"
 description = '''Steel versions of the industrial iron blocks of Create, Bits 'n' Bobs and Design n' Decor. The pictures are built by the game from those mods' own industrial iron pictures through a steel palette; none are included here. Parts of the truss pipe code follow Bits 'n' Bobs (MIT, Cake and contributors).'''

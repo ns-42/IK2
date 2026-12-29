@@ -67,6 +67,7 @@ public class WfSteel {
         part("Design n' Decor pieces", () -> Decor.register());
         part("Create Deco encasings", () -> Encasing.register(bus));
         REG.registerEventListeners(bus);
+        bus.addListener(Encasing::shiftOut);
         bus.addListener(WfSteel::blockEntities);
         bus.addListener(WfSteel::tabs);
     }
