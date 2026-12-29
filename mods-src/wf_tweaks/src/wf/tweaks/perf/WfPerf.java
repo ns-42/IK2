@@ -31,6 +31,12 @@ public final class WfPerf {
      * 1 translucent (default), 2 cutout without mipmaps, 0 as the mods ship them. Takes effect for chunks built afterwards.
      */
     public static volatile int catwalkMode = 1;
+    /**
+     * aetherFall in wf_perf.properties (wf.tweaks.aetherfall.WfAetherFall): 2 guard (default: the fall out of the Aether is
+     * counted from the sky of the world below, and fall damage at the height of arrival is refused), 1 log (record only),
+     * 0 off.
+     */
+    public static volatile int aetherFall = 2;
     private static volatile long nextTrim;
     private static String histo;
     private static String jfr;
@@ -104,6 +110,8 @@ public final class WfPerf {
             rhinoTrim = !"false".equalsIgnoreCase(p.getProperty("rhinoTrim", "true").trim());
             String cw = p.getProperty("catwalks", "translucent").trim();
             catwalkMode = "off".equalsIgnoreCase(cw) ? 0 : "cutout".equalsIgnoreCase(cw) ? 2 : 1;
+            String af = p.getProperty("aetherFall", "guard").trim();
+            aetherFall = "off".equalsIgnoreCase(af) ? 0 : "log".equalsIgnoreCase(af) ? 1 : 2;
             String h = p.getProperty("histo", "").trim();
             if (histo != null && !h.isEmpty() && !h.equals(histo)) {
                 WfHisto.dump(h);

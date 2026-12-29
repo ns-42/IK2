@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.aetherfall",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FallGroundMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
