@@ -11,6 +11,11 @@
 //    Their gear drops 4% of the time.
 //  - Quest and bounty mobs (named) get the weapon swap but keep their own clothes; Apotheosis bosses are left alone
 //    (their weapons carry affixes). Each mob is geared once (wf_geared).
+//  - Ice and Fire's own vanilla-style swords in a mob's hand (the Dread thralls and knights spawn with them) become
+//    Tinkers weapons too: dread sword -> iron sword, dread knight sword -> steel cleaver, dragonsteel/dragonbone sword ->
+//    steel sword, all on bone handles. 2026-12-29 user: 'a lot of the Dread guys have like vanilla style weapons, which
+//    is not good'. The lich staff and the queen's sword and staff stay (their attacks need them). Checked every time a
+//    Dread mob is loaded, so the ones already standing in a world are changed as well.
 // wfTcTool() is also used by wf_bandits.js. Rhino: var only.
 var $WfgIMod = Java.loadClass('slimeknights.tconstruct.library.tools.item.IModifiable');
 var $WfgTBH = Java.loadClass('slimeknights.tconstruct.library.tools.helper.ToolBuildHandler');
@@ -54,6 +59,26 @@ var WFG_KIND = { sword: 'tconstruct:sword', axe: 'tconstruct:hand_axe', pickaxe:
   shovel: Platform.isLoaded('tinkers_tools') ? 'tinkers_tools:shovel' : 'tconstruct:mattock',
   hoe: Platform.isLoaded('tinkers_tools') ? 'tinkers_tools:hoe' : 'tconstruct:kama' };
 var WFG_VANILLA = /^minecraft:(wooden|stone|golden|iron|diamond|netherite)_(sword|axe|shovel|pickaxe|hoe)$/;
+// Ice and Fire swords a mob may hold -> [Tinkers tool, head material, handle material]
+var WFG_IAF = {
+  'iceandfire:dread_sword': ['tconstruct:sword', 'tconstruct:iron', 'tconstruct:bone'],
+  'iceandfire:dread_knight_sword': ['tconstruct:cleaver', 'tconstruct:steel', 'tconstruct:bone'],
+  'iceandfire:dragonsteel_ice_sword': ['tconstruct:sword', 'tconstruct:steel', 'tconstruct:bone'],
+  'iceandfire:dragonsteel_fire_sword': ['tconstruct:sword', 'tconstruct:steel', 'tconstruct:bone'],
+  'iceandfire:dragonsteel_lightning_sword': ['tconstruct:sword', 'tconstruct:steel', 'tconstruct:bone'],
+  'iceandfire:dragonbone_sword': ['tconstruct:sword', 'tconstruct:bone', 'tconstruct:bone'],
+  'iceandfire:dragonbone_sword_ice': ['tconstruct:sword', 'tconstruct:bone', 'tconstruct:bone'],
+  'iceandfire:dragonbone_sword_fire': ['tconstruct:sword', 'tconstruct:bone', 'tconstruct:bone'],
+  'iceandfire:dragonbone_sword_lightning': ['tconstruct:sword', 'tconstruct:bone', 'tconstruct:bone']
+};
+function wfgConvertIaf(e, slot) {
+  var held = e.getItemBySlot(slot);
+  if (!held || held.isEmpty()) return;
+  var swap = WFG_IAF[String(held.id)];
+  if (!swap) return;
+  var tool = wfTcTool(swap[0], swap[1], swap[2]);
+  if (tool) e.setItemSlot(slot, tool);
+}
 
 var $WfgSkel = Java.loadClass('net.minecraft.world.entity.monster.AbstractSkeleton');
 var $WfgIllu = Java.loadClass('net.minecraft.world.entity.monster.Illusioner');
@@ -119,6 +144,9 @@ EntityEvents.spawned(function (event) {
   var e = event.entity;
   if (!(e instanceof $WfgMob) || e.level.isClientSide()) return;
   if (String(e.type) === 'quark:forgotten') wfgForgotten(e);
+  if (String(e.type).indexOf('iceandfire:dread_') === 0) {
+    try { wfgConvertIaf(e, 'mainhand'); wfgConvertIaf(e, 'offhand'); } catch (err) { console.warn('[wf_mob_gear] dread ' + e.type + ': ' + err); }
+  }
   var pd = e.persistentData;
   if (pd.getBoolean('wf_geared')) return;
   pd.putBoolean('wf_geared', true);
@@ -127,6 +155,8 @@ EntityEvents.spawned(function (event) {
     // weapons: every mob, quest and bounty mobs included
     wfgConvertHand(e, 'mainhand');
     wfgConvertHand(e, 'offhand');
+    wfgConvertIaf(e, 'mainhand');
+    wfgConvertIaf(e, 'offhand');
     // clothes: only the ordinary ones (named quest/bounty mobs come with their own outfit)
     if (e.hasCustomName()) return;
     var type = String(e.type);
