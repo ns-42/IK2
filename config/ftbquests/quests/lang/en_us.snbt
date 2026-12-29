@@ -2629,7 +2629,7 @@
 	quest.709769E2296CC4CD.title: "Legs and Gears"
 	quest.70C71F6416E5A4C3.quest_desc: ["Seven cobblestones make four. They stack in layers, up to eight in a block, and every layer makes the block heavier. Use them to trim a ship that leans."]
 	quest.70C71F6416E5A4C3.title: "Ballast Stones"
-	quest.70E21D404D36EC82.quest_desc: ["Want a new look? Right-click a &6needle and thread&r to change your clothes, or a &6comb&r to change your hairstyle.", "", "To redo your whole character, sneak and right-click a &6bathroom basin&r with an empty hand, or type &e/mca editor&r."]
+	quest.70E21D404D36EC82.quest_desc: ["Want a new look? Right-click a &6needle and thread&r to change your clothes, or a &6comb&r to change your hairstyle.", "", "To redo your whole character, right-click a &6wall mirror&r, or sneak and right-click a &6bathroom basin&r with an empty hand, or type &e/mca editor&r."]
 	quest.70E21D404D36EC82.title: "A New Look"
 	quest.3BC26DBF34740209.quest_desc: [
 		"Requests and deliveries earn &emerchant XP&r, which climbs the ranks: &eRookie, Apprentice, Reliable, Express, Veteran, Elite, Master&r. Higher ranks unlock better requests, pay a little more on deliveries and add a bigger bonus when you bring goods to villagers for their &equests&r."
@@ -6267,4 +6267,35 @@ chapter.14D5A4B50E073036.chapter_subtitle: ["The dead, slimes, goblins, trolls, 
 	quest.3C001647CC4D5DBB.quest_desc: ["Scan a creature that is invisible. A Splash Potion of Invisibility thrown at an animal will do, if you remember where it stood."]
 	quest.3C001647CC4D5DBB.title: "Unseen"
 	image.48F1DF1BC30009FE.title: "With a Spyglass"
+	quest.0E2B32339E39505D.quest_desc: ["One block of stone bricks and an iron nugget."]
+	quest.0E2B32339E39505D.title: "Washbasin"
+	quest.1ADC379D57079854.quest_desc: ["Two stone brick blocks and an iron nugget. It can be built from many other stones, and from iron or gold."]
+	quest.1ADC379D57079854.title: "Bathtub"
+	quest.37E6FBDAAB389A88.quest_desc: ["Three brick blocks and five planks make three counters."]
+	quest.37E6FBDAAB389A88.title: "Kitchen Counter"
+	quest.4C9274341E8FAE9D.quest_desc: ["Four slabs around a clock make three of them."]
+	quest.4C9274341E8FAE9D.title: "Wall Clock"
+	quest.50348CE291BEE153.quest_desc: ["Eight planks around an amethyst shard make three."]
+	quest.50348CE291BEE153.title: "Wall Mirror"
+	quest.51AC64A2F49A7EEE.quest_desc: ["The same counter built around a cauldron."]
+	quest.51AC64A2F49A7EEE.title: "Sink Counter"
+	quest.58DEB9441E8EC221.quest_desc: ["Five stone brick blocks make six pieces, and three more make four spouts."]
+	quest.58DEB9441E8EC221.title: "Garden Fountain"
+	quest.70E72F5C21003801.quest_desc: ["The same counter built around a chest."]
+	quest.70E72F5C21003801.title: "Storage Counter"
+	quest.7486F261E1AE2385.quest_desc: ["One white wool and four string."]
+	quest.7486F261E1AE2385.title: "Cushion"
+	quest.7B5F811D5A2B4052.quest_desc: ["A wall clock on two planks makes three. This one ticks."]
+	quest.7B5F811D5A2B4052.title: "Grandfather Clock"
+	task.3AB5C9D1E272BB7A.title: "Any cushion"
+	task.7569B42A0B6B8605.title: "Any wall clock"
+	task.043CB4E47F344600.title: "Any grandfather clock"
+	task.7D633D66A2DD2BAA.title: "Any kitchen counter"
+	task.2F9946A1491D44F2.title: "Any storage counter"
+	task.05613176CBDCFA9D.title: "Any sink counter"
+	task.7DD08AC6B5B587E1.title: "Any bathtub"
+	task.3F8C6050CB6613D5.title: "Any washbasin"
+	task.57DCFE92D3B3F354.title: "Any wall mirror"
+	task.6571523940A3D9D2.title: "Any fountain"
+	task.3686E4FFFCF5FAA5.title: "Any fountain spout"
 }

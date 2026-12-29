@@ -2271,5 +2271,306 @@
 			x: 2.5501d
 			y: 11.4d
 		}
+		{
+			dependencies: ["5C8966811C65CEDB"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:cushion"
+			}
+			id: "7486F261E1AE2385"
+			optional: true
+			rewards: [
+				{
+					id: "7FDB73F7C9D8BB23"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "50D39A9BCE3FDA84"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3AB5C9D1E272BB7A"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:cushion)item(cozyhome:hay_cushion)item(cozyhome:trader_cushion))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.9001d
+			y: 11.1d
+		}
+		{
+			dependencies: [
+				"37E6FBDAAB389A88"
+				"299C5AE89E532A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:oak_wall_clock"
+			}
+			id: "4C9274341E8FAE9D"
+			rewards: [
+				{
+					id: "7CCC858EC2FF7332"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "420DA044C083A973"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7569B42A0B6B8605"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:acacia_wall_clock)item(cozyhome:bamboo_wall_clock)item(cozyhome:birch_wall_clock)item(cozyhome:cherry_wall_clock)item(cozyhome:crimson_wall_clock)item(cozyhome:dark_oak_wall_clock)item(cozyhome:glass_wall_clock)item(cozyhome:iron_wall_clock)item(cozyhome:jungle_wall_clock)item(cozyhome:mangrove_wall_clock)item(cozyhome:oak_wall_clock)item(cozyhome:ominous_wall_clock)item(cozyhome:spruce_wall_clock)item(cozyhome:undead_wall_clock)item(cozyhome:warped_wall_clock))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.5003d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4C9274341E8FAE9D"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:oak_grandfather_clock"
+			}
+			id: "7B5F811D5A2B4052"
+			rewards: [
+				{
+					id: "046515CF3DDB73C2"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "4D69C473586E2442"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "043CB4E47F344600"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:acacia_grandfather_clock)item(cozyhome:bamboo_grandfather_clock)item(cozyhome:birch_grandfather_clock)item(cozyhome:cherry_grandfather_clock)item(cozyhome:crimson_grandfather_clock)item(cozyhome:dark_oak_grandfather_clock)item(cozyhome:glass_grandfather_clock)item(cozyhome:iron_grandfather_clock)item(cozyhome:jungle_grandfather_clock)item(cozyhome:mangrove_grandfather_clock)item(cozyhome:oak_grandfather_clock)item(cozyhome:ominous_grandfather_clock)item(cozyhome:spruce_grandfather_clock)item(cozyhome:undead_grandfather_clock)item(cozyhome:warped_grandfather_clock))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.5003d
+			y: -9.75d
+		}
+		{
+			dependencies: ["068F00BBE7EBA497"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:oak_counter"
+			}
+			id: "37E6FBDAAB389A88"
+			rewards: [
+				{
+					id: "741A2CCBC0281AD7"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "617EF979FCCF4224"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7D633D66A2DD2BAA"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:acacia_counter)item(cozyhome:bamboo_counter)item(cozyhome:birch_counter)item(cozyhome:cherry_counter)item(cozyhome:crimson_counter)item(cozyhome:dark_oak_counter)item(cozyhome:jungle_counter)item(cozyhome:mangrove_counter)item(cozyhome:oak_counter)item(cozyhome:spruce_counter)item(cozyhome:warped_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 8.2d
+			y: -3.5d
+		}
+		{
+			dependencies: ["37E6FBDAAB389A88"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:oak_storage_counter"
+			}
+			id: "70E72F5C21003801"
+			rewards: [
+				{
+					id: "7C407C89C65A3923"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "084F8DBB3494DBFB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "2F9946A1491D44F2"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:acacia_storage_counter)item(cozyhome:bamboo_storage_counter)item(cozyhome:birch_storage_counter)item(cozyhome:cherry_storage_counter)item(cozyhome:crimson_storage_counter)item(cozyhome:dark_oak_storage_counter)item(cozyhome:jungle_storage_counter)item(cozyhome:mangrove_storage_counter)item(cozyhome:oak_storage_counter)item(cozyhome:spruce_storage_counter)item(cozyhome:warped_storage_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.45d
+			y: -2.7499d
+		}
+		{
+			dependencies: ["37E6FBDAAB389A88"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:oak_sink_counter"
+			}
+			id: "51AC64A2F49A7EEE"
+			rewards: [
+				{
+					id: "7E1EA20FB2F50277"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "30E9662A33D17947"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "05613176CBDCFA9D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:acacia_sink_counter)item(cozyhome:bamboo_sink_counter)item(cozyhome:birch_sink_counter)item(cozyhome:cherry_sink_counter)item(cozyhome:crimson_sink_counter)item(cozyhome:dark_oak_sink_counter)item(cozyhome:jungle_sink_counter)item(cozyhome:mangrove_sink_counter)item(cozyhome:oak_sink_counter)item(cozyhome:spruce_sink_counter)item(cozyhome:warped_sink_counter))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.45d
+			y: -4.2501d
+		}
+		{
+			dependencies: ["37E6FBDAAB389A88"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:stone_brick_bathtub"
+			}
+			id: "1ADC379D57079854"
+			rewards: [
+				{
+					id: "079564C9023FE0B9"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "1382AB1572C3F77F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "7DD08AC6B5B587E1"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:andesite_bathtub)item(cozyhome:blackstone_bathtub)item(cozyhome:brick_bathtub)item(cozyhome:calcite_bathtub)item(cozyhome:deepslate_bathtub)item(cozyhome:diorite_bathtub)item(cozyhome:endstone_bathtub)item(cozyhome:gold_bathtub)item(cozyhome:granite_bathtub)item(cozyhome:iron_bathtub)item(cozyhome:mossy_stone_brick_bathtub)item(cozyhome:mud_bathtub)item(cozyhome:nether_brick_bathtub)item(cozyhome:prismarine_bathtub)item(cozyhome:purpur_bathtub)item(cozyhome:red_nether_brick_bathtub)item(cozyhome:red_sandstone_bathtub)item(cozyhome:sandstone_bathtub)item(cozyhome:stone_brick_bathtub)item(cozyhome:tuff_bathtub))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 10.45d
+			y: -5.7502d
+		}
+		{
+			dependencies: ["1ADC379D57079854"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:stone_brick_sink"
+			}
+			id: "0E2B32339E39505D"
+			rewards: [
+				{
+					id: "669A75B33747811C"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "23FA083576756B06"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "3F8C6050CB6613D5"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:andesite_sink)item(cozyhome:blackstone_sink)item(cozyhome:brick_sink)item(cozyhome:calcite_sink)item(cozyhome:deepslate_sink)item(cozyhome:diorite_sink)item(cozyhome:endstone_sink)item(cozyhome:gold_sink)item(cozyhome:granite_sink)item(cozyhome:iron_sink)item(cozyhome:mossy_stone_brick_sink)item(cozyhome:mud_sink)item(cozyhome:nether_brick_sink)item(cozyhome:prismarine_sink)item(cozyhome:purpur_sink)item(cozyhome:red_nether_brick_sink)item(cozyhome:red_sandstone_sink)item(cozyhome:sandstone_sink)item(cozyhome:stone_brick_sink)item(cozyhome:tuff_sink))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.7d
+			y: -5.0001d
+		}
+		{
+			dependencies: ["1ADC379D57079854"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:oak_wall_mirror"
+			}
+			id: "50348CE291BEE153"
+			rewards: [
+				{
+					id: "15036717591B64B5"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "3AF1002BF1162A2A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "57DCFE92D3B3F354"
+				item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:acacia_wall_mirror)item(cozyhome:bamboo_wall_mirror)item(cozyhome:birch_wall_mirror)item(cozyhome:cherry_wall_mirror)item(cozyhome:crimson_wall_mirror)item(cozyhome:dark_oak_wall_mirror)item(cozyhome:jungle_wall_mirror)item(cozyhome:mangrove_wall_mirror)item(cozyhome:oak_wall_mirror)item(cozyhome:spruce_wall_mirror)item(cozyhome:warped_wall_mirror))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.7d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1ADC379D57079854"]
+			hide_dependency_lines: false
+			icon: {
+				id: "cozyhome:stone_brick_fountain"
+			}
+			id: "58DEB9441E8EC221"
+			rewards: [
+				{
+					id: "47BF947DD0DC30DC"
+					table_id: 4243410643638925247L
+					type: "random"
+				}
+				{
+					id: "7365A390342B7D4C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6571523940A3D9D2"
+					item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:andesite_fountain)item(cozyhome:blackstone_fountain)item(cozyhome:brick_fountain)item(cozyhome:calcite_fountain)item(cozyhome:deepslate_fountain)item(cozyhome:diorite_fountain)item(cozyhome:endstone_fountain)item(cozyhome:granite_fountain)item(cozyhome:mossy_stone_brick_fountain)item(cozyhome:mud_fountain)item(cozyhome:nether_brick_fountain)item(cozyhome:prismarine_fountain)item(cozyhome:purpur_fountain)item(cozyhome:red_nether_brick_fountain)item(cozyhome:red_sandstone_fountain)item(cozyhome:sandstone_fountain)item(cozyhome:stone_brick_fountain)item(cozyhome:tuff_fountain))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "3686E4FFFCF5FAA5"
+					item: { components: { "ftbfiltersystem:filter": "or(item(cozyhome:andesite_fountain_spout)item(cozyhome:blackstone_fountain_spout)item(cozyhome:brick_fountain_spout)item(cozyhome:calcite_fountain_spout)item(cozyhome:deepslate_fountain_spout)item(cozyhome:diorite_fountain_spout)item(cozyhome:endstone_fountain_spout)item(cozyhome:granite_fountain_spout)item(cozyhome:mossy_stone_brick_fountain_spout)item(cozyhome:mud_fountain_spout)item(cozyhome:nether_brick_fountain_spout)item(cozyhome:prismarine_fountain_spout)item(cozyhome:purpur_fountain_spout)item(cozyhome:red_nether_brick_fountain_spout)item(cozyhome:red_sandstone_fountain_spout)item(cozyhome:sandstone_fountain_spout)item(cozyhome:stone_brick_fountain_spout)item(cozyhome:tuff_fountain_spout))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 12.7d
+			y: -8.0004d
+		}
 	]
 }
