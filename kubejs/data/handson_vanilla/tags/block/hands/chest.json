@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "sophisticated_emerald_upgrade:emerald_chest", "required": false }
+  ]
+}

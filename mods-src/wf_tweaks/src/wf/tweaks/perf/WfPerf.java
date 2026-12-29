@@ -26,6 +26,11 @@ public final class WfPerf {
     public static volatile boolean frames = false;
     /** Drops KubeJS's method lists of item and block classes once a minute (they are rebuilt when needed). */
     public static volatile boolean rhinoTrim = true;
+    /**
+     * catwalks in wf_perf.properties: how catwalk blocks are drawn (wf.tweaks.look.WfCatwalks, client).
+     * 1 translucent (default), 2 cutout without mipmaps, 0 as the mods ship them. Takes effect for chunks built afterwards.
+     */
+    public static volatile int catwalkMode = 1;
     private static volatile long nextTrim;
     private static String histo;
     private static String jfr;
@@ -97,6 +102,8 @@ public final class WfPerf {
                 WfFrameWatch.limit = 25_000_000L;
             }
             rhinoTrim = !"false".equalsIgnoreCase(p.getProperty("rhinoTrim", "true").trim());
+            String cw = p.getProperty("catwalks", "translucent").trim();
+            catwalkMode = "off".equalsIgnoreCase(cw) ? 0 : "cutout".equalsIgnoreCase(cw) ? 2 : 1;
             String h = p.getProperty("histo", "").trim();
             if (histo != null && !h.isEmpty() && !h.equals(histo)) {
                 WfHisto.dump(h);
