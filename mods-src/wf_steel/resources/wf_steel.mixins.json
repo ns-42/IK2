@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.steel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "CtSilentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

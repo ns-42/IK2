@@ -1,0 +1,26 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.pipes",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BePersistAccessor",
+    "CatwalkClickMixin",
+    "SupportClickMixin",
+    "CatwalkPipeMixin",
+    "CatwalkGlassPipeMixin",
+    "SupportPipeMixin",
+    "GlassPipeBlockMixin",
+    "AxisPipeBlockMixin",
+    "BlockDropsMixin",
+    "BlockCloneMixin",
+    "EncasingVariantsMixin",
+    "SmartBeClientReadMixin"
+  ],
+  "client": [
+    "PipeAttachmentModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

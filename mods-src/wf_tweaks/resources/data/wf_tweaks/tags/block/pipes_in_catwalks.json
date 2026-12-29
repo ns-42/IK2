@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "createcasing:andesite_fluid_pipe", "required": false},
+    {"id": "createcasing:brass_fluid_pipe", "required": false},
+    {"id": "createcasing:zinc_fluid_pipe", "required": false},
+    {"id": "createpropulsion:platinum_pipe", "required": false},
+    {"id": "loconautics:industrial_pipe", "required": false},
+    {"id": "creativeengineering:steel_pipe", "required": false}
+  ]
+}
