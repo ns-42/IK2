@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deep_aether"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "deep_aether:clorite"
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "chance": 0.1,
+      "id": "deep_aether:skyjade"
+    },
+    {
+      "chance": 0.1,
+      "id": "aether:ambrosium_shard"
+    }
+  ]
+}
