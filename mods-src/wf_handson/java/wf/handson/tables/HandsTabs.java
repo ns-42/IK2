@@ -5,8 +5,10 @@ import com.pockyl.diegesis.impl.client.DiegesisClientRuntime;
 import com.pockyl.diegesis.impl.client.focus.FocusController;
 import java.util.ArrayList;
 import java.util.List;
+import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.core.BlockPos;
@@ -16,7 +18,10 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.MenuProvider;
+import net.minecraft.world.Nameable;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
@@ -27,6 +32,7 @@ import wf.handson.WfHandson;
 /**
  * 12-30 (user: "the tab should probably be somewhere in the hands-on thing"): the tables that touch the crafting station
  * as a row of buttons at the top of the hands-on view, and the way back from a Tinkers' window into the hands-on view.
+ * The chests and barrels beside them have a button too (Stores), and the row stays over a chest opened with it.
  */
 public final class HandsTabs {
     private static final ResourceLocation PLAIN = ResourceLocation.withDefaultNamespace("widget/button");
@@ -36,49 +42,74 @@ public final class HandsTabs {
     private static final int STEP = SIZE + 2;
     private static final int TOP = 4;
 
-    private record Tab(BlockPos pos, ItemStack icon, Component name, boolean here) {
+    private record Tab(BlockPos pos, ItemStack icon, Component name, boolean here, boolean store) {
     }
 
     private static List<Tab> tabs = List.of();
     private static BlockPos tabsOf;
+    private static BlockPos tabsHere;
     private static long tabsAt;
 
     private HandsTabs() {
     }
 
-    /** none, unless he works by hand at a crafting station with another table beside it */
+    /** the station the open chest was reached from, and that chest */
+    private static BlockPos storeFrom;
+    private static BlockPos storeAt;
+    private static long storeClicked;
+    private static boolean inStore;
+
+    /** none, unless he works by hand at a crafting station with a table or chest beside it, or has a chest open from there */
     private static List<Tab> shown() {
         Minecraft minecraft = Minecraft.getInstance();
+        if (minecraft.level == null) return List.of();
+        if (inStore && storeFrom != null && minecraft.screen instanceof AbstractContainerScreen<?>) return row(minecraft, storeFrom, storeAt);
         FocusController focus = FocusController.get();
         ClientStation station = focus.station();
-        if (minecraft.level == null || station == null || !focus.holdsScreen() || focus.hidesInterface() || station.isHeld() || station.isEntity()) {
-            return List.of();
-        }
-        BlockPos at = station.pos();
+        if (station == null || !focus.holdsScreen() || focus.hidesInterface() || station.isHeld() || station.isEntity()) return List.of();
+        return row(minecraft, station.pos(), station.pos());
+    }
+
+    private static List<Tab> row(Minecraft minecraft, BlockPos station, BlockPos here) {
         long now = minecraft.level.getGameTime();
-        if (!at.equals(tabsOf) || now - tabsAt >= 10 || now < tabsAt) {
-            tabsOf = at.immutable();
+        if (!station.equals(tabsOf) || !here.equals(tabsHere) || now - tabsAt >= 10 || now < tabsAt) {
+            tabsOf = station.immutable();
+            tabsHere = here.immutable();
             tabsAt = now;
-            tabs = look(minecraft, tabsOf);
+            tabs = look(minecraft, tabsOf, tabsHere);
         }
         return tabs;
     }
 
-    private static List<Tab> look(Minecraft minecraft, BlockPos at) {
-        if (!WfHandson.station(minecraft.level.getBlockState(at)) || !Tables.table(minecraft.level, at)) return List.of();
-        List<BlockPos> joined = Tables.joined(minecraft.level, at);
-        if (joined.size() < 2) return List.of();
+    private static List<Tab> look(Minecraft minecraft, BlockPos at, BlockPos here) {
+        Level level = minecraft.level;
+        if (!WfHandson.station(level.getBlockState(at)) || !Tables.table(level, at)) return List.of();
+        List<BlockPos> joined = Tables.joined(level, at);
+        List<BlockPos> stores = Stores.beside(level, at, joined);
+        if (joined.size() + stores.size() < 2) return List.of();
         List<Tab> found = new ArrayList<>();
-        for (BlockPos pos : joined) {
-            BlockState state = minecraft.level.getBlockState(pos);
-            Component name = minecraft.level.getBlockEntity(pos) instanceof MenuProvider table ? table.getDisplayName() : state.getBlock().getName();
-            found.add(new Tab(pos, state.getBlock().getCloneItemStack(minecraft.level, pos, state), name, pos.equals(at)));
-        }
+        for (BlockPos pos : joined) found.add(tab(minecraft, pos, here, false));
+        for (BlockPos pos : stores) found.add(tab(minecraft, pos, here, true));
         return found;
     }
 
+    private static Tab tab(Minecraft minecraft, BlockPos pos, BlockPos here, boolean store) {
+        BlockState state = minecraft.level.getBlockState(pos);
+        BlockEntity entity = minecraft.level.getBlockEntity(pos);
+        // with the block entity asked too: a Sophisticated chest has its wood and colours from there
+        ItemStack icon = store ? state.getCloneItemStack(face(minecraft.player, pos), minecraft.level, pos, minecraft.player)
+            : state.getBlock().getCloneItemStack(minecraft.level, pos, state);
+        Component name = entity instanceof MenuProvider menu ? menu.getDisplayName()
+            : entity instanceof Nameable named ? named.getDisplayName() : state.getBlock().getName();
+        return new Tab(pos, icon, name, pos.equals(here), store);
+    }
+
     private static int left(int count) {
-        return (Minecraft.getInstance().getWindow().getGuiScaledWidth() - (count * STEP - 2)) / 2;
+        Minecraft minecraft = Minecraft.getInstance();
+        int wide = count * STEP - 2;
+        // a chest's window that reaches up to the row: beside it instead, where there is room
+        if (minecraft.screen instanceof AbstractContainerScreen<?> window && window.getGuiTop() < TOP + SIZE + 2 && window.getGuiLeft() >= wide + 4) return 2;
+        return (minecraft.getWindow().getGuiScaledWidth() - wide) / 2;
     }
 
     private static Tab at(double x, double y) {
@@ -115,12 +146,65 @@ public final class HandsTabs {
         if (tab == null) return false;
         if (button != 0 || tab.here) return true;
         Minecraft minecraft = Minecraft.getInstance();
+        LocalPlayer player = minecraft.player;
+        if (player == null) return true;
+        boolean station = WfHandson.station(minecraft.level.getBlockState(tab.pos));
+        if (tab.store && !player.canInteractWithBlock(tab.pos, 1.0)) {
+            player.displayClientMessage(Component.translatable("wf_handson.too_far"), true);
+            return true;
+        }
+        BlockPos from = tabsOf;
+        boolean fromStore = inStore && minecraft.screen instanceof AbstractContainerScreen<?>;
+        if (fromStore && station && back(tab.pos)) return true;
         minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
-        // another station worked by hand: over to it, as Hands-On goes to a neighbour
-        if (WfHandson.station(minecraft.level.getBlockState(tab.pos)) && DiegesisClientRuntime.goOver(tab.pos, 0.5F)) return true;
-        FocusController.get().requestExit(); // closes the station at once, so the server opens the next table after it
-        TinkerNetwork.getInstance().sendToServer(new StationTabPacket(tab.pos));
+        if (!fromStore) {
+            // another station worked by hand: over to it, as Hands-On goes to a neighbour
+            if (station && DiegesisClientRuntime.goOver(tab.pos, 0.5F)) return true;
+            FocusController.get().requestExit(); // closes the station at once, so the server opens the next table after it
+        }
+        if (tab.store) {
+            storeFrom = from;
+            storeAt = tab.pos;
+            storeClicked = Util.getMillis();
+            use(player, tab.pos);
+        } else {
+            inStore = false; // Tinkers' windows have their own tabs
+            TinkerNetwork.getInstance().sendToServer(new StationTabPacket(tab.pos));
+        }
         return true;
+    }
+
+    /** a window opens: the row stays over it when it is the chest just clicked, and until the windows are closed */
+    public static void opening(boolean fromNothing, boolean window) {
+        if (window && storeClicked != 0L && Util.getMillis() - storeClicked < 3000L) {
+            storeClicked = 0L;
+            inStore = true;
+        } else if (fromNothing) {
+            inStore = false;
+        }
+    }
+
+    public static boolean inStore() {
+        return inStore;
+    }
+
+    /** as if he had clicked the block himself */
+    private static void use(LocalPlayer player, BlockPos pos) {
+        Minecraft minecraft = Minecraft.getInstance();
+        minecraft.tell(() -> { // not while the window is being drawn
+            if (minecraft.player != player || minecraft.gameMode == null) return;
+            if (player.containerMenu != player.inventoryMenu) player.closeContainer();
+            minecraft.gameMode.useItemOn(player, InteractionHand.MAIN_HAND, face(player, pos));
+        });
+    }
+
+    /** the middle of the side of the block that looks at him */
+    private static BlockHitResult face(LocalPlayer player, BlockPos pos) {
+        Vec3 center = pos.getCenter();
+        Vec3 eye = player.getEyePosition();
+        Direction face = Direction.getNearest(eye.x - center.x, eye.y - center.y, eye.z - center.z);
+        Vec3 at = center.add(face.getStepX() * 0.5, face.getStepY() * 0.5, face.getStepZ() * 0.5);
+        return new BlockHitResult(at, face, pos, false);
     }
 
     /**
@@ -135,15 +219,7 @@ public final class HandsTabs {
             return false;
         }
         minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
-        minecraft.tell(() -> { // not while the window is being drawn
-            if (minecraft.player != player) return;
-            player.closeContainer();
-            Vec3 center = pos.getCenter();
-            Vec3 eye = player.getEyePosition();
-            Direction face = Direction.getNearest(eye.x - center.x, eye.y - center.y, eye.z - center.z);
-            Vec3 at = center.add(face.getStepX() * 0.5, face.getStepY() * 0.5, face.getStepZ() * 0.5);
-            minecraft.gameMode.useItemOn(player, InteractionHand.MAIN_HAND, new BlockHitResult(at, face, pos, false));
-        });
+        use(player, pos);
         return true;
     }
 }

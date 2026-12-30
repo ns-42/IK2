@@ -9,6 +9,8 @@ import wf.tweaks.ragfix.client.WfRagFix;
 /**
  * The human body's own size factors (1, or 0.5 and 0.75 for a baby's body and head), from which its boxes, joints,
  * slack and weights are made, times the size of the goblin being built (RagNpcBodyMixin); 1 for everybody else.
+ * (index is ONE number in Mixin's annotation: 1.0.133 was built against a stand-in that had a list there, and this mixin
+ * did not load.)
  */
 @Pseudo
 @Mixin(targets = "com.raiiiden.ragdollified.RagdollBodyFactory", remap = false)

@@ -1,0 +1,5 @@
+{
+  "wf_handson.station_arm": "Your arm at stations",
+  "wf_handson.station_arm.hint": "On: your own arm reaches in while you work at a station. Off: just the mouse pointer. Only on your own screen: other players see your arms at work either way. \"Your own hand\" below must be on too.",
+  "wf_handson.too_far": "Too far away"
+}

@@ -19,7 +19,10 @@
     "ChopTipMixin",
     "MoreSwitchesMixin",
     "DoorsMixin",
-    "OwnArmsMixin"
+    "OwnArmsMixin",
+    "ArmSwitchMixin",
+    "ExtrasArmMixin",
+    "ExtrasPailMixin"
   ],
   "injectors": {
     "defaultRequire": 0
