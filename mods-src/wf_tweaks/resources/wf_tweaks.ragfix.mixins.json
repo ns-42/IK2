@@ -16,7 +16,10 @@
     "RagOverMixin",
     "RagSkinMixin",
     "RagLimbSkinMixin",
-    "RagSettleMixin"
+    "RagSettleMixin",
+    "RagNpcBodyMixin",
+    "RagNpcSizeMixin",
+    "RagNpcArmorMixin"
   ],
   "injectors": {
     "defaultRequire": 0

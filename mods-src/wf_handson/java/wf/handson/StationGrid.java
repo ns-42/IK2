@@ -22,6 +22,8 @@ public final class StationGrid extends RecipeBookMenu<CraftingInput, CraftingRec
         slots.addAll(menu.slots);
     }
 
+    AbstractContainerMenu menu() { return menu; }
+
     @Override public ItemStack getCarried() { return menu.getCarried(); }
 
     @Override public void fillCraftSlotsStackedContents(StackedContents contents) {

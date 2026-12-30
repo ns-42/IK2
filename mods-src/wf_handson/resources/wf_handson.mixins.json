@@ -12,7 +12,6 @@
     "ApothPayloadMixin",
     "ApothLookMixin",
     "LyingMixin",
-    "SideInvoker",
     "PlainFurnaceMixin",
     "CauldronRowsMixin",
     "ChopAxeMixin",

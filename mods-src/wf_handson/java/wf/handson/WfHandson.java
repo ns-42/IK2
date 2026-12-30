@@ -50,8 +50,8 @@ public final class WfHandson {
     public static boolean opens(Player player, BlockPos pos, BlockState state) {
         ResourceLocation id = BuiltInRegistries.BLOCK.getKey(state.getBlock());
         if (id.getNamespace().equals("craftingstation")) {
-            // The slab is half as high as the scene; beside a chest the window shows the chest too.
-            return id.equals(STATION) && !player.isShiftKeyDown() && !Sides.any(player.level(), pos, player);
+            // The slab is half as high as the scene. Sneaking opens the window with the chests and tables beside it.
+            return id.equals(STATION) && !player.isShiftKeyDown();
         }
         if (id.getNamespace().equals("tconstruct")) return false;
         if (apothTable(state) || state.is(Blocks.ENCHANTING_TABLE) && apoth()) return !player.isShiftKeyDown();

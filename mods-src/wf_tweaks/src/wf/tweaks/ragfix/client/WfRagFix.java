@@ -143,6 +143,31 @@ public final class WfRagFix {
         return Float.isFinite(all) && all >= 0.05F && all <= 16.0F ? all : scale;
     }
 
+    /** the size of an Easy NPC mob (our goblins) whose human ragdoll is drawn at that size by wf_layers; 1 for all others */
+    public static float npcSize(String mobType, float size) {
+        return WfPerf.ragScale && mobType != null && mobType.startsWith("easy_npc:") && size > 0.05F && size < 4.0F
+            && Math.abs(size - 1.0F) >= 0.01F ? size : 1.0F;
+    }
+
+    /** ragdolls are built on the game's and on a physics thread */
+    private static final ThreadLocal<Float> BUILDING = new ThreadLocal<>();
+    /** render thread only: the size of the ragdoll being drawn */
+    public static float drawing = 1.0F;
+
+    public static void building(float size) {
+        if (size == 1.0F) {
+            BUILDING.remove();
+        } else {
+            BUILDING.set(size);
+            say("npcSize", "ragdolls: small and large goblins get a body and armour of their size");
+        }
+    }
+
+    public static float building() {
+        Float size = BUILDING.get();
+        return size == null ? 1.0F : size;
+    }
+
     /** which model each mob was last drawn with (render thread only); some renderers switch between adult and baby */
     private static final Int2ObjectOpenHashMap<EntityModel<?>> LAST_MODEL = new Int2ObjectOpenHashMap<>();
     /** set only while one mob is measured again: the model to measure, whatever the renderer holds at that moment */
