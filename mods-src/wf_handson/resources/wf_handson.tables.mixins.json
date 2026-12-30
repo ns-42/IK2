@@ -9,7 +9,9 @@
     "StationSidesMixin"
   ],
   "client": [
-    "StationScreenMixin"
+    "StationScreenMixin",
+    "HandsTabsMixin",
+    "TinkerTabsMixin"
   ],
   "injectors": {
     "defaultRequire": 0
