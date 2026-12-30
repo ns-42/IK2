@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.jeilook",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "JeiDefaultStatusMixin",
+    "JeiCategoryNameMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
