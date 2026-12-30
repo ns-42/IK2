@@ -9,7 +9,8 @@
   "client": [
     "DreadRenderersMixin",
     "DreadClientTypeMixin",
-    "DreadModelCacheMixin"
+    "DreadModelCacheMixin",
+    "CarcassModelMixin"
   ],
   "injectors": {
     "defaultRequire": 0

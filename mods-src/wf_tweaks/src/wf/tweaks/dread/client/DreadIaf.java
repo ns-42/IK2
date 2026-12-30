@@ -62,6 +62,7 @@ final class DreadIaf {
             return null;
         }
         EntityRenderer<?> ours = new WfThrallRenderer(context);
+        WfPlainModels.thrall = made.get(thrall) instanceof LivingEntityRenderer<?, ?> own ? own.getModel() : null;
         ImmutableMap.Builder<EntityType<?>, EntityRenderer<?>> out = ImmutableMap.builder();
         for (Map.Entry<EntityType<?>, EntityRenderer<?>> e : made.entrySet()) {
             out.put(e.getKey(), e.getKey() == thrall ? ours : e.getValue());

@@ -45,6 +45,8 @@ public final class WfPerf {
      */
     public static volatile boolean dreadAnim = true;
     public static volatile boolean dreadRagdoll = true;
+    /** Ice and Fire Butchery takes carcasses and trophy heads from models no resource pack has rebuilt; counts from the next start */
+    public static volatile boolean plainTrophies = true;
     /**
      * Corrections to Ragdollified's measured ragdolls (wf.tweaks.ragfix). ragGiraffe: a four-legged model whose front legs
      * are called arms is not taken for a human. ragScale: the renderer's scale method is found by name. ragRemeasure: a
@@ -130,6 +132,7 @@ public final class WfPerf {
             catwalkMode = "off".equalsIgnoreCase(cw) ? 0 : "cutout".equalsIgnoreCase(cw) ? 2 : 1;
             boolean dreadAll = !"off".equalsIgnoreCase(p.getProperty("dread", "on").trim());
             dreadAnim = dreadAll && !"off".equalsIgnoreCase(p.getProperty("dreadAnim", "on").trim());
+            plainTrophies = !"off".equalsIgnoreCase(p.getProperty("plainTrophies", "on").trim());
             dreadRagdoll = dreadAll && !"off".equalsIgnoreCase(p.getProperty("dreadRagdoll", "on").trim());
             ragGiraffe = !"off".equalsIgnoreCase(p.getProperty("ragGiraffe", "on").trim());
             ragScale = !"off".equalsIgnoreCase(p.getProperty("ragScale", "on").trim());
