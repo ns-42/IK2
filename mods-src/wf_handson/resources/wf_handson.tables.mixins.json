@@ -6,7 +6,9 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "StationBlockMixin",
-    "StationSidesMixin"
+    "StationSidesMixin",
+    "SophisticatedStationMixin",
+    "SophisticatedTablesMixin"
   ],
   "client": [
     "StationScreenMixin",
