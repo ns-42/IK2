@@ -13,7 +13,8 @@
   "client": [
     "StationScreenMixin",
     "HandsTabsMixin",
-    "TinkerTabsMixin"
+    "TinkerTabsMixin",
+    "SideRoomMixin"
   ],
   "injectors": {
     "defaultRequire": 0

@@ -198,11 +198,16 @@ public final class HandsTabs {
         });
     }
 
-    /** the middle of the side of the block that looks at him */
+    /** the middle of the side of the block that looks at him, or of the next best one where that would not open it */
     private static BlockHitResult face(LocalPlayer player, BlockPos pos) {
         Vec3 center = pos.getCenter();
         Vec3 eye = player.getEyePosition();
-        Direction face = Direction.getNearest(eye.x - center.x, eye.y - center.y, eye.z - center.z);
+        Vec3 to = eye.subtract(center);
+        Direction front = Stores.front(player.level().getBlockState(pos));
+        Direction face = null;
+        for (Direction side : Direction.values()) {
+            if (side != front && (face == null || to.dot(Vec3.atLowerCornerOf(side.getNormal())) > to.dot(Vec3.atLowerCornerOf(face.getNormal())))) face = side;
+        }
         Vec3 at = center.add(face.getStepX() * 0.5, face.getStepY() * 0.5, face.getStepZ() * 0.5);
         return new BlockHitResult(at, face, pos, false);
     }

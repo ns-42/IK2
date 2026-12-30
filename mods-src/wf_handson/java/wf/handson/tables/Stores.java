@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.Container;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.level.Level;
@@ -15,8 +16,8 @@ import net.minecraft.world.level.block.state.properties.ChestType;
 
 /**
  * 12-30 (user: "It's not registering sophisticated barrel in like the switching thing in the top"): the chests, barrels
- * and shulker boxes that touch the crafting station or a table joined to it. Not the limited barrels, which are worked by
- * clicking their front, and nothing as small as a hopper or a furnace.
+ * and shulker boxes that touch the crafting station or a table joined to it, the limited barrels among them (user: "They do have a GUI,
+ * so it's fine."). Nothing as small as a hopper or a furnace.
  */
 public final class Stores {
     private static final int MOST = 6;
@@ -44,13 +45,15 @@ public final class Stores {
 
     static boolean store(BlockEntity entity) {
         if (entity == null) return false;
-        boolean sophisticated = false;
         for (Class<?> c = entity.getClass(); c != null && c != BlockEntity.class; c = c.getSuperclass()) {
-            String name = c.getName();
-            if (name.equals("net.p3pp3rf1y.sophisticatedstorage.block.LimitedBarrelBlockEntity")) return false;
-            if (name.equals("net.p3pp3rf1y.sophisticatedstorage.block.StorageBlockEntity")) sophisticated = true;
+            if (c.getName().equals("net.p3pp3rf1y.sophisticatedstorage.block.StorageBlockEntity")) return true;
         }
-        return sophisticated || entity instanceof MenuProvider && entity instanceof Container box && box.getContainerSize() >= SMALLEST;
+        return entity instanceof MenuProvider && entity instanceof Container box && box.getContainerSize() >= SMALLEST;
+    }
+
+    /** the side that is not to be clicked: a limited barrel takes and gives items at its front and opens at every other side */
+    static Direction front(BlockState state) {
+        return BuiltInRegistries.BLOCK.getKey(state.getBlock()).getNamespace().equals("sophisticatedstorage") ? SophisticatedSides.limitedFront(state) : null;
     }
 
     /** the other half of a double chest, vanilla's or built like it */

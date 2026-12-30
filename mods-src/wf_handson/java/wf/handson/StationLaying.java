@@ -20,6 +20,9 @@ import net.minecraft.world.item.crafting.RecipeHolder;
  * Tinkers' own crafting station. Whatever he carries himself is laid by Hands-On as before.
  */
 public final class StationLaying {
+    /** counted from one slot: more than nine cells of 64 can use */
+    private static final int MOST = 4096;
+
     private StationLaying() {
     }
 
@@ -30,7 +33,9 @@ public final class StationLaying {
         inventory.fillStackedContents(have);
         grid.fillCraftSlotsStackedContents(have);
         boolean alone = have.canCraft(recipe, null);
-        for (ItemStack stack : StationSides.items(menu)) have.accountSimpleStack(stack);
+        for (ItemStack stack : StationSides.items(menu)) { // as accountSimpleStack, which counts 64 at most: a limited barrel's slot holds thousands
+            if (!stack.isDamaged() && !stack.isEnchanted() && !stack.has(DataComponents.CUSTOM_NAME)) have.accountStack(stack, MOST);
+        }
         if (StationSides.items(menu).isEmpty() || alone && !all || !grid.getCarried().isEmpty() || !have.canCraft(recipe, null)) {
             return RecipeLaying.lay(grid, inventory, holder, all, clicker);
         }
