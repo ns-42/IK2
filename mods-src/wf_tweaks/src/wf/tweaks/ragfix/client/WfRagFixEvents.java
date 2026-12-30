@@ -9,7 +9,16 @@ import net.neoforged.neoforge.client.event.RenderLivingEvent;
 /** Remembers which model each mob was drawn with, for the measurement at its death: see WfRagFix.lastModel. */
 @EventBusSubscriber(modid = "wf_tweaks", value = Dist.CLIENT)
 public final class WfRagFixEvents {
+    private static int ticks;
+
     private WfRagFixEvents() {
+    }
+
+    @SubscribeEvent
+    public static void tick(net.neoforged.neoforge.client.event.ClientTickEvent.Post event) {
+        if ((++ticks & 3) == 0) {
+            WfRagLook.tick();
+        }
     }
 
     @SubscribeEvent(priority = EventPriority.HIGHEST)

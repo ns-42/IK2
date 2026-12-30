@@ -39,7 +39,7 @@ public final class WfBody {
 
     private static final Set<String> TRUNK = Set.of("body", "torso", "abdomen", "thorax", "main");
     private static final Set<String> LIMB = Set.of("leg", "legs", "arm", "arms", "wing", "wings", "fin", "fins", "foot", "feet", "paw", "hand",
-        "thigh", "shin", "calf", "knee", "claw", "pincer", "tentacle", "flipper", "forearm", "elbow", "toe", "pleopod", "antenna", "antennae");
+        "thigh", "shin", "finger", "fingers", "calf", "knee", "claw", "pincer", "tentacle", "flipper", "forearm", "elbow", "toe", "pleopod", "antenna", "antennae");
     private static final Set<String> SPINE = Set.of("neck", "head", "skull", "tail", "hips", "body", "torso", "abdomen", "thorax", "trunk", "shell");
     private static final Set<String> TRIM = Set.of("ear", "ears", "horn", "horns", "snout", "muzzle", "nose", "nostril", "nostrils", "mouth", "beak",
         "bill", "jaw", "eye", "eyes", "eyelid", "eyelids", "antler", "antlers", "tusk", "tusks", "mane", "whisker", "whiskers", "tooth", "teeth",
@@ -49,8 +49,18 @@ public final class WfBody {
     private static final Set<String> WORN = Set.of("saddle", "bridle", "reins", "collar", "bowtie", "hat", "mask", "seat", "mane", "armor", "carpet");
     private static final Set<String> SIDE = Set.of("left", "right", "l", "r", "front", "back", "middle", "mid", "hind", "fore", "rear", "bone", "main", "upper", "lower", "outer", "inner");
 
+    /** only for chains: skin and cloth that never bend by themselves */
+    private static final Set<String> SKIN = Set.of("membrane", "membranes", "loin", "loincloth", "pelt", "quill", "quills",
+        "teeth", "belt", "whiskers", "fluff", "belly", "stomach", "hair", "hood", "crown", "headware", "headwear", "robe", "cloak", "cape", "sleeve",
+        "chestplate", "dress", "spine", "spines", "spike", "spikes", "snake", "details", "fluke", "band", "rein", "stirrup", "iron");
+    private static final Set<String> LATE = Set.of("club", "plume", "topjaw", "lowerjaw", "upperjaw");
+    private static final Set<String> TAIL = Set.of("tail");
+    private static final Set<String> FIN = Set.of("fin", "fins");
+
     private static Field children;
     private static Field cubes;
+    /** true while a model of long chains is cut (dragons, serpents): see cut(roots, seen, chains) */
+    private static boolean chains;
 
     private WfBody() {
     }
@@ -130,6 +140,24 @@ public final class WfBody {
     }
 
     public static List<Piece> cut(Map<String, ModelPart> roots, Predicate<ModelPart.Cube> seen) throws ReflectiveOperationException {
+        return cut(roots, seen, false);
+    }
+
+    /**
+     * With chains: for models built from many short segments (Neck1, Neck2, Neck3 ...). There are only ten pieces to give
+     * away, so every limb gets its first one before any gets a second; boxes that show nothing on the mob's picture are
+     * never a piece; and a model that is one piece only is given back as one piece.
+     */
+    public static synchronized List<Piece> cut(Map<String, ModelPart> roots, Predicate<ModelPart.Cube> seen, boolean asChains) throws ReflectiveOperationException {
+        chains = asChains;
+        try {
+            return cutNow(roots, seen);
+        } finally {
+            chains = false;
+        }
+    }
+
+    private static List<Piece> cutNow(Map<String, ModelPart> roots, Predicate<ModelPart.Cube> seen) throws ReflectiveOperationException {
         Node top = new Node();
         top.name = "";
         top.rest = PartPose.ZERO;
@@ -152,6 +180,7 @@ public final class WfBody {
         for (Node n : all) {
             if (n.limb) {
                 box(n, seen);
+                n.limb = !chains || n.material > 0.0F;
             }
         }
         List<Node> limbs = new ArrayList<>();
@@ -165,14 +194,15 @@ public final class WfBody {
         }
         // never a wing, a mane or a saddle, however large, as long as there is anything else
         Node trunk = limbs.stream().max(Comparator.comparingDouble(n -> n.material * (has(n, TRUNK) ? 1.5F : 1.0F)
-            * (has(n, LIMB) || has(n, TRIM) || has(n, WORN) ? 1.0E-4F : 1.0F))).orElseThrow();
+            * (has(n, LIMB) || has(n, TRIM) || has(n, WORN) || chains && skin(n) ? 1.0E-4F : 1.0F)
+            * (chains && !has(n, TRUNK) && has(n, SPINE) ? 0.3F : 1.0F))).orElseThrow();
         for (Node n : limbs) {
             if (n == trunk) {
                 continue;
             }
             Node host = above(n);
             boolean big = n.size >= 0.5F && Math.max(n.max.x - n.min.x, Math.max(n.max.y - n.min.y, n.max.z - n.min.z)) >= 1.0F;
-            boolean trim = host != null && (has(n, WORN) || has(n, TRIM) && n.size < host.size * 0.35F);
+            boolean trim = host != null && (has(n, WORN) || chains && skin(n) || has(n, TRIM) && n.size < host.size * 0.35F);
             boolean crumb = n.size < trunk.size * 0.015F && !has(n, LIMB) && !has(n, SPINE);
             if (!big || trim || crumb) {
                 n.limb = false;
@@ -183,13 +213,20 @@ public final class WfBody {
         limbs.removeIf(n -> !n.limb);
         hang(limbs, trunk);
         List<Node> kept = choose(limbs, trunk);
-        if (kept.size() < 2) {
+        if (kept.size() < 2 && !chains) {
             return null;
         }
         for (Node n : limbs) {
             n.limb = n.index >= 0;
         }
         hang(kept, trunk);
+        if (chains) {
+            for (Node n : limbs) {
+                if (n.index < 0) {
+                    lengthen(n, trunk);
+                }
+            }
+        }
 
         // who carries the boxes that are not limbs of their own
         List<Piece> out = new ArrayList<>();
@@ -377,12 +414,13 @@ public final class WfBody {
         for (List<Node> f : order) {
             f.sort(Comparator.comparingDouble((Node n) -> -n.size));
         }
-        order.sort(Comparator.comparingInt((List<Node> f) -> f.get(0).depth).thenComparingDouble(f -> -f.get(0).size));
+        order.sort(Comparator.comparingInt((List<Node> f) -> chains ? link(f.get(0)) : 0).thenComparingInt(f -> f.get(0).depth)
+            .thenComparingDouble(f -> -f.get(0).size));
         for (List<Node> f : order) {
             int room = MAX_PIECES - kept.size();
             if (f.size() <= room) {
                 kept.addAll(f);
-            } else if (f.get(0).depth == 1 && f.size() <= 8) {
+            } else if ((f.get(0).depth == 1 || chains && link(f.get(0)) == 0) && f.size() <= 8) {
                 kept.addAll(f.subList(0, room & ~1)); // as many pairs of legs as fit; the others stay stiff
             }
         }
@@ -395,6 +433,72 @@ public final class WfBody {
             kept.get(i).index = i;
         }
         return kept;
+    }
+
+    /** the how-manieth link of its own chain a piece is: Neck1 0, Neck2 1; thigh 0, the leg below it 1 */
+    private static int link(Node n) {
+        int links = has(n, TRIM) || has(n, LATE) ? 2 : 0; // jaws and the like only where there is room to spare
+        for (Node a = n; a.up != null; a = a.up) {
+            boolean limb = has(a, LIMB) && has(a.up, LIMB);
+            boolean next = (a.name.matches(".*\\d.*") || !has(a, TRUNK)) && stem(a).equals(stem(a.up));
+            if (!limb && !next) {
+                break;
+            }
+            links++;
+        }
+        return links;
+    }
+
+    /** the rest of a tail, a neck or a leg that got no piece of its own makes the piece it is fixed to as long as it is */
+    private static void lengthen(Node n, Node trunk) {
+        if (skin(n) || has(n, TRIM) || has(n, Set.of("finger", "fingers"))) {
+            return;
+        }
+        Node a = n;
+        while (a != null && a.index < 0) {
+            Node b = a.parent;
+            while (b != null && b.min == null) {
+                b = b.parent;
+            }
+            if (b == null || b == trunk || !(has(a, LIMB) && has(b, LIMB) || stem(a).equals(stem(b)))) {
+                return;
+            }
+            a = b;
+        }
+        if (a == null || a == trunk) {
+            return;
+        }
+        Matrix4f to = new Matrix4f(a.frame).invert().mul(n.frame);
+        for (int i = 0; i < 8; i++) {
+            Vector3f v = to.transformPosition(new Vector3f((i & 1) == 0 ? n.min.x : n.max.x, (i & 2) == 0 ? n.min.y : n.max.y, (i & 4) == 0 ? n.min.z : n.max.z));
+            a.min.min(v);
+            a.max.max(v);
+        }
+    }
+
+    private static String stem(Node n) {
+        StringBuilder b = new StringBuilder();
+        for (String w : words(meaning(n))) {
+            if (w.length() > 1 && !SIDE.contains(w)) {
+                b.append(w).append(' ');
+            }
+        }
+        return b.toString();
+    }
+
+    /** skin, cloth, fins along the back, the feathers of a tail, toes that sit on no foot, the inside of a mouth */
+    private static boolean skin(Node n) {
+        Node host = above(n);
+        if (has(n, SKIN)) {
+            return true;
+        }
+        if (has(n, FIN)) {
+            return has(n, SPINE) || host != null && has(host, TAIL);
+        }
+        if (has(n, TAIL)) {
+            return has(n, Set.of("l", "r", "left", "right"));
+        }
+        return has(n, Set.of("toe", "toes")) && host != null && !has(host, LIMB) || has(n, SPINE) && has(n, Set.of("inner", "inside"));
     }
 
     private static String family(Node n) {
@@ -471,7 +575,11 @@ public final class WfBody {
     }
 
     private static String[] words(String name) {
-        return name.replaceAll("([a-z])([A-Z])", "$1_$2").toLowerCase().split("[^a-z]+");
+        String n = name.replaceAll("([a-z])([A-Z])", "$1_$2").toLowerCase();
+        if (chains) { // "leftarm2" is an arm too
+            n = n.replaceAll("(^|[^a-z])(left|right|upper|lower)(?=[a-z]{3})", "$1$2_");
+        }
+        return n.split("[^a-z]+");
     }
 
     private static boolean still(PartPose p) {
@@ -479,7 +587,7 @@ public final class WfBody {
     }
 
     @SuppressWarnings("unchecked")
-    private static Map<String, ModelPart> kids(ModelPart part) throws ReflectiveOperationException {
+    static Map<String, ModelPart> kids(ModelPart part) throws ReflectiveOperationException {
         if (children == null) {
             Field f = ModelPart.class.getDeclaredField("children");
             f.setAccessible(true);

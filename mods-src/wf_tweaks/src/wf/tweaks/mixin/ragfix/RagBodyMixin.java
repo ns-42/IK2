@@ -26,7 +26,8 @@ import wf.tweaks.ragfix.client.WfRagFix;
  * Bodies for mobs without a ready-made one are cut by WfBody instead of by the mod's own measuring, which took the part
  * with the biggest outline for the trunk (the giraffe's neck: neck and head were then drawn twice) and made a loose limb
  * of every turned box (a giraffe's snout, a zebra's ears). Models animated by a resource pack, models WfBody finds fewer
- * than two pieces in and anything that goes wrong are left to the mod.
+ * than two pieces in and anything that goes wrong are left to the mod. Models of the Citadel family (Alex's Mobs, Ice and
+ * Fire), which the mod cannot read at all, are read by WfCitadel first.
  */
 @Pseudo
 @Mixin(targets = "com.raiiiden.ragdollified.client.GenericRigExtractor", remap = false)
@@ -55,7 +56,8 @@ public abstract class RagBodyMixin {
             } catch (Throwable ignored) {
                 // every box counts then
             }
-            List<WfBody.Piece> pieces = WfBody.cut(model, seen);
+            float[] size = {1.0F};
+            List<WfBody.Piece> pieces = WfRagFix.citadel(model) ? WfRagFix.citadelPieces(entity, model, seen, size) : WfBody.cut(model, seen);
             if (pieces == null) {
                 return;
             }
@@ -74,7 +76,7 @@ public abstract class RagBodyMixin {
                 centres.add(p.drawnCentre);
             }
             // a living mob's model hangs 1.501 blocks above its feet
-            GenericRig rig = new GenericRig(parts, 1.501F - mid.y / 16.0F, renderScale(living, entity));
+            GenericRig rig = new GenericRig(parts, 1.501F - mid.y / 16.0F, renderScale(living, entity) * size[0]);
             if (WfRagFix.forced != null) {
                 WfRagFix.forcedUsed = true;
             }

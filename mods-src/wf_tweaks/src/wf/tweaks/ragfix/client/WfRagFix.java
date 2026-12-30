@@ -229,6 +229,23 @@ public final class WfRagFix {
         return WfPerf.ragBody;
     }
 
+    /** models of the Citadel family (Alex's Mobs, Ice and Fire) are read and cut as well */
+    public static boolean citadel(EntityModel<?> model) {
+        return WfPerf.ragCitadel && WfCitadel.is(model);
+    }
+
+    /** the pieces of such a model for this mob; size[0] is set to the baby size */
+    public static List<WfBody.Piece> citadelPieces(LivingEntity entity, EntityModel<?> model, java.util.function.Predicate<ModelPart.Cube> seen, float[] size)
+        throws ReflectiveOperationException {
+        java.util.Map<String, ModelPart> roots = WfCitadel.roots(model);
+        size[0] = entity.isBaby() ? WfRagLook.babySize(model, roots) : 1.0F;
+        WfRagLook.complete(entity, model, roots);
+        if (forced != null) { // it has just died
+            WfRagLook.remember(entity);
+        }
+        return WfBody.cut(roots, seen, true);
+    }
+
     public static void say(String key, String line) {
         if (SAID.add(key)) {
             System.out.println("[wf_tweaks] " + line);

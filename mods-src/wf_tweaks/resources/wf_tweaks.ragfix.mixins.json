@@ -7,7 +7,10 @@
     "RagHumanoidNamesMixin",
     "RagScaleMixin",
     "RagRemeasureMixin",
-    "RagBodyMixin"
+    "RagBodyMixin",
+    "RagCorpseMixin",
+    "RagGroundMixin",
+    "RagOverMixin"
   ],
   "injectors": {
     "defaultRequire": 0
