@@ -13,6 +13,8 @@
 // Spawns: at night or in thunderstorms, near players in the overworld, on the surface, away from MCA villages, not in
 //   ocean / river / beach / mushroom biomes. At most WFGB_MAX_NEAR goblins near a player. Goblins with nobody nearby
 //   despawn, and so do idle ones after sunrise.
+// Ruin villages: a goblin village is held by three chieftains, one after the other, and is free for good after the third
+//   (wf_ruin_villages.js, 12-30).
 // Test: /wfgoblins band   (op) puts a band 10 blocks in front of you;   /wfgoblins clear   removes goblins within 64.
 // Rhino: var only.
 var WFGB_ENABLED = true;
@@ -255,7 +257,8 @@ function wfgbSpawnBand(level, x, y, z, big, garrison) {
   n = Math.floor(Math.random() * 3);
   for (i = 0; i < n; i++) roles.push('goblin_archer');
   if (big || Math.random() < 0.3) roles.push('goblin_shaman');
-  if (big || Math.random() < (level.getDayTime() > 24000 * 10 ? 0.2 : 0.07)) roles.push('goblin_chieftain');
+  // in a village one chieftain at a time (wf_ruin_villages.js counts them)
+  if (big || (!garrison && Math.random() < (level.getDayTime() > 24000 * 10 ? 0.2 : 0.07))) roles.push('goblin_chieftain');
   var made = 0;
   roles.forEach(function (r) {
     var ox = x + (Math.random() * 4 - 2), oz = z + (Math.random() * 4 - 2);
@@ -263,7 +266,15 @@ function wfgbSpawnBand(level, x, y, z, big, garrison) {
     var gy = level.getHeight($GbHM.MOTION_BLOCKING_NO_LEAVES, Math.floor(ox), Math.floor(oz));
     if (Math.abs(gy - y) > 4) { ox = x; oz = z; gy = y; }
     var g = wfgbSpawnOne(level, r, ox, gy, oz, band);
-    if (g) { made++; if (garrison) { try { g.persistentData.putBoolean('wf_gob_garrison', true); } catch (err) { } } }
+    if (g) {
+      made++;
+      if (garrison) {
+        try {
+          g.persistentData.putBoolean('wf_gob_garrison', true);
+          if (r === 'goblin_chieftain') wfrvMark(g, garrison);
+        } catch (err) { }
+      }
+    }
   });
   return made;
 }
@@ -419,6 +430,13 @@ EntityEvents.spawned(function (event) {
   var e = event.entity;
   if (e.level.isClientSide() || String(e.type) !== 'easy_npc:orc') return;
   if (wfgbRoleOf(e) && WFGB_ROLES[wfgbRoleOf(e)]) WFGB[wfUuid(e)] = e;
+  try {   // a chieftain from before 12-30 doesn't know his village yet
+    var pd = e.persistentData;
+    if (wfgbRoleOf(e) === 'goblin_chieftain' && pd.getBoolean('wf_gob_garrison') && !pd.getBoolean('wf_rv_leader') && wfReady(e.level, e.getX(), e.getZ())) {
+      var village = wfrvAt(e.level, e.blockPosition(), 'goblin');
+      if (village) wfrvMark(e, village);
+    }
+  } catch (err) { }
 });
 
 // ---- loot and bounties ----
@@ -490,26 +508,13 @@ ServerEvents.tick(function (event) {
   });
 });
 
-// ---- goblin-held ruin villages (Epic Villages pieces, kubejs/data/warfactions/worldgen/structure/ruin_village_*_goblin
-// and *_ogre - the ogres are gone, goblins hold those too): a player inside one meets goblins day or night ----
-var WFGB_HOLDS = ['plains_goblin', 'taiga_goblin', 'snowy_goblin', 'plains_ogre', 'taiga_ogre', 'snowy_ogre'];
+// ---- goblin-held ruin villages (kubejs/data/warfactions/worldgen/structure/ruin_village_*_goblin and *_ogre - the
+// ogres are gone, goblins hold those too): a player inside one meets goblins day or night ----
+// 12-30: a chieftain leads each wave and his band gets help once. The next chieftain comes when he is dead and most of
+// his band with him, and after the third the village is free for good (wf_ruin_villages.js keeps the count).
+// No trolls any more (user: they and the goblins kill each other, and trolls have their own places).
 var WFGB_GARRISON_MAX = 9;
-var WFGB_TROLL_CHANCE = 0.2;
-var $GbTroll = null;
-try { $GbTroll = Java.loadClass('com.iafenvoy.iceandfire.entity.TrollEntity'); } catch (e) { }
-var WFGB_HOLD_ST = null;
-function wfgbHolds(level) {
-  if (WFGB_HOLD_ST) return WFGB_HOLD_ST;
-  var reg = level.registryAccess().registryOrThrow($GbRegs.STRUCTURE), out = [];
-  WFGB_HOLDS.forEach(function (n) { var st = reg.get($GbRL.parse('warfactions:ruin_village_' + n)); if (st) out.push(st); });
-  WFGB_HOLD_ST = out;
-  return out;
-}
-function wfgbInHold(level, pos) {
-  var sm = level.structureManager(), list = wfgbHolds(level);
-  for (var i = 0; i < list.length; i++) { try { if (sm.getStructureAt(pos, list[i]).isValid()) return true; } catch (err) { } }
-  return false;
-}
+var WFGB_HELPED = {};            // village -> the wave that already got its second band
 ServerEvents.tick(function (event) {
   var server = event.server;
   if (!WFGB_ENABLED || !$GbPT || server.tickCount % 200 !== 100) return;
@@ -518,19 +523,25 @@ ServerEvents.tick(function (event) {
       var level = p.level;
       if (!wfgbSurvival(p) || String(wfCall(level, 'dimension')).indexOf('minecraft:overworld') < 0) return;
       if (String(level.getDifficulty()).toLowerCase() === 'peaceful') return;
-      if (!wfgbInHold(level, p.blockPosition())) return;
-      var count = 0;
-      Object.keys(WFGB).forEach(function (k) { var g = WFGB[k]; if (g && wfgbSameLevel(g.level, level) && g.distanceToSqr(p) < 64 * 64) count++; });
+      var village = wfrvAt(level, p.blockPosition(), 'goblin');
+      if (!village || wfrvFreed(server, village)) return;
+      var wave = wfrvDead(server, village), count = 0, chief = wfrvLeaderAlive(village);
+      Object.keys(WFGB).forEach(function (k) {
+        var g = WFGB[k];
+        if (!g || g.isRemoved() || !g.isAlive() || !wfgbSameLevel(g.level, level) || g.persistentData.getBoolean('wf_gob_contract')) return;
+        if (g.distanceToSqr(p) < 64 * 64) count++;
+      });
       if (count >= WFGB_GARRISON_MAX) return;
-      var pos = wfgbSpot(level, p);
-      if (!pos || !wfgbInHold(level, pos)) return;
-      wfgbSpawnBand(level, pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5, count === 0, true);
-      // now and then a troll keeps the goblins company (the brute the ogres used to be); at night only - trolls turn to
-      // stone in sunlight - and never more than one about
-      if (!wfgbIsDay(level) && Math.random() < WFGB_TROLL_CHANCE && $GbTroll
-          && level.getEntitiesOfClass($GbTroll, new $GbAABB(pos).inflate(64)).size() === 0) {
-        server.runCommandSilent('execute in minecraft:overworld run summon iceandfire:troll ' + (pos.getX() + 3) + ' ' + pos.getY() + ' ' + (pos.getZ() + 3));
+      if (chief) {
+        if (WFGB_HELPED[village] === wave) return;             // help comes once
+      } else {
+        if (!wfrvLeaderDue(server, level, village)) return;
+        // the last of the old band first - but one stuck in a cellar doesn't hold things up for longer than 3 minutes
+        if (count > 2 && WFRV_NEXT[village] && wfGameTime(level) < WFRV_NEXT[village] + 3000) return;
       }
+      var pos = wfgbSpot(level, p);
+      if (!pos || wfrvAt(level, pos, 'goblin') !== village) return;
+      if (wfgbSpawnBand(level, pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5, !chief, village) && chief) WFGB_HELPED[village] = wave;
     } catch (err) { console.warn('[wf_goblins] garrison tick: ' + err); }
   });
 });
@@ -568,7 +579,7 @@ EntityEvents.spawned(function (event) {
 });
 // Leaving the world: drop the entity references so the old world can be freed (heap dump 2026-12-13 found
 // an old world kept alive through this map after quitting to the title screen).
-ServerEvents.unloaded(function (event) { WFGB = {}; WFGB_HOLD_ST = null; });
+ServerEvents.unloaded(function (event) { WFGB = {}; WFGB_HELPED = {}; });
 
 // 12-17 (user: goblins too fast, no name tags): speeds were 0.42-0.5 (a zombie is 0.23); now 0.23, a zombie's speed (user). Easy NPC draws
 // its own name tag, so it is switched off with Easy NPC's name-visibility setting. Goblins already in the world get

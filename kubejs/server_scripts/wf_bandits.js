@@ -154,6 +154,20 @@ function wfbGear(e) {
   });
 }
 
+// 12-30: the captain of a bandit village (wf_ruin_villages.js): full iron over mail, a red surcoat, a good blade
+function wfbCaptain(e) {
+  wfbSet(e, 'head', wfbUnder('wf_knights:iron_mail_coif', null, [wfbAttach(wfbPick(['wf_knights:iron_barbute', 'wf_knights:iron_bascinet', 'wf_knights:iron_visorless_sallet']))]));
+  wfbSet(e, 'chest', wfbUnder('wf_knights:iron_hauberk', null, [wfbAttach('wf_knights:iron_brigandine'), wfbAttach('wf_knights:iron_mail_spaulders'),
+    wfbAttach('knightsheraldry:mail_gloves'), wfbAttach('knightsheraldry:surcoat_sleeveless', 9313051)]));
+  wfbSet(e, 'legs', wfbUnder('knightsheraldry:gambeson_breeches', wfbPick(WFB_CLOTH), [wfbAttach('wf_knights:iron_brigandine_cuisses')]));
+  wfbSet(e, 'feet', wfbUnder('wf_knights:iron_mail_boots', null, []));
+  if (typeof wfTcTool === 'function') {
+    var w = wfTcTool(wfbWeighted([['tconstruct:sword', 2], ['tconstruct:cleaver', 1]]), wfbWeighted([['tconstruct:bronze', 2], ['tconstruct:steel', 1]]), 'tconstruct:wood');
+    if (w) e.setItemSlot('mainhand', w);
+  }
+  ['head', 'chest', 'legs', 'feet', 'mainhand'].forEach(function (s) { try { e.setDropChance(s, 0.05); } catch (err) {} });
+}
+
 EntityEvents.spawned(function (event) {
   var e = event.entity;
   if (!(e instanceof $WfbPillager) && !(e instanceof $WfbVindicator)) return;
