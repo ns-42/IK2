@@ -3,6 +3,9 @@
   "minVersion": "0.8",
   "package": "wf.tweaks.mixin.ragfix",
   "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CorpseWaitMixin"
+  ],
   "client": [
     "RagHumanoidNamesMixin",
     "RagScaleMixin",
@@ -10,7 +13,10 @@
     "RagBodyMixin",
     "RagCorpseMixin",
     "RagGroundMixin",
-    "RagOverMixin"
+    "RagOverMixin",
+    "RagSkinMixin",
+    "RagLimbSkinMixin",
+    "RagSettleMixin"
   ],
   "injectors": {
     "defaultRequire": 0

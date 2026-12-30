@@ -59,6 +59,8 @@ public final class WfPerf {
     public static volatile boolean ragBody = true;
     /** ragdolls for models of the Citadel family (Alex's Mobs, Ice and Fire); counts from the next resource reload */
     public static volatile boolean ragCitadel = true;
+    /** player corpses (Ragdollified Player Corpse): put down in time, and hit ones keep the MCA look; wf.tweaks.mixin.ragfix */
+    public static volatile boolean ragCorpse = true;
     private static volatile long nextTrim;
     private static String histo;
     private static String jfr;
@@ -139,6 +141,7 @@ public final class WfPerf {
             ragGiraffe = !"off".equalsIgnoreCase(p.getProperty("ragGiraffe", "on").trim());
             ragScale = !"off".equalsIgnoreCase(p.getProperty("ragScale", "on").trim());
             ragRemeasure = !"off".equalsIgnoreCase(p.getProperty("ragRemeasure", "on").trim());
+            ragCorpse = !"off".equalsIgnoreCase(p.getProperty("ragCorpse", "on").trim());
             ragCitadel = !"off".equalsIgnoreCase(p.getProperty("ragCitadel", "on").trim());
             ragBody = !"off".equalsIgnoreCase(p.getProperty("ragBody", "on").trim());
             String af = p.getProperty("aetherFall", "guard").trim();
