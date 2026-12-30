@@ -79,7 +79,11 @@ function wfgbW(list) {
 }
 function wfgbRoleOf(e) { try { return String(e.persistentData.getString('wf_goblin')); } catch (err) { return ''; } }
 function wfgbSame(a, b) { return a != null && b != null && a.getId() == b.getId(); }
-function wfgbSameLevel(a, b) { return a != null && b != null && a.equals(b); }
+// by dimension: on a dedicated server a script sees neither equals nor hashCode of a world
+function wfgbSameLevel(a, b) {
+  if (a == null || b == null) return false;
+  try { return String(wfCall(a, 'dimension')) === String(wfCall(b, 'dimension')); } catch (err) { return a == b; }
+}
 function wfgbSurvival(p) { return p && p.isAlive() && !p.isSpectator() && !p.isCreative(); }
 
 function wfgbSetAttr(e, attr, v) { try { var a = e.getAttribute(attr); if (a) a.setBaseValue(v); } catch (err) { } }
