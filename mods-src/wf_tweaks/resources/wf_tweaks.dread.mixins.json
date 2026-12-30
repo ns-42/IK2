@@ -1,0 +1,17 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.dread",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DreadRagdollTypeMixin"
+  ],
+  "client": [
+    "DreadRenderersMixin",
+    "DreadClientTypeMixin",
+    "DreadModelCacheMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

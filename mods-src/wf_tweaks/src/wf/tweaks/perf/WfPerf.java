@@ -37,6 +37,22 @@ public final class WfPerf {
      * 0 off.
      */
     public static volatile int aetherFall = 2;
+    /**
+     * Ice and Fire's humanoid Dread mobs (wf.tweaks.dread). dreadAnim: the thrall is drawn on the vanilla skeleton model, so
+     * the resource pack's skeleton animation moves it (read when the game builds its mob renderers: at start and at a
+     * resource reload). dreadRagdoll: thrall, knight, lich and ghoul get Ragdollified's humanoid ragdoll. dread=off turns
+     * both off.
+     */
+    public static volatile boolean dreadAnim = true;
+    public static volatile boolean dreadRagdoll = true;
+    /**
+     * Corrections to Ragdollified's measured ragdolls (wf.tweaks.ragfix). ragGiraffe: a four-legged model whose front legs
+     * are called arms is not taken for a human. ragScale: the renderer's scale method is found by name. ragRemeasure: a
+     * measured body is measured again at death, after the model was posed for that mob.
+     */
+    public static volatile boolean ragGiraffe = true;
+    public static volatile boolean ragScale = true;
+    public static volatile boolean ragRemeasure = true;
     private static volatile long nextTrim;
     private static String histo;
     private static String jfr;
@@ -110,6 +126,12 @@ public final class WfPerf {
             rhinoTrim = !"false".equalsIgnoreCase(p.getProperty("rhinoTrim", "true").trim());
             String cw = p.getProperty("catwalks", "translucent").trim();
             catwalkMode = "off".equalsIgnoreCase(cw) ? 0 : "cutout".equalsIgnoreCase(cw) ? 2 : 1;
+            boolean dreadAll = !"off".equalsIgnoreCase(p.getProperty("dread", "on").trim());
+            dreadAnim = dreadAll && !"off".equalsIgnoreCase(p.getProperty("dreadAnim", "on").trim());
+            dreadRagdoll = dreadAll && !"off".equalsIgnoreCase(p.getProperty("dreadRagdoll", "on").trim());
+            ragGiraffe = !"off".equalsIgnoreCase(p.getProperty("ragGiraffe", "on").trim());
+            ragScale = !"off".equalsIgnoreCase(p.getProperty("ragScale", "on").trim());
+            ragRemeasure = !"off".equalsIgnoreCase(p.getProperty("ragRemeasure", "on").trim());
             String af = p.getProperty("aetherFall", "guard").trim();
             aetherFall = "off".equalsIgnoreCase(af) ? 0 : "log".equalsIgnoreCase(af) ? 1 : 2;
             String h = p.getProperty("histo", "").trim();

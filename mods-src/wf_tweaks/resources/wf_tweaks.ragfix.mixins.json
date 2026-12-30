@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.ragfix",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "RagHumanoidNamesMixin",
+    "RagScaleMixin",
+    "RagRemeasureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
