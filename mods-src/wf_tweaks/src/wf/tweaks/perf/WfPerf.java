@@ -53,6 +53,8 @@ public final class WfPerf {
     public static volatile boolean ragGiraffe = true;
     public static volatile boolean ragScale = true;
     public static volatile boolean ragRemeasure = true;
+    /** bodies for mobs without a ready-made one are cut by wf.tweaks.ragfix.client.WfBody; counts for bodies made afterwards */
+    public static volatile boolean ragBody = true;
     private static volatile long nextTrim;
     private static String histo;
     private static String jfr;
@@ -132,6 +134,7 @@ public final class WfPerf {
             ragGiraffe = !"off".equalsIgnoreCase(p.getProperty("ragGiraffe", "on").trim());
             ragScale = !"off".equalsIgnoreCase(p.getProperty("ragScale", "on").trim());
             ragRemeasure = !"off".equalsIgnoreCase(p.getProperty("ragRemeasure", "on").trim());
+            ragBody = !"off".equalsIgnoreCase(p.getProperty("ragBody", "on").trim());
             String af = p.getProperty("aetherFall", "guard").trim();
             aetherFall = "off".equalsIgnoreCase(af) ? 0 : "log".equalsIgnoreCase(af) ? 1 : 2;
             String h = p.getProperty("histo", "").trim();

@@ -225,6 +225,10 @@ public final class WfRagFix {
         return p == null || p.x == 0 && p.y == 0 && p.z == 0 && p.xRot == 0 && p.yRot == 0 && p.zRot == 0;
     }
 
+    public static boolean body() {
+        return WfPerf.ragBody;
+    }
+
     public static void say(String key, String line) {
         if (SAID.add(key)) {
             System.out.println("[wf_tweaks] " + line);

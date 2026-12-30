@@ -6,7 +6,8 @@
   "client": [
     "RagHumanoidNamesMixin",
     "RagScaleMixin",
-    "RagRemeasureMixin"
+    "RagRemeasureMixin",
+    "RagBodyMixin"
   ],
   "injectors": {
     "defaultRequire": 0
