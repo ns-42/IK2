@@ -8,7 +8,7 @@ import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ScreenEvent;
 
-/** The row of tables and chests over a chest that was opened from the hands-on view, to go on or back from there. */
+/** The row of tables and chests over a chest that was opened from the hands-on view or a Tinkers' window, to go on or back from there. */
 @EventBusSubscriber(modid = "wf_handson", value = Dist.CLIENT)
 public final class StoreWindow {
     private static Boolean both;

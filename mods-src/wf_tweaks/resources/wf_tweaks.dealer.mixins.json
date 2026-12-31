@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.dealer",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "McaDealerApiMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -25,6 +25,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
+import org.apache.commons.lang3.tuple.Pair;
 import slimeknights.tconstruct.common.network.TinkerNetwork;
 import slimeknights.tconstruct.tables.network.StationTabPacket;
 import wf.handson.WfHandson;
@@ -53,7 +54,7 @@ public final class HandsTabs {
     private HandsTabs() {
     }
 
-    /** the station the open chest was reached from, and that chest */
+    /** the table the open chest was reached from, and that chest */
     private static BlockPos storeFrom;
     private static BlockPos storeAt;
     private static long storeClicked;
@@ -83,7 +84,7 @@ public final class HandsTabs {
 
     private static List<Tab> look(Minecraft minecraft, BlockPos at, BlockPos here) {
         Level level = minecraft.level;
-        if (!WfHandson.station(level.getBlockState(at)) || !Tables.table(level, at)) return List.of();
+        if (!Tables.table(level, at)) return List.of();
         List<BlockPos> joined = Tables.joined(level, at);
         List<BlockPos> stores = Stores.beside(level, at, joined);
         if (joined.size() + stores.size() < 2) return List.of();
@@ -96,12 +97,45 @@ public final class HandsTabs {
     private static Tab tab(Minecraft minecraft, BlockPos pos, BlockPos here, boolean store) {
         BlockState state = minecraft.level.getBlockState(pos);
         BlockEntity entity = minecraft.level.getBlockEntity(pos);
-        // with the block entity asked too: a Sophisticated chest has its wood and colours from there
-        ItemStack icon = store ? state.getCloneItemStack(face(minecraft.player, pos), minecraft.level, pos, minecraft.player)
-            : state.getBlock().getCloneItemStack(minecraft.level, pos, state);
+        ItemStack icon = store ? storeIcon(minecraft, pos) : state.getBlock().getCloneItemStack(minecraft.level, pos, state);
         Component name = entity instanceof MenuProvider menu ? menu.getDisplayName()
             : entity instanceof Nameable named ? named.getDisplayName() : state.getBlock().getName();
         return new Tab(pos, icon, name, pos.equals(here), store);
+    }
+
+    /** with the block entity asked too: a Sophisticated chest has its wood and colours from there */
+    private static ItemStack storeIcon(Minecraft minecraft, BlockPos pos) {
+        return minecraft.level.getBlockState(pos).getCloneItemStack(face(minecraft.player, pos), minecraft.level, pos, minecraft.player);
+    }
+
+    /** the chests beside the tables of a Tinkers' window, as more tabs in its own strip */
+    public static void addStores(List<Pair<ItemStack, BlockPos>> tabs) {
+        Minecraft minecraft = Minecraft.getInstance();
+        if (tabs.isEmpty() || minecraft.level == null || minecraft.player == null) return;
+        List<BlockPos> tables = new ArrayList<>();
+        for (Pair<ItemStack, BlockPos> tab : tabs) tables.add(tab.getRight());
+        for (BlockPos pos : Stores.beside(minecraft.level, tables.get(0), tables)) tabs.add(Pair.of(storeIcon(minecraft, pos), pos));
+    }
+
+    /** a chest's tab in the window of the Tinkers' table at from: true = the chest is being opened, or is too far away */
+    public static boolean toStore(BlockPos from, BlockPos pos) {
+        Minecraft minecraft = Minecraft.getInstance();
+        LocalPlayer player = minecraft.player;
+        if (player == null || minecraft.level == null || Tables.table(minecraft.level, pos) || !Stores.store(minecraft.level.getBlockEntity(pos))) return false;
+        if (!player.canInteractWithBlock(pos, 1.0)) {
+            player.displayClientMessage(Component.translatable("wf_handson.too_far"), true);
+            return true;
+        }
+        minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+        openStore(player, from, pos);
+        return true;
+    }
+
+    private static void openStore(LocalPlayer player, BlockPos from, BlockPos pos) {
+        storeFrom = from.immutable();
+        storeAt = pos.immutable();
+        storeClicked = Util.getMillis();
+        use(player, pos);
     }
 
     private static int left(int count) {
@@ -163,10 +197,7 @@ public final class HandsTabs {
             FocusController.get().requestExit(); // closes the station at once, so the server opens the next table after it
         }
         if (tab.store) {
-            storeFrom = from;
-            storeAt = tab.pos;
-            storeClicked = Util.getMillis();
-            use(player, tab.pos);
+            openStore(player, from, tab.pos);
         } else {
             inStore = false; // Tinkers' windows have their own tabs
             TinkerNetwork.getInstance().sendToServer(new StationTabPacket(tab.pos));
