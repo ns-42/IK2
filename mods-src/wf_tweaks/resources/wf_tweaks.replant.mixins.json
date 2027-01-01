@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.replant",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HarvestToldMixin",
+    "QuarkHoeMixin",
+    "RightClickHarvestMixin",
+    "TinkerHarvestMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
