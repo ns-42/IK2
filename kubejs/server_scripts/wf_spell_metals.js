@@ -67,7 +67,7 @@ function wfsmWorn(entity, J) {
 }
 PlayerEvents.tick(function (event) {
   var player = event.player;
-  if (player.age % 20 !== 10 || player.level.isClientSide()) return;
+  if (player.tickCount % 20 !== 10 || player.level.isClientSide()) return;
   try {
     var J = wfsmJava();
     if (!J) return;

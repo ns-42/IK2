@@ -361,9 +361,10 @@ function wftSetAttr(player, a, level) {
   }
 }
 
+// 2027-01-01: this read player.age, which this KubeJS calls tickCount: the value was undefined and the whole handler never ran.
 PlayerEvents.tick(function (event) {
   var player = event.player;
-  if (player.age % 20 !== 0 || player.level.isClientSide()) return;
+  if (player.tickCount % 20 !== 0 || player.level.isClientSide()) return;
   var lv = wftLevels(player);
   var pd = player.persistentData;
 
@@ -390,7 +391,7 @@ PlayerEvents.tick(function (event) {
   }
 
   // zinc, Galvanized: each zinc piece mends 1 durability every 15 s
-  if (lv.zinc && player.age % 300 === 0) wftAdjust(player, 'zinc', -1, 0);
+  if (lv.zinc && player.tickCount % 300 === 0) wftAdjust(player, 'zinc', -1, 0);
 
   // diamond used to be Fortunate (Fortune/Looting through wf_tc_lucky): clear what an older version stored
   var oldLucky = pd.getString('wf_tc_lucky');
@@ -411,17 +412,19 @@ PlayerEvents.tick(function (event) {
   grow = Math.min(WFT_MAX_GROW, grow);
   if (grow > 0) {
     try {
+      var rnd = null;
+      try { rnd = player.level.getRandom(); } catch (e0) { rnd = player.level.random; }
       var lvl = player.level, bx = Math.floor(player.x), by = Math.floor(player.y), bz = Math.floor(player.z);
       for (var g = 0; g < grow; g++) {
         var pos = new WFT_J.BlockPos(bx + Math.floor(Math.random() * 11) - 5, by + Math.floor(Math.random() * 3) - 1, bz + Math.floor(Math.random() * 11) - 5);
         var st = lvl.getBlockState(pos);
-        if (st.is(WFT_J.crops)) st.randomTick(lvl, pos, lvl.getRandom());
+        if (st.is(WFT_J.crops)) st.randomTick(lvl, pos, rnd);
       }
     } catch (e) { wftWarnOnce('fertile', e); }
   }
 
   // living slime mends its pieces
-  if (player.age % 100 === 0) {
+  if (player.tickCount % 100 === 0) {
     for (var m in WFT_SLIME) {
       if (!lv[m]) continue;
       var rate = WFT_SLIME[m];
@@ -431,7 +434,7 @@ PlayerEvents.tick(function (event) {
   }
 
   // tasty: nibble the pig iron when hungry
-  if (lv.pig_iron && player.age % 300 === 0) {
+  if (lv.pig_iron && player.tickCount % 300 === 0) {
     var food = player.getFoodData();
     if (food.getFoodLevel() <= 14 && wftAdjust(player, 'pig_iron', 10, 1) > 0) {
       food.eat(lv.pig_iron, 0.3);

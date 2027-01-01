@@ -26,7 +26,7 @@ function wfsStonePieces(player) {
 
 PlayerEvents.tick(function (event) {
   var player = event.player;
-  if (player.age % 20 !== 0) return;
+  if (player.tickCount % 20 !== 0) return;
   var n = wfsStonePieces(player);
   var amount = -Math.min(0.55, n * 0.10);
   if (n === player.persistentData.getInt('wf_stone_pieces')) return;
