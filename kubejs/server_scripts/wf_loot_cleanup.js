@@ -207,7 +207,8 @@ LootJS.modifiers(function (event) {
   try { mod.modifyLoot('#warfactions:non_tinkers_tools', function (stack) { return wflcConvert(stack) || stack; }); }
   catch (err) { console.warn('[wf_loot_cleanup] tool swap: ' + err); }
   try {
-    var chests = event.addTableModifier(/^[a-z0-9_.-]+:chests\//);
+    // 2027-01-01: the pattern has to match the whole id; without the .* it matched nothing and emeralds stayed emeralds
+    var chests = event.addTableModifier(/^[a-z0-9_.-]+:chests\/.*$/);
     chests.modifyLoot('minecraft:emerald', function (stack) { return Item.of('numismatics:bevel', stack.count); });
     chests.modifyLoot('minecraft:emerald_block', function (stack) { return Item.of('numismatics:cog', stack.count); });
   } catch (err) { console.warn('[wf_loot_cleanup] emeralds: ' + err); }

@@ -1,0 +1,149 @@
+{
+  "weight": 14,
+  "cluster_size": 34,
+  "density": 0.9,
+  "discard_chance_on_air_exposure": 0.0,
+  "layer": "stone",
+  "dimension_filter": [
+    "minecraft:overworld"
+  ],
+  "height_range": {
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -16
+      },
+      "max_inclusive": {
+        "absolute": 112
+      }
+    }
+  },
+  "generator": {
+    "type": "gtmogs:layer",
+    "layer_patterns": [
+      [
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:copper_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_copper_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:veridium"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:veridium"
+                }
+              }
+            ]
+          ],
+          "weight": 4,
+          "min_size": 2,
+          "max_size": 4
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:tin_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:deepslate_tin_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:veridium"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:veridium"
+                }
+              }
+            ]
+          ],
+          "weight": 2,
+          "min_size": 1,
+          "max_size": 3
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:veridium"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:veridium"
+                }
+              }
+            ]
+          ],
+          "weight": 1,
+          "min_size": 1,
+          "max_size": 2
+        }
+      ]
+    ]
+  }
+}

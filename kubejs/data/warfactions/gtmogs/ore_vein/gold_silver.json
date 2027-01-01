@@ -1,0 +1,82 @@
+{
+  "weight": 13,
+  "cluster_size": 29,
+  "density": 0.35,
+  "discard_chance_on_air_exposure": 0.0,
+  "layer": "deepslate",
+  "dimension_filter": [
+    "minecraft:overworld"
+  ],
+  "height_range": {
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -64
+      },
+      "max_inclusive": {
+        "absolute": 8
+      }
+    }
+  },
+  "generator": {
+    "type": "gtmogs:layer",
+    "layer_patterns": [
+      [
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:gold_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_gold_ore"
+                }
+              }
+            ]
+          ],
+          "weight": 3,
+          "min_size": 2,
+          "max_size": 3
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create_more_additions:silver_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create_more_additions:deepslate_silver_ore"
+                }
+              }
+            ]
+          ],
+          "weight": 2,
+          "min_size": 1,
+          "max_size": 2
+        }
+      ]
+    ]
+  }
+}

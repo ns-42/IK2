@@ -1,0 +1,138 @@
+{
+  "weight": 20,
+  "cluster_size": 36,
+  "density": 0.45,
+  "discard_chance_on_air_exposure": 0.0,
+  "layer": "stone",
+  "dimension_filter": [
+    "minecraft:overworld"
+  ],
+  "height_range": {
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -16
+      },
+      "max_inclusive": {
+        "absolute": 96
+      }
+    }
+  },
+  "generator": {
+    "type": "gtmogs:layer",
+    "layer_patterns": [
+      [
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:iron_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_iron_ore"
+                }
+              }
+            ]
+          ],
+          "weight": 4,
+          "min_size": 2,
+          "max_size": 4
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:tin_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:deepslate_tin_ore"
+                }
+              }
+            ]
+          ],
+          "weight": 1,
+          "min_size": 1,
+          "max_size": 2
+        }
+      ],
+      [
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:iron_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_iron_ore"
+                }
+              }
+            ]
+          ],
+          "weight": 1,
+          "min_size": 3,
+          "max_size": 5
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:iron_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_iron_ore"
+                }
+              }
+            ]
+          ],
+          "weight": 1,
+          "min_size": 3,
+          "max_size": 5
+        }
+      ]
+    ]
+  }
+}

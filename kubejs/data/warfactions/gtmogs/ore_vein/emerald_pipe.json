@@ -1,0 +1,104 @@
+{
+  "weight": 12,
+  "cluster_size": 24,
+  "density": 0.9,
+  "discard_chance_on_air_exposure": 0.0,
+  "layer": "stone",
+  "dimension_filter": [
+    "minecraft:overworld"
+  ],
+  "height_range": {
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 64
+      },
+      "max_inclusive": {
+        "absolute": 64
+      }
+    }
+  },
+  "generator": {
+    "type": "gtmogs:dike",
+    "min_y": 30,
+    "max_y": 120,
+    "blocks": [
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:calcite"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:calcite"
+            }
+          }
+        ],
+        "weight": 5,
+        "min_y": 30,
+        "max_y": 120
+      },
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:tuff"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:tuff"
+            }
+          }
+        ],
+        "weight": 3,
+        "min_y": 30,
+        "max_y": 120
+      },
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:emerald_ore"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:deepslate_emerald_ore"
+            }
+          }
+        ],
+        "weight": 2,
+        "min_y": 30,
+        "max_y": 120
+      }
+    ]
+  },
+  "biomes": "#minecraft:is_mountain"
+}

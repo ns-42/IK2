@@ -1,0 +1,86 @@
+{
+  "weight": 4,
+  "cluster_size": 40,
+  "density": 1.0,
+  "discard_chance_on_air_exposure": 0.0,
+  "layer": "deepslate",
+  "dimension_filter": [
+    "minecraft:overworld"
+  ],
+  "height_range": {
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -50
+      },
+      "max_inclusive": {
+        "absolute": -4
+      }
+    }
+  },
+  "generator": {
+    "type": "gtmogs:veined",
+    "ore_blocks": [
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:gold_ore"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:deepslate_gold_ore"
+            }
+          }
+        ],
+        "weight": 1
+      }
+    ],
+    "rare_blocks": [
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:raw_gold_block"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:raw_gold_block"
+            }
+          }
+        ],
+        "weight": 1
+      }
+    ],
+    "filler_block": {
+      "Name": "create:ochrum"
+    },
+    "min_y": -62,
+    "max_y": 8,
+    "veininess_threshold": 0.0,
+    "edge_roundoff_begin": 8,
+    "max_edge_roundoff": 0.1,
+    "min_richness": 0.3,
+    "max_richness": 0.4,
+    "max_richness_threshold": 0.6,
+    "rare_block_chance": 0.015
+  }
+}

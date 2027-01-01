@@ -1,0 +1,103 @@
+{
+  "weight": 6,
+  "cluster_size": 30,
+  "density": 0.9,
+  "discard_chance_on_air_exposure": 0.0,
+  "layer": "deepslate",
+  "dimension_filter": [
+    "minecraft:overworld"
+  ],
+  "height_range": {
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": -40
+      },
+      "max_inclusive": {
+        "absolute": -40
+      }
+    }
+  },
+  "generator": {
+    "type": "gtmogs:dike",
+    "min_y": -62,
+    "max_y": -14,
+    "blocks": [
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "create:scoria"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "create:scoria"
+            }
+          }
+        ],
+        "weight": 5,
+        "min_y": -62,
+        "max_y": -14
+      },
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:tuff"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:tuff"
+            }
+          }
+        ],
+        "weight": 5,
+        "min_y": -62,
+        "max_y": -14
+      },
+      {
+        "block": [
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:stone_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:diamond_ore"
+            }
+          },
+          {
+            "target": {
+              "predicate_type": "minecraft:tag_match",
+              "tag": "minecraft:deepslate_ore_replaceables"
+            },
+            "state": {
+              "Name": "minecraft:deepslate_diamond_ore"
+            }
+          }
+        ],
+        "weight": 2,
+        "min_y": -62,
+        "max_y": -14
+      }
+    ]
+  }
+}
