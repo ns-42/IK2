@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "wf.tweaks.mixin.fishlook",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FishRendererMixin",
+    "HungFishMixin",
+    "TackleRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
