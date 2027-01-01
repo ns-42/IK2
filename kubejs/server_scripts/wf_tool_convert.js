@@ -17,7 +17,8 @@ var WFTC_PLAIN = { 'minecraft:damage': true, 'minecraft:enchantments': true, 'mi
 // 2027-01-01 (user: 'whatever script was supposed to be turning vanilla weapons into Tinker's ones is just not working'):
 // tools that are part of a structure itself (pedestals, statues, shelves, pots, sacks, some chests) were saved by an older
 // version of the game and arrive with their wear as leftover custom data, {Damage:0}. That alone still counts as plain.
-var WFTC_OLD_WEAR = /^\{"?Damage"?: ?(\d+)[bsL]?\}$/;
+// (A crossbow brings Charged and an empty ChargedProjectiles along.)
+var WFTC_OLD_WEAR = /^\{(?:Charged:0b,)?(?:ChargedProjectiles:\[\],)?Damage:(\d+)[bsL]?\}$/;
 var $WftcReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
 var $WftcDC = Java.loadClass('net.minecraft.core.component.DataComponents');
 // 2026-12-11: Apotheosis affix items (chest loot, boss drops, boss weapons) are vanilla tools carrying apotheosis:*
