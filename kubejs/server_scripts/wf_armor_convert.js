@@ -57,12 +57,24 @@ var WF_ARMOR_MAP = {
  "wf_metalweapons:gilded_steel_boots": "wf_knights:gilded_steel_mail_boots"
 };
 
+// 2027-01-01: applyComponents() is hidden from scripts by KubeJS, so the line that kept enchantments, trims, names and
+// Apotheosis affixes failed silently and converted armour lost them. patch() is KubeJS's own name for it. Wear is scaled
+// below; the armour values stay the mail's own; an old structure's leftover {Damage:0} is dropped.
+var $WfacReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
+var WFAC_SKIP = /^minecraft:(damage|max_damage|attribute_modifiers|custom_data)$/;
+var WFAC_WARNED = false;
+function wfacCopy(from, to) {
+  try {
+    to.patch(from.getComponentsPatch().forget(function (type) { return WFAC_SKIP.test(String($WfacReg.DATA_COMPONENT_TYPE.getKey(type))); }));
+  } catch (err) { if (!WFAC_WARNED) { WFAC_WARNED = true; console.warn('[wf_armor_convert] components: ' + err); } }
+}
+
 function wfConvertArmor(stack) {
   if (!stack || stack.empty) return null;
   var to = WF_ARMOR_MAP[String(stack.id)];
   if (!to) return null;
   var out = Item.of(to);
-  try { out.applyComponents(stack.getComponentsPatch()) } catch (err) {}
+  wfacCopy(stack, out);
   try {
     if (stack.maxDamage > 0 && out.maxDamage > 0)
       out.setDamageValue(Math.min(out.maxDamage - 1, Math.floor(stack.damageValue / stack.maxDamage * out.maxDamage)))

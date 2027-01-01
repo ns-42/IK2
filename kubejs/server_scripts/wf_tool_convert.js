@@ -14,33 +14,55 @@ var WFTC_RE = /^minecraft:(wooden|stone|golden|iron|diamond|netherite)_(sword|ax
 // only plain tools: nothing on them but wear, enchantments or a repair cost. Anything else (custom data, a name,
 // lore - e.g. an item a quest put in a chest and will look for) stays as it is.
 var WFTC_PLAIN = { 'minecraft:damage': true, 'minecraft:enchantments': true, 'minecraft:repair_cost': true };
+// 2027-01-01 (user: 'whatever script was supposed to be turning vanilla weapons into Tinker's ones is just not working'):
+// tools that are part of a structure itself (pedestals, statues, shelves, pots, sacks, some chests) were saved by an older
+// version of the game and arrive with their wear as leftover custom data, {Damage:0}. That alone still counts as plain.
+var WFTC_OLD_WEAR = /^\{"?Damage"?: ?(\d+)[bsL]?\}$/;
 var $WftcReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries');
 var $WftcDC = Java.loadClass('net.minecraft.core.component.DataComponents');
 // 2026-12-11: Apotheosis affix items (chest loot, boss drops, boss weapons) are vanilla tools carrying apotheosis:*
 // components plus a name/rarity. They're converted too and keep everything Apotheosis put on them.
 var WFTC_APOTH_OK = /^(apotheosis:.*|minecraft:(damage|enchantments|repair_cost|custom_name|item_name|lore|rarity|attribute_modifiers))$/;
 var WFTC_APOTH_SKIP = /^minecraft:(damage|max_damage|attribute_modifiers|tool|unbreakable|enchantments)$/;
+function wftcKey(en) { return String($WftcReg.DATA_COMPONENT_TYPE.getKey(en.getKey())); }
+// the leftover wear of an old structure tool, or -1 when the component is anything else
+function wftcOldWear(key, en) {
+  if (key !== 'minecraft:custom_data' || !en.getValue().isPresent()) return -1;
+  var m = WFTC_OLD_WEAR.exec(String(en.getValue().get()));
+  return m ? Number(m[1]) : -1;
+}
+var WFTC_WARNED = {};
+function wftcWarnOnce(what, err) {   // failures used to be swallowed without a word
+  if (WFTC_WARNED[what]) return;
+  WFTC_WARNED[what] = true;
+  console.warn('[wf_tool_convert] ' + what + ': ' + err);
+}
+// copy the components whose id passes keep() as they are, in Java. stack.set() goes through JSON in KubeJS and
+// applyComponents() is hidden from scripts; patch() is KubeJS's own name for it.
+function wftcCopy(from, to, keep) {
+  to.patch(from.getComponentsPatch().forget(function (type) { return !keep(String($WftcReg.DATA_COMPONENT_TYPE.getKey(type))); }));
+}
 function wftcApoth(stack) {
   try {
     var it = stack.getComponentsPatch().entrySet().iterator(), any = false;
     while (it.hasNext()) {
-      var key = String($WftcReg.DATA_COMPONENT_TYPE.getKey(it.next().getKey()));
-      if (!WFTC_APOTH_OK.test(key)) return false;
+      var en = it.next(), key = wftcKey(en);
+      if (!WFTC_APOTH_OK.test(key) && wftcOldWear(key, en) < 0) return false;
       if (key.indexOf('apotheosis:') === 0) any = true;
     }
     return any;
-  } catch (err) { return false; }
+  } catch (err) { wftcWarnOnce('apotheosis check', err); return false; }
 }
 
 function wftcPlain(stack) {
   try {
     var it = stack.getComponentsPatch().entrySet().iterator();
     while (it.hasNext()) {
-      var key = String($WftcReg.DATA_COMPONENT_TYPE.getKey(it.next().getKey()));
-      if (!WFTC_PLAIN[key]) return false;
+      var en = it.next(), key = wftcKey(en);
+      if (!WFTC_PLAIN[key] && wftcOldWear(key, en) < 0) return false;
     }
     return true;
-  } catch (err) { return false; }
+  } catch (err) { wftcWarnOnce('plain check', err); return false; }
 }
 
 // boss = true (wf_apoth_boss_tools.js): bosses keep an above-steel equal for diamond / netherite
@@ -61,22 +83,23 @@ function wftcConvert(stack, boss) {
     }
     if (!out) return null;
     try {
-      var ench = stack.get($WftcDC.ENCHANTMENTS);
-      if (ench && !ench.isEmpty()) out.set($WftcDC.ENCHANTMENTS, ench);
-    } catch (err) {}
+      wftcCopy(stack, out, function (key) { return key === 'minecraft:enchantments'; });
+    } catch (err) { wftcWarnOnce('enchantments', err); }
     if (apoth) {
       stack.getComponentsPatch().entrySet().forEach(function (en) {
-        var key = String($WftcReg.DATA_COMPONENT_TYPE.getKey(en.getKey()));
-        if (WFTC_APOTH_SKIP.test(key) || !en.getValue().isPresent()) return;
+        var key = wftcKey(en);
+        if (WFTC_APOTH_SKIP.test(key) || !en.getValue().isPresent() || wftcOldWear(key, en) >= 0) return;
         try { wfSetComp(out, en.getKey(), en.getValue().get()); } catch (err) {}
       });
     }
     try {
-      if (stack.maxDamage > 0 && out.maxDamage > 0 && stack.damageValue > 0)
-        out.setDamageValue(Math.min(out.maxDamage - 1, Math.floor(stack.damageValue / stack.maxDamage * out.maxDamage)));
-    } catch (err) {}
+      var worn = stack.damageValue;
+      stack.getComponentsPatch().entrySet().forEach(function (en) { worn = Math.max(worn, wftcOldWear(wftcKey(en), en)); });
+      if (stack.maxDamage > 0 && out.maxDamage > 0 && worn > 0)
+        out.setDamageValue(Math.min(out.maxDamage - 1, Math.floor(worn / stack.maxDamage * out.maxDamage)));
+    } catch (err) { wftcWarnOnce('wear', err); }
     return out;
-  } catch (err) { return null; }
+  } catch (err) { wftcWarnOnce('convert', err); return null; }
 }
 
 function wftcInventory(player) {
@@ -92,7 +115,7 @@ PlayerEvents.loggedIn(function (event) { wftcInventory(event.player); });
 // in the hotbar. Convert in place by scanning the player's own inventory instead (same fix as wf_dup_convert.js).
 PlayerEvents.inventoryChanged(function (event) {
   if (!wftcConvert(event.item)) return;
-  try { wftcInventory(event.player); } catch (err) {}
+  try { wftcInventory(event.player); } catch (err) { wftcWarnOnce('inventory', err); }
 });
 // pre-filled structure containers: converted the moment someone opens them
 PlayerEvents.chestOpened(function (event) {
@@ -104,5 +127,5 @@ PlayerEvents.chestOpened(function (event) {
       var conv = wftcConvert(inv.getItem(i));
       if (conv) inv.setItem(i, conv);
     }
-  } catch (err) {}
+  } catch (err) { wftcWarnOnce('container', err); }
 });
