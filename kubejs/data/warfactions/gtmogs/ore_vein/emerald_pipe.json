@@ -1,7 +1,7 @@
 {
   "weight": 12,
-  "cluster_size": 24,
-  "density": 0.9,
+  "cluster_size": 28,
+  "density": 1.0,
   "discard_chance_on_air_exposure": 0.0,
   "layer": "stone",
   "dimension_filter": [
@@ -20,8 +20,8 @@
   },
   "generator": {
     "type": "gtmogs:dike",
-    "min_y": 30,
-    "max_y": 120,
+    "min_y": 24,
+    "max_y": 130,
     "blocks": [
       {
         "block": [
@@ -44,9 +44,9 @@
             }
           }
         ],
-        "weight": 5,
-        "min_y": 30,
-        "max_y": 120
+        "weight": 3,
+        "min_y": 24,
+        "max_y": 130
       },
       {
         "block": [
@@ -69,9 +69,9 @@
             }
           }
         ],
-        "weight": 3,
-        "min_y": 30,
-        "max_y": 120
+        "weight": 2,
+        "min_y": 24,
+        "max_y": 130
       },
       {
         "block": [
@@ -94,9 +94,9 @@
             }
           }
         ],
-        "weight": 2,
-        "min_y": 30,
-        "max_y": 120
+        "weight": 5,
+        "min_y": 24,
+        "max_y": 130
       }
     ]
   },

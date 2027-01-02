@@ -1,7 +1,7 @@
 {
   "weight": 22,
   "cluster_size": 30,
-  "density": 0.8,
+  "density": 0.9,
   "discard_chance_on_air_exposure": 0.0,
   "layer": "netherrack",
   "dimension_filter": [
@@ -42,6 +42,17 @@
                   "block": "minecraft:netherrack"
                 },
                 "state": {
+                  "Name": "minecraft:nether_gold_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:netherrack"
+                },
+                "state": {
                   "Name": "minecraft:blackstone"
                 }
               }
@@ -50,6 +61,35 @@
           "weight": 4,
           "min_size": 2,
           "max_size": 4
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:netherrack"
+                },
+                "state": {
+                  "Name": "minecraft:nether_quartz_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:block_match",
+                  "block": "minecraft:netherrack"
+                },
+                "state": {
+                  "Name": "minecraft:blackstone"
+                }
+              }
+            ]
+          ],
+          "weight": 1,
+          "min_size": 1,
+          "max_size": 3
         },
         {
           "targets": [

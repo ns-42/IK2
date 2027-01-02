@@ -1,7 +1,7 @@
 {
   "weight": 6,
-  "cluster_size": 32,
-  "density": 0.8,
+  "cluster_size": 34,
+  "density": 1.0,
   "discard_chance_on_air_exposure": 0.0,
   "layer": "stone",
   "dimension_filter": [
@@ -24,6 +24,46 @@
       [
         {
           "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:tin_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:deepslate_tin_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:tin_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:deepslate_tin_ore"
+                }
+              }
+            ],
             [
               {
                 "target": {
@@ -98,6 +138,46 @@
                   "tag": "minecraft:stone_ore_replaceables"
                 },
                 "state": {
+                  "Name": "minecraft:copper_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_copper_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:copper_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_copper_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
                   "Name": "biomeswevegone:dacite"
                 }
               },
@@ -112,7 +192,7 @@
               }
             ]
           ],
-          "weight": 1,
+          "weight": 2,
           "min_size": 1,
           "max_size": 2
         },

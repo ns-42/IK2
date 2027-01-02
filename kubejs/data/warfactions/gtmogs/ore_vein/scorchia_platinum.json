@@ -1,7 +1,7 @@
 {
   "weight": 7,
   "cluster_size": 23,
-  "density": 0.6,
+  "density": 0.7,
   "discard_chance_on_air_exposure": 0.0,
   "layer": "deepslate",
   "dimension_filter": [
@@ -98,6 +98,46 @@
                   "tag": "minecraft:stone_ore_replaceables"
                 },
                 "state": {
+                  "Name": "create_more_additions:silver_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create_more_additions:deepslate_silver_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create_more_additions:silver_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create_more_additions:deepslate_silver_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
                   "Name": "create:scorchia"
                 }
               },
@@ -112,7 +152,7 @@
               }
             ]
           ],
-          "weight": 1,
+          "weight": 2,
           "min_size": 1,
           "max_size": 2
         },

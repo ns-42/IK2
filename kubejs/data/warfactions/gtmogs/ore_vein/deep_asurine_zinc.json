@@ -1,7 +1,7 @@
 {
   "weight": 11,
   "cluster_size": 28,
-  "density": 0.7,
+  "density": 0.85,
   "discard_chance_on_air_exposure": 0.0,
   "layer": "deepslate",
   "dimension_filter": [
@@ -41,6 +41,66 @@
                 },
                 "state": {
                   "Name": "create:deepslate_zinc_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:zinc_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:deepslate_zinc_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:zinc_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:deepslate_zinc_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:asurine"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "create:asurine"
                 }
               }
             ],
@@ -98,6 +158,46 @@
                   "tag": "minecraft:stone_ore_replaceables"
                 },
                 "state": {
+                  "Name": "createnuclear:lead_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "createnuclear:deepslate_lead_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "createnuclear:lead_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "createnuclear:deepslate_lead_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
                   "Name": "create:asurine"
                 }
               },
@@ -112,7 +212,7 @@
               }
             ]
           ],
-          "weight": 1,
+          "weight": 2,
           "min_size": 1,
           "max_size": 2
         },

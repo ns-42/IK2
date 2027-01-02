@@ -78,8 +78,8 @@
     "veininess_threshold": 0.0,
     "edge_roundoff_begin": 8,
     "max_edge_roundoff": 0.1,
-    "min_richness": 0.45,
-    "max_richness": 0.55,
+    "min_richness": 0.75,
+    "max_richness": 0.85,
     "max_richness_threshold": 0.6,
     "rare_block_chance": 0.02
   }

@@ -1,7 +1,7 @@
 {
   "weight": 10,
   "cluster_size": 34,
-  "density": 0.9,
+  "density": 1.0,
   "discard_chance_on_air_exposure": 0.0,
   "layer": "stone",
   "dimension_filter": [
@@ -71,6 +71,46 @@
                   "tag": "minecraft:stone_ore_replaceables"
                 },
                 "state": {
+                  "Name": "minecraft:iron_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_iron_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:iron_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "minecraft:deepslate_iron_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
                   "Name": "quark:jasper"
                 }
               },
@@ -85,9 +125,9 @@
               }
             ]
           ],
-          "weight": 3,
+          "weight": 4,
           "min_size": 1,
-          "max_size": 2
+          "max_size": 3
         },
         {
           "targets": [
@@ -115,6 +155,53 @@
           "weight": 3,
           "min_size": 1,
           "max_size": 2
+        },
+        {
+          "targets": [
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:tin_ore"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "tinore:deepslate_tin_ore"
+                }
+              }
+            ],
+            [
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:stone_ore_replaceables"
+                },
+                "state": {
+                  "Name": "quark:jasper"
+                }
+              },
+              {
+                "target": {
+                  "predicate_type": "minecraft:tag_match",
+                  "tag": "minecraft:deepslate_ore_replaceables"
+                },
+                "state": {
+                  "Name": "quark:jasper"
+                }
+              }
+            ]
+          ],
+          "weight": 1,
+          "min_size": 1,
+          "max_size": 1
         }
       ]
     ]
